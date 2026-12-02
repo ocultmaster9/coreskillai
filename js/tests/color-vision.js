@@ -2,13 +2,16 @@
 (function(){
 function _t(k,fb){return window.I18n?.t(k)||fb||k;}
 // Farnsworth-Munsell style hue arrangement test
-// 4 rows, each row has 2 fixed anchors + 8 moveable chips to sort
+// 4 rows, each row has 2 fixed anchors + 8 moveable chips to sort.
+// Colours: OKLCH, constant lightness 0.72, hue in 9 equal steps between the anchors
+// (red 25, yellow 100, green 150, blue 255, red 385), chroma min(0.16, 95% of sRGB max),
+// so each anchor is the true end of its row's gradient and lightness gives no cue.
 
 const ROWS=[
-  {from:'red',   to:'yellow', anchors:['#d32f2f','#f9a825'], hues:['#e53935','#ef6c00','#fb8c00','#ffa726','#ffcc02','#f7dc6f','#f4ca64','#f5a623']},
-  {from:'yellow',to:'green',  anchors:['#f9a825','#2e7d32'], hues:['#f0b429','#d4c700','#c5d600','#aed136','#8dc63f','#6abf69','#4caf50','#388e3c']},
-  {from:'green', to:'blue',   anchors:['#2e7d32','#1565c0'], hues:['#43a047','#26a69a','#00acc1','#039be5','#1e88e5','#3949ab','#283593','#1a237e']},
-  {from:'blue',  to:'red',    anchors:['#1565c0','#d32f2f'], hues:['#1976d2','#5c6bc0','#7b1fa2','#ad1457','#c62828','#b71c1c','#8e0000','#bf360c']},
+  {from:'red',   to:'yellow', anchors:['#f97770','#baa61d'], hues:['#f87a5f','#f67e4e','#f2823b','#ed8724','#e38f1d','#d9951d','#cf9b1d','#c5a11d']},
+  {from:'yellow',to:'green',  anchors:['#baa61d','#4ac06c'], hues:['#b2a91d','#a9ad1e','#9fb01e','#94b32b','#88b63a','#7bb947','#6cbc54','#5cbe60']},
+  {from:'green', to:'blue',   anchors:['#4ac06c','#64a7fb'], hues:['#23c186','#23bf9d','#23bdae','#23bbbd','#22b9cb','#22b6da','#22b3ec','#3cadfb']},
+  {from:'blue',  to:'red',    anchors:['#64a7fb','#f97770'], hues:['#829ffb','#9a97fb','#b28cfa','#c784eb','#d87dd8','#e678c1','#f075a8','#f7758c']},
 ];
 
 let rowOrder=[]; // user's current arrangement per row (copy of hues)
