@@ -16,7 +16,8 @@ from guides_data import *
 CONTENT = os.path.join(HERE, 'content', 'guides')
 EN_PAGES = ['index.html', 'about/index.html', 'privacy/index.html', 'terms/index.html',
             'contact/index.html', 'tests/index.html'] + \
-           ['tests/%s/index.html' % t for t in TEST_NAMES]
+           ['tests/%s/index.html' % t for t in TEST_NAMES] + \
+           ['tests/anxiety/index.html', 'tests/depression/index.html']
 
 def rd(p): return io.open(p, encoding='utf-8').read()
 def wr(p, s):
@@ -120,8 +121,8 @@ def cta(p):
 
 def related(p):
     bs = by_slug(); items = []
-    for t in p['tests']:
-        items.append('<li><a href="/tests/%s/">%s</a> (free test)</li>' % (t, TEST_NAMES[t]))
+    for t in p['tests'] + p.get('rel_tests', []):
+        items.append('<li><a href="/tests/%s/">%s</a> (free test)</li>' % (t, TEST_NAMES.get(t) or MORE_TEST_NAMES[t]))
     for s in p['ref']:
         if s in bs: items.append('<li><a href="/%s/">%s</a></li>' % (s, bs[s]['title']))
     for q in PAGES:
@@ -169,7 +170,7 @@ def render_index(hd):
         '<p class="lead">%s</p>\n<h2>Articles</h2>\n<div class="guide-grid">\n%s</div>\n'
         '<h2>Reference pages</h2>\n<div class="guide-grid">\n%s<a class="guide-card" href="/methodology/"><h3>Methodology</h3>'
         '<p>How each test is built, scored and corrected.</p></a>\n</div>\n'
-        '<h2>The tests</h2>\n<p>Every article links to the test it explains. All ten tests are free and need no account: '
+        '<h2>The tests</h2>\n<p>Every article links to the test it explains. All tests are free and need no account: '
         '<a href="/tests/">see all tests</a>.</p>\n%s\n</article>\n</div>\n') % (
         esc(desc), cards('blog'), cards('ref'), AUTHOR_BOX)
     return html + tail
@@ -194,11 +195,11 @@ def put_block(h, key, block, anchor):
 def test_block(t):
     lis = ''
     for p in PAGES:
-        if t in p['tests']:
+        if t in p['tests'] or t in p.get('rel_tests', []):
             lis += '<li><a href="/%s">%s</a> <span style="color:var(--text-3)">· %d min read</span></li>\n' % (path_of(p), esc(p['title']), p['min'])
     return ('<section class="article-links" style="max-width:860px;margin:0 auto 2.5rem;padding:0 1.25rem;line-height:1.65">'
             '<h2>Guides related to the %s</h2>\n<ul>\n%s</ul>\n<p><a href="/methodology/">How our tests are built and scored</a> · '
-            '<a href="/blog/">All articles</a></p></section>' % (TEST_NAMES[t], lis))
+            '<a href="/blog/">All articles</a></p></section>' % (TEST_NAMES.get(t) or MORE_TEST_NAMES[t], lis))
 
 def patch_existing():
     for f in EN_PAGES:

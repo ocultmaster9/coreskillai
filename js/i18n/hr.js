@@ -288,7 +288,7 @@ window.TRANSLATIONS.hr = {
     foc_stroop_title:"Stroopov učinak",
     foc_stroop1:"Pojavit će se obojena riječ. Kliknite gumb koji odgovara boji slova.",
     foc_stroop2:"Ne čitajte riječ — reagirajte na boju koju vidite.",
-    foc_stroop3:"30 zadataka. Važne su i brzina i točnost.",
+    foc_stroop3:"32 zadatka. Važne su i brzina i točnost.",
     foc_start_btn:"Pokreni test",
     foc_start_desc:"Klikajte boju slova, a ne značenje riječi!",
     foc_result_label:"Rezultat pažnje",

@@ -288,7 +288,7 @@ window.TRANSLATIONS.tr = {
     foc_stroop_title:"Stroop etkisi",
     foc_stroop1:"Renkli bir kelime görünecek. Mürekkep rengine uyan düğmeye basın.",
     foc_stroop2:"Kelimenin yazdığını yok sayın — gördüğünüz renge tepki verin.",
-    foc_stroop3:"30 madde. Hem hız hem doğruluk sayılır.",
+    foc_stroop3:"32 madde. Hem hız hem doğruluk sayılır.",
     foc_start_btn:"Teste başla",
     foc_start_desc:"Kelimenin anlamına değil, mürekkebin rengine basın!",
     foc_result_label:"Odak puanı",

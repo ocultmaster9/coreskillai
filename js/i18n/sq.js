@@ -288,7 +288,7 @@ window.TRANSLATIONS.sq = {
     foc_stroop_title:"Efekti Stroop",
     foc_stroop1:"Do të shfaqet një fjalë me ngjyrë. Shtypni butonin që përputhet me ngjyrën e bojës.",
     foc_stroop2:"Shpërfillni çfarë thotë fjala — reagoni ndaj ngjyrës që shihni.",
-    foc_stroop3:"30 njësi. Numërohen si shpejtësia ashtu edhe saktësia.",
+    foc_stroop3:"32 njësi. Numërohen si shpejtësia ashtu edhe saktësia.",
     foc_start_btn:"Fillo Testin",
     foc_start_desc:"Shtypni ngjyrën e bojës, jo kuptimin e fjalës!",
     foc_result_label:"Rezultati i Përqendrimit",

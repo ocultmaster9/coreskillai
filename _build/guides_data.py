@@ -16,6 +16,14 @@ TEST_NAMES = {
     'big-five': 'Big Five Personality Test', 'eq': 'Emotional Intelligence Test',
     'focus': 'Focus & Attention Test', 'typing': 'Typing Speed Test', 'rotation': 'Mental Rotation Test',
 }
+# Names for tests that are linked from guides (related lists) but are not in the
+# original ten. Kept separate so About's list and guide CTAs stay unchanged.
+MORE_TEST_NAMES = {
+    'anxiety': 'Anxiety Test (GAD-7)', 'depression': 'Depression Test (PHQ-9)',
+    'cps': 'CPS Test', 'career': 'Career Interest Test', 'personality-type': '16 Personality Types Test',
+    'love-language': 'Love Language Test', 'attachment-style': 'Attachment Style Test',
+    'hearing': 'Hearing Test', 'vision': 'Vision Test', 'astigmatism': 'Astigmatism Test',
+}
 
 # kind: blog -> /blog/<slug>/ ; ref -> /<slug>/ ; page -> /<slug>/
 PAGES = [
@@ -84,11 +92,11 @@ PAGES = [
  dict(slug='emotional-intelligence-score-meaning', kind='ref', min=6, tests=['eq'], ref=[],
       title='Emotional Intelligence Scores: What Your EQ Result Means',
       desc='What a self-report EQ score measures, how it differs from ability-based tests, and how to use your result sensibly.'),
- dict(slug='adult-adhd-test', kind='ref', min=7, tests=[], ref=[], published='2026-12-02', published_human='December 2, 2026',
+ dict(slug='adult-adhd-test', kind='ref', min=7, tests=[], ref=['methodology'], rel_tests=['depression', 'anxiety', 'focus'], published='2026-12-02', published_human='December 2, 2026',
       title='Adult ADHD Test: The WHO ASRS v1.1 Six-Question Self-Report Scale',
       desc='Answer the six-question ASRS v1.1, the adult ADHD scale developed with the WHO, and see your 0-24 score and what the published research says it means. Free, private, not a diagnosis.'),
  # ---- standalone ----
- dict(slug='methodology', kind='page', min=7, tests=[], ref=[],
+ dict(slug='methodology', kind='page', min=7, tests=[], ref=['iq-score-chart', 'digit-span-norms', 'reaction-time-by-age', 'average-typing-speed', 'big-five-score-meaning', 'adult-adhd-test'],
       title='Methodology: How CoreSkillAI Tests Are Built and Scored',
       desc='How each CoreSkillAI test is designed, how scores and percentiles are calculated, what the limits are, and how we handle corrections.'),
 ]

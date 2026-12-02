@@ -288,7 +288,7 @@ window.TRANSLATIONS.sk = {
     foc_stroop_title:"Stroopov efekt",
     foc_stroop1:"Objaví sa farebné slovo. Kliknite na tlačidlo zodpovedajúce farbe písma.",
     foc_stroop2:"Nečítajte slovo — reagujte na farbu, ktorú vidíte.",
-    foc_stroop3:"30 úloh. Záleží na rýchlosti aj presnosti.",
+    foc_stroop3:"32 úloh. Záleží na rýchlosti aj presnosti.",
     foc_start_btn:"Spustiť test",
     foc_start_desc:"Klikajte na farbu písma, nie na význam slova!",
     foc_result_label:"Výsledok pozornosti",

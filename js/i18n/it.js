@@ -288,7 +288,7 @@ window.TRANSLATIONS.it = {
     foc_stroop_title:"L'effetto Stroop",
     foc_stroop1:"Apparirà una parola colorata. Premi il pulsante del colore dell'inchiostro.",
     foc_stroop2:"Ignora ciò che dice la parola: rispondi al colore che vedi.",
-    foc_stroop3:"30 elementi. Contano sia la velocità sia la precisione.",
+    foc_stroop3:"32 elementi. Contano sia la velocità sia la precisione.",
     foc_start_btn:"Inizia il test",
     foc_start_desc:"Premi il colore dell'inchiostro, non il significato della parola!",
     foc_result_label:"Punteggio di concentrazione",

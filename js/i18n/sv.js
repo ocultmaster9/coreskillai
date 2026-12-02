@@ -288,7 +288,7 @@ window.TRANSLATIONS.sv = {
     foc_stroop_title:"Stroop-effekten",
     foc_stroop1:"Ett färgat ord visas. Tryck på knappen som matchar textens färg.",
     foc_stroop2:"Strunta i vad ordet säger — reagera på färgen du ser.",
-    foc_stroop3:"30 uppgifter. Både snabbhet och träffsäkerhet räknas.",
+    foc_stroop3:"32 uppgifter. Både snabbhet och träffsäkerhet räknas.",
     foc_start_btn:"Starta testet",
     foc_start_desc:"Tryck på textens färg, inte på ordets betydelse!",
     foc_result_label:"Fokuspoäng",

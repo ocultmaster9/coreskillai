@@ -237,7 +237,7 @@ window.TRANSLATIONS.es = {
     foc_stroop_title:"El Efecto Stroop",
     foc_stroop1:"Aparecerá una palabra de color. Presiona el botón que coincida con el color de la tinta.",
     foc_stroop2:"Ignora lo que dice la palabra — responde al color que ves.",
-    foc_stroop3:"30 elementos. La velocidad y la precisión cuentan.",
+    foc_stroop3:"32 elementos. La velocidad y la precisión cuentan.",
     foc_start_btn:"Iniciar Test",
     foc_start_desc:"¡Presiona el color de la tinta, no el significado de la palabra!",
     foc_result_label:"Puntuación de Concentración",

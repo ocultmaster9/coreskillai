@@ -98,7 +98,7 @@ function renderShell(){
       <li>${_t('iq_how4','Every attempt generates fresh puzzles, so the answers cannot be looked up.')}</li>
     </ul>
   </div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px">
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px">
     <div class="science-card" style="text-align:center;padding:16px">
       <div style="font-size:1.6rem">🔷</div>
       <div style="font-size:.8rem;font-weight:700;margin-top:6px">${_t('iq_f_items','Items')}</div>

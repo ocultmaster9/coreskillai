@@ -288,7 +288,7 @@ window.TRANSLATIONS.lt = {
     foc_stroop_title:"Stroopo efektas",
     foc_stroop1:"Pasirodys spalvotas žodis. Spustelėkite mygtuką, atitinkantį šrifto spalvą.",
     foc_stroop2:"Neskaitykite žodžio — reaguokite į matomą spalvą.",
-    foc_stroop3:"30 užduočių. Svarbu ir greitis, ir tikslumas.",
+    foc_stroop3:"32 užduotys. Svarbu ir greitis, ir tikslumas.",
     foc_start_btn:"Pradėti testą",
     foc_start_desc:"Spauskite šrifto spalvą, o ne žodžio reikšmę!",
     foc_result_label:"Dėmesio rezultatas",

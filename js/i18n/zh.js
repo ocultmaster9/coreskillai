@@ -288,7 +288,7 @@ window.TRANSLATIONS.zh = {
     foc_stroop_title:"斯特鲁普效应",
     foc_stroop1:"屏幕上会出现一个带颜色的词，请按下与墨水颜色一致的按钮。",
     foc_stroop2:"忽略词的意思，只对你看到的颜色作出反应。",
-    foc_stroop3:"共三十题，速度与准确率都计入成绩。",
+    foc_stroop3:"共三十二题，速度与准确率都计入成绩。",
     foc_start_btn:"开始测试",
     foc_start_desc:"按墨水的颜色，而不是词的意思",
     foc_result_label:"专注力得分",

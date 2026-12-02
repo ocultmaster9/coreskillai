@@ -288,7 +288,7 @@ window.TRANSLATIONS.cs = {
     foc_stroop_title:"Stroopův efekt",
     foc_stroop1:"Objeví se barevné slovo. Klikněte na tlačítko odpovídající barvě písma.",
     foc_stroop2:"Nečtěte slovo — reagujte na barvu, kterou vidíte.",
-    foc_stroop3:"30 úloh. Záleží na rychlosti i přesnosti.",
+    foc_stroop3:"32 úloh. Záleží na rychlosti i přesnosti.",
     foc_start_btn:"Spustit test",
     foc_start_desc:"Klikejte na barvu písma, ne na význam slova!",
     foc_result_label:"Výsledek pozornosti",

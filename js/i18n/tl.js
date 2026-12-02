@@ -288,7 +288,7 @@ window.TRANSLATIONS.tl = {
     foc_stroop_title:"Ang Stroop Effect",
     foc_stroop1:"May lalabas na salitang may kulay. Pindutin ang butones na tugma sa kulay ng tinta.",
     foc_stroop2:"Huwag pansinin ang sinasabi ng salita — tumugon sa kulay na nakikita mo.",
-    foc_stroop3:"30 aytem. Parehong binibilang ang bilis at katumpakan.",
+    foc_stroop3:"32 aytem. Parehong binibilang ang bilis at katumpakan.",
     foc_start_btn:"Simulan",
     foc_start_desc:"Pindutin ang kulay ng tinta, hindi ang kahulugan ng salita!",
     foc_result_label:"Iskor sa Pokus",

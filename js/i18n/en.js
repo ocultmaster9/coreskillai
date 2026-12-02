@@ -237,7 +237,7 @@ window.TRANSLATIONS.en = {
     foc_stroop_title:"The Stroop Effect",
     foc_stroop1:"A colored word will appear. Press the button matching the ink color.",
     foc_stroop2:"Ignore what the word says — respond to the color you see.",
-    foc_stroop3:"30 items. Speed and accuracy both count.",
+    foc_stroop3:"32 items. Speed and accuracy both count.",
     foc_start_btn:"Start Test",
     foc_start_desc:"Press the color of the ink, not the meaning of the word!",
     foc_result_label:"Focus Score",

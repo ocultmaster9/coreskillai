@@ -288,7 +288,7 @@ window.TRANSLATIONS.sw = {
     foc_stroop_title:"Athari ya Stroop",
     foc_stroop1:"Neno lenye rangi litatokea. Bonyeza kitufe kinacholingana na rangi ya wino.",
     foc_stroop2:"Puuza maana ya neno — jibu kulingana na rangi unayoiona.",
-    foc_stroop3:"Vipengele 30. Kasi na usahihi vyote vinahesabiwa.",
+    foc_stroop3:"Vipengele 32. Kasi na usahihi vyote vinahesabiwa.",
     foc_start_btn:"Anza Jaribio",
     foc_start_desc:"Bonyeza rangi ya wino, si maana ya neno!",
     foc_result_label:"Alama za Umakini",

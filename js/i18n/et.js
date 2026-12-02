@@ -288,7 +288,7 @@ window.TRANSLATIONS.et = {
     foc_stroop_title:"Stroopi efekt",
     foc_stroop1:"Ilmub värviline sõna. Klõpsake nupul, mis vastab kirja värvile.",
     foc_stroop2:"Ärge lugege sõna — reageerige värvile, mida näete.",
-    foc_stroop3:"30 ülesannet. Loeb nii kiirus kui ka täpsus.",
+    foc_stroop3:"32 ülesannet. Loeb nii kiirus kui ka täpsus.",
     foc_start_btn:"Alusta testi",
     foc_start_desc:"Klõpsake kirja värvi, mitte sõna tähendust!",
     foc_result_label:"Tähelepanu tulemus",

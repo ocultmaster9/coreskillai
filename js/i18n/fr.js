@@ -237,7 +237,7 @@ window.TRANSLATIONS.fr = {
     foc_stroop_title:"L'Effet Stroop",
     foc_stroop1:"Un mot coloré apparaîtra. Appuyez sur le bouton correspondant à la couleur de l'encre.",
     foc_stroop2:"Ignorez ce que dit le mot — répondez à la couleur que vous voyez.",
-    foc_stroop3:"30 éléments. La vitesse et la précision comptent toutes les deux.",
+    foc_stroop3:"32 éléments. La vitesse et la précision comptent toutes les deux.",
     foc_start_btn:"Démarrer le Test",
     foc_start_desc:"Appuyez sur la couleur de l'encre, pas le sens du mot !",
     foc_result_label:"Score de Concentration",

@@ -288,7 +288,7 @@ window.TRANSLATIONS.no = {
     foc_stroop_title:"Stroop-effekten",
     foc_stroop1:"Et farget ord dukker opp. Trykk på knappen som matcher skriftfargen.",
     foc_stroop2:"Overse hva ordet sier — reager på fargen du ser.",
-    foc_stroop3:"30 oppgaver. Både fart og nøyaktighet teller.",
+    foc_stroop3:"32 oppgaver. Både fart og nøyaktighet teller.",
     foc_start_btn:"Start testen",
     foc_start_desc:"Trykk på fargen på skriften, ikke betydningen av ordet!",
     foc_result_label:"Fokusscore",

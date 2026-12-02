@@ -7,7 +7,7 @@ on the About page matches the markets that are actually indexed.
 """
 import io, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from guides_data import AUTHOR, TEST_NAMES
+from guides_data import AUTHOR, TEST_NAMES, MORE_TEST_NAMES
 
 def rd(p): return io.open(p, encoding='utf-8').read()
 def wr(p, s): io.open(p, 'w', encoding='utf-8', newline='\n').write(s)
@@ -27,11 +27,13 @@ def swap_main(path, new_main, start='<div class="page">', end=None):
 
 def about_main():
     names = ready_names()
-    tests = ''.join('<li><a href="/tests/%s/">%s</a></li>' % (k, v) for k, v in TEST_NAMES.items())
+    allt = dict(TEST_NAMES); allt.update(MORE_TEST_NAMES)
+    tests = ''.join('<li><a href="/tests/%s/">%s</a></li>' % (k, v) for k, v in allt.items())
+    tests += '<li><a href="/adult-adhd-test/">Adult ADHD Test (ASRS v1.1)</a> (English only)</li>'
     return '''<div class="page">
   <section class="section section-sm" style="padding-top:60px;max-width:860px">
     <h1 style="font-size:2rem;font-weight:800;margin-bottom:12px">About CoreSkillAI</h1>
-    <p %(P)s>CoreSkillAI is a free collection of ten cognitive and personality tests, with plain-language explanations of what each one measures, how it is scored and what the result can and cannot tell you.</p>
+    <p %(P)s>CoreSkillAI is a free collection of cognitive, personality, vision, hearing and mental-health screening tests, with plain-language explanations of what each one measures, how it is scored and what the result can and cannot tell you.</p>
 
     <h2 class="section-title" style="margin-top:32px">Who runs this site</h2>
     <p %(P)s>CoreSkillAI is built, written and maintained by <strong>%(A)s</strong>, an independent web developer based in Romania. It is a one-person project, not a company or a research institute. I am not a psychologist or a clinician, and the site does not pretend to be a clinic. What I do is read the published research behind each test, build a careful web version, and be open about where it falls short.</p>
@@ -45,7 +47,7 @@ def about_main():
     <p %(P)s>Each test page has a long explanation beneath the test: what is measured, how the test works, how the score is calculated, how to read it, and sources. The <a href="/blog/">blog and guides</a> go further, with articles such as <a href="/blog/what-is-a-good-iq-score/">what is a good IQ score</a> and <a href="/blog/are-online-iq-tests-accurate/">are online IQ tests accurate</a>.</p>
 
     <h2 class="section-title" style="margin-top:32px">How the tests are built</h2>
-    <p %(P)s>The tests adapt established tasks: matrix reasoning (Raven; Carpenter, Just and Shell), digit span (Wechsler; Miller; Cowan), simple reaction time, hue arrangement (Farnsworth), the Stroop task, mental rotation (Shepard and Metzler), the Mayer-Salovey model of emotional intelligence, and the IPIP Big-Five markers (Goldberg). The IQ test has 36 matrix puzzles and reports a guessing-corrected score with a 95%% confidence interval, capped at 135. None of the tests has been standardised on a representative population sample, and each page says what its percentile is based on. The full description is on the <a href="/methodology/">methodology page</a>.</p>
+    <p %(P)s>The tests adapt established tasks: matrix reasoning (Raven; Carpenter, Just and Shell), digit span (Wechsler; Miller; Cowan), simple reaction time, hue arrangement (Farnsworth), the Stroop task, mental rotation (Shepard and Metzler), the Mayer-Salovey model of emotional intelligence, and the IPIP Big-Five markers (Goldberg). The anxiety, depression and adult ADHD pages use published screening questionnaires (GAD-7, PHQ-9 and the ASRS v1.1 Screener) with their authors' wording and scoring, and report only the score and how the authors describe that range, never a diagnosis. The IQ test has 36 matrix puzzles and reports a guessing-corrected score with a 95%% confidence interval, capped at 135. None of our own tests has been standardised on a representative population sample, and each page says what its percentile is based on. The full description is on the <a href="/methodology/">methodology page</a>.</p>
 
     <h2 class="section-title" style="margin-top:32px">Editorial standards</h2>
     <ul %(P)s>
@@ -56,7 +58,7 @@ def about_main():
     </ul>
 
     <h2 class="section-title" style="margin-top:32px">Privacy, ads and money</h2>
-    <p %(P)s>No account is needed. Your answers are scored in your browser. The IQ, pattern recognition and mental rotation tests can send anonymous item-level results (which puzzle rules appeared, whether each was answered correctly, timings, the total score, language and date) so that item difficulty can be measured. No name, email, IP address or device identifier is stored with them.</p>
+    <p %(P)s>No account is needed. Your answers are scored in your browser. The IQ and mental rotation tests can send anonymous item-level results (which puzzle rules appeared, whether each was answered correctly, timings, the total score, language and date) so that item difficulty can be measured. No name, email, IP address or device identifier is stored with them.</p>
     <p %(P)s>The site is funded by advertising through Google AdSense, and Google Analytics counts page visits. Both are third-party services that may use cookies; the <a href="/privacy/">privacy policy</a> has the details. Advertising does not influence the content or the scoring.</p>
 
     <h2 class="section-title" style="margin-top:32px">Languages</h2>
@@ -111,7 +113,9 @@ def contact_main():
 def fix_privacy():
     p = 'privacy/index.html'; h = rd(p)
     h = h.replace('When you finish the IQ or Pattern test we record how it went',
-                  'When you finish the IQ, Pattern or Mental Rotation test we record how it went')
+                  'When you finish the IQ or Mental Rotation test we record how it went')
+    h = h.replace('When you finish the IQ, Pattern or Mental Rotation test we record how it went',
+                  'When you finish the IQ or Mental Rotation test we record how it went')
     if 'Contact form:' not in h:
         h = h.replace('<strong>Contact:</strong>',
             '<strong>Contact form:</strong> The form on the contact page opens your own email app. It does not send anything to this site. Messages you email us are used only to reply to you.<br><br>\n      <strong>Contact:</strong>', 1)
@@ -122,21 +126,21 @@ def privacy_main():
     return ("""<div class="page">
   <section class="section section-sm" style="padding-top:60px;max-width:860px">
     <h1 style="font-size:2rem;font-weight:800;margin-bottom:12px">Privacy Policy</h1>
-    <p %(P)s>Last updated: 10 October 2026. This policy explains what coreskillai.com records, what the third-party services on the site do, and the choices you have.</p>
+    <p %(P)s>Last updated: 2 December 2026. This policy explains what coreskillai.com records, what the third-party services on the site do, and the choices you have.</p>
 
     """ + H % 'Who is responsible' + """
     <p %(P)s>CoreSkillAI is run by <strong>%(A)s</strong>, an individual based in Romania (European Union). There is no company behind the site. For any privacy question write to <a href="mailto:%(E)s">%(E)s</a>.</p>
 
     """ + H % 'What the tests record' + """
-    <p %(P)s><strong>What we collect:</strong> When you finish the IQ, Pattern or Mental Rotation test we record how it went: which puzzle rules appeared, whether each was answered correctly, how long each took, your total score, your language and the date. We do not record your name, email, IP address, or any account or device identifier, and we set nothing that would let us recognise you if you came back.</p>
-    <p %(P)s>The other tests (reaction time, working memory, colour vision, Big Five, emotional intelligence, focus and typing) are scored entirely in your browser. Their answers and results are not sent to us.</p>
+    <p %(P)s><strong>What we collect:</strong> When you finish the IQ or Mental Rotation test we record how it went: which puzzle rules appeared, whether each was answered correctly, how long each took, your total score, your language and the date. We do not record your name, email, IP address, or any account or device identifier, and we set nothing that would let us recognise you if you came back.</p>
+    <p %(P)s>All the other tests are scored entirely in your browser, and their answers and results are not sent to us. That includes every health-related questionnaire and check on the site: the anxiety (GAD-7), depression (PHQ-9) and adult ADHD (ASRS) questionnaires and the hearing, vision, astigmatism and colour vision tests. Nothing you answer in them leaves your device.</p>
     <p %(P)s>No account exists on this site, so we hold no profile, password or email list.</p>
 
     """ + H % 'Why this data is collected' + """
-    <p %(P)s><strong>Why:</strong> This test has no standardisation sample yet. Response data is the only way to measure how hard each puzzle actually is and how well it separates strong reasoning from weak, which is what turns a plausible-looking score into a meaningful one. It is not used for anything else and is never sold.</p>
+    <p %(P)s><strong>Why:</strong> These two tests have no standardisation sample yet. Response data is the only way to measure how hard each puzzle actually is and how well it separates strong reasoning from weak, which is what turns a plausible-looking score into a meaningful one. It is not used for anything else and is never sold.</p>
 
     """ + H % 'Cookies and local storage' + """
-    <p %(P)s>We keep your theme and language choice in your browser's local storage. We write nothing else to your device. The cookies you may see on this site are set by the two Google services described below, not by us.</p>
+    <p %(P)s>We keep your theme and language choice in your browser's local storage, and the vision test keeps your screen-size calibration there so you do not have to repeat it. Nothing else is written to your device by us, and none of it is sent to us. The cookies you may see on this site are set by the two Google services described below, not by us.</p>
 
     """ + H % 'Advertising' + """
     <p %(P)s>We use Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this site or to other websites. Google's advertising cookies let Google and its partners show ads based on those visits.</p>

@@ -237,7 +237,7 @@ window.TRANSLATIONS.de = {
     foc_stroop_title:"Der Stroop-Effekt",
     foc_stroop1:"Ein farbiges Wort erscheint. Drücke den Knopf, der zur Tintenfarbe passt.",
     foc_stroop2:"Ignoriere, was das Wort sagt — reagiere auf die Farbe, die du siehst.",
-    foc_stroop3:"30 Elemente. Geschwindigkeit und Genauigkeit zählen beide.",
+    foc_stroop3:"32 Elemente. Geschwindigkeit und Genauigkeit zählen beide.",
     foc_start_btn:"Test starten",
     foc_start_desc:"Drücke die Farbe der Tinte, nicht die Bedeutung des Wortes!",
     foc_result_label:"Fokusbewertung",

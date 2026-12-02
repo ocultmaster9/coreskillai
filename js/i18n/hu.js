@@ -288,7 +288,7 @@ window.TRANSLATIONS.hu = {
     foc_stroop_title:"A Stroop-hatás",
     foc_stroop1:"Megjelenik egy színes szó. Kattintson a betűszínnek megfelelő gombra.",
     foc_stroop2:"Ne olvassa el a szót — a látott színre reagáljon.",
-    foc_stroop3:"30 feladat. A sebesség és a pontosság egyaránt számít.",
+    foc_stroop3:"32 feladat. A sebesség és a pontosság egyaránt számít.",
     foc_start_btn:"Teszt indítása",
     foc_start_desc:"A betűszínre kattintson, ne a szó jelentésére!",
     foc_result_label:"Figyelemeredmény",

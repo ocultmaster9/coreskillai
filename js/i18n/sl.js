@@ -288,7 +288,7 @@ window.TRANSLATIONS.sl = {
     foc_stroop_title:"Stroopov učinek",
     foc_stroop1:"Pojavila se bo barvna beseda. Kliknite gumb, ki ustreza barvi pisave.",
     foc_stroop2:"Ne berite besede — odzovite se na barvo, ki jo vidite.",
-    foc_stroop3:"30 nalog. Šteje tako hitrost kot natančnost.",
+    foc_stroop3:"32 nalog. Šteje tako hitrost kot natančnost.",
     foc_start_btn:"Začni test",
     foc_start_desc:"Klikajte barvo pisave, ne pomena besede!",
     foc_result_label:"Rezultat pozornosti",

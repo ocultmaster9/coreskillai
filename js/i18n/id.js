@@ -288,7 +288,7 @@ window.TRANSLATIONS.id = {
     foc_stroop_title:"Efek Stroop",
     foc_stroop1:"Sebuah kata berwarna akan muncul. Tekan tombol yang sesuai dengan warna tintanya.",
     foc_stroop2:"Abaikan arti katanya — tanggapi warna yang Anda lihat.",
-    foc_stroop3:"30 butir. Kecepatan dan ketepatan sama-sama dihitung.",
+    foc_stroop3:"32 butir. Kecepatan dan ketepatan sama-sama dihitung.",
     foc_start_btn:"Mulai Tes",
     foc_start_desc:"Tekan warna tintanya, bukan arti katanya!",
     foc_result_label:"Skor Fokus",

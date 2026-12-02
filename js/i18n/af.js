@@ -288,7 +288,7 @@ window.TRANSLATIONS.af = {
     foc_stroop_title:"Die Stroop-effek",
     foc_stroop1:"'n Gekleurde woord sal verskyn. Druk die knoppie wat by die inkkleur pas.",
     foc_stroop2:"Ignoreer wat die woord sê — reageer op die kleur wat jy sien.",
-    foc_stroop3:"30 items. Spoed en akkuraatheid tel albei.",
+    foc_stroop3:"32 items. Spoed en akkuraatheid tel albei.",
     foc_start_btn:"Begin Toets",
     foc_start_desc:"Druk die kleur van die ink, nie die betekenis van die woord nie!",
     foc_result_label:"Fokustelling",

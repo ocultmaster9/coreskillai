@@ -288,7 +288,7 @@ window.TRANSLATIONS.lv = {
     foc_stroop_title:"Strūpa efekts",
     foc_stroop1:"Parādīsies krāsains vārds. Klikšķiniet pogu, kas atbilst burtu krāsai.",
     foc_stroop2:"Nelasiet vārdu — reaģējiet uz krāsu, ko redzat.",
-    foc_stroop3:"30 uzdevumi. Svarīgs ir gan ātrums, gan precizitāte.",
+    foc_stroop3:"32 uzdevumi. Svarīgs ir gan ātrums, gan precizitāte.",
     foc_start_btn:"Sākt testu",
     foc_start_desc:"Klikšķiniet burtu krāsu, nevis vārda nozīmi!",
     foc_result_label:"Uzmanības rezultāts",

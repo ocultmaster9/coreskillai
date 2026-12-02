@@ -288,7 +288,7 @@ window.TRANSLATIONS.ko = {
     foc_stroop_title:"스트룹 효과",
     foc_stroop1:"색이 입혀진 단어가 나타납니다. 잉크 색과 일치하는 버튼을 누르세요.",
     foc_stroop2:"단어의 뜻은 무시하고 보이는 색에 반응하세요.",
-    foc_stroop3:"30문항입니다. 속도와 정확도 모두 반영됩니다.",
+    foc_stroop3:"32문항입니다. 속도와 정확도 모두 반영됩니다.",
     foc_start_btn:"테스트 시작",
     foc_start_desc:"단어의 뜻이 아니라 잉크의 색을 누르세요",
     foc_result_label:"집중력 점수",

@@ -173,18 +173,18 @@ function showResults(){
   </div>
   <div class="bell-curve-wrap"><canvas id="foc-bell" style="width:100%;display:block"></canvas></div>
   <div class="result-breakdown">
-    <div class="breakdown-item"><div class="b-label">${_t('foc_congruent','Matching')}</div><div class="b-val" style="color:var(--success)">${a.conMs}ms</div></div>
-    <div class="breakdown-item"><div class="b-label">${_t('foc_incongruent','Conflicting')}</div><div class="b-val" style="color:var(--danger)">${a.incMs}ms</div></div>
+    <div class="breakdown-item"><div class="b-label">${_t('foc_congruent','Matching')}</div><div class="b-val" style="color:var(--success)">${a.conMs?a.conMs+'ms':'—'}</div></div>
+    <div class="breakdown-item"><div class="b-label">${_t('foc_incongruent','Conflicting')}</div><div class="b-val" style="color:var(--danger)">${a.incMs?a.incMs+'ms':'—'}</div></div>
     <div class="breakdown-item"><div class="b-label">${_t('typ_accuracy','Accuracy')}</div><div class="b-val">${Math.round(acc*100)}%</div><div class="b-sub">${correct} ${_t('rt_of',"of")} ${TOTAL}</div></div>
     <div class="breakdown-item"><div class="b-label">${_t('label_percentile','Percentile')}</div><div class="b-val" style="color:${color}">${measured?p:'—'}</div></div>
   </div>
-  <div class="share-row">
+  ${measured?`<div class="share-row">
     <button class="share-btn" id="share-copy" onclick="FocusTest.copy()">📋 ${_t('share_copy','Copy Result')}</button>
     <button class="share-btn" onclick="FocusTest.tweet()">𝕏 ${_t('share_tweet','Share on X')}</button>
-  </div>
+  </div>`:''}
   <div style="text-align:center;margin-top:20px"><button class="btn btn-secondary" onclick="FocusTest.reset()">↺ ${_t('btn_try_again','Try Again')}</button></div>`;
   document.getElementById('foc-results').classList.add('show');
-  window._focResult={interference:a.interference,acc:Math.round(acc*100),p,text};
+  window._focResult=measured?{interference:a.interference,acc:Math.round(acc*100),p,text}:null;
   const ring=document.getElementById('foc-ring');
   ring.style.stroke=color;ring.setAttribute('stroke-dasharray',circ);ring.setAttribute('stroke-dashoffset',circ);
   if(measured){

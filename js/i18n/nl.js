@@ -288,7 +288,7 @@ window.TRANSLATIONS.nl = {
     foc_stroop_title:"Het Stroop-effect",
     foc_stroop1:"Er verschijnt een gekleurd woord. Druk op de knop die bij de inktkleur past.",
     foc_stroop2:"Negeer wat er staat — reageer op de kleur die je ziet.",
-    foc_stroop3:"30 items. Snelheid én nauwkeurigheid tellen.",
+    foc_stroop3:"32 items. Snelheid én nauwkeurigheid tellen.",
     foc_start_btn:"Start de test",
     foc_start_desc:"Druk op de kleur van de inkt, niet op de betekenis van het woord!",
     foc_result_label:"Focusscore",

@@ -288,7 +288,7 @@ window.TRANSLATIONS.ms = {
     foc_stroop_title:"Kesan Stroop",
     foc_stroop1:"Satu perkataan berwarna akan muncul. Tekan butang yang sepadan dengan warna dakwatnya.",
     foc_stroop2:"Abaikan makna perkataan itu — bertindak balas terhadap warna yang anda lihat.",
-    foc_stroop3:"30 item. Kelajuan dan ketepatan kedua-duanya dikira.",
+    foc_stroop3:"32 item. Kelajuan dan ketepatan kedua-duanya dikira.",
     foc_start_btn:"Mula Ujian",
     foc_start_desc:"Tekan warna dakwat, bukan makna perkataan!",
     foc_result_label:"Skor Fokus",

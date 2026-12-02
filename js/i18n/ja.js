@@ -288,7 +288,7 @@ window.TRANSLATIONS.ja = {
     foc_stroop_title:"ストループ効果",
     foc_stroop1:"色のついた語が表示されます。文字の色に合うボタンを押してください。",
     foc_stroop2:"語を読まず、見えている色に反応してください。",
-    foc_stroop3:"全30問です。速さと正確さの両方が問われます。",
+    foc_stroop3:"全32問です。速さと正確さの両方が問われます。",
     foc_start_btn:"テストを始める",
     foc_start_desc:"語の意味ではなく、文字の色を押してください。",
     foc_result_label:"注意力の結果",

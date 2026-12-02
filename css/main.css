@@ -612,6 +612,7 @@ footer ul a:hover { color: var(--primary); }
 .science-card {
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 24px;
+  min-width: 0; overflow-wrap: break-word; hyphens: auto;
 }
 .science-card h3 { font-size: .95rem; font-weight: 700; margin: 12px 0 8px; }
 .science-card p { font-size: .85rem; color: var(--text-2); line-height: 1.6; }

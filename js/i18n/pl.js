@@ -288,7 +288,7 @@ window.TRANSLATIONS.pl = {
     foc_stroop_title:"Efekt Stroopa",
     foc_stroop1:"Pojawi się kolorowe słowo. Naciśnij przycisk odpowiadający kolorowi czcionki.",
     foc_stroop2:"Ignoruj treść słowa — reaguj na kolor, który widzisz.",
-    foc_stroop3:"30 pozycji. Liczy się szybkość i dokładność.",
+    foc_stroop3:"32 pozycje. Liczy się szybkość i dokładność.",
     foc_start_btn:"Rozpocznij test",
     foc_start_desc:"Naciskaj kolor czcionki, a nie znaczenie słowa!",
     foc_result_label:"Wynik skupienia",

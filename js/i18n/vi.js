@@ -288,7 +288,7 @@ window.TRANSLATIONS.vi = {
     foc_stroop_title:"Hiệu ứng Stroop",
     foc_stroop1:"Một từ có màu sẽ xuất hiện. Hãy nhấn nút khớp với màu mực.",
     foc_stroop2:"Bỏ qua nghĩa của từ — phản hồi theo màu bạn nhìn thấy.",
-    foc_stroop3:"30 mục. Cả tốc độ lẫn độ chính xác đều được tính.",
+    foc_stroop3:"32 mục. Cả tốc độ lẫn độ chính xác đều được tính.",
     foc_start_btn:"Bắt đầu",
     foc_start_desc:"Hãy chọn màu mực, không phải nghĩa của từ!",
     foc_result_label:"Điểm tập trung",

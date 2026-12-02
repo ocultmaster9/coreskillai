@@ -288,7 +288,7 @@ window.TRANSLATIONS.ro = {
     foc_stroop_title:"Efectul Stroop",
     foc_stroop1:"Va apărea un cuvânt colorat. Apasă butonul care corespunde culorii cernelii.",
     foc_stroop2:"Ignoră ce scrie cuvântul — răspunde la culoarea pe care o vezi.",
-    foc_stroop3:"30 de itemi. Contează și viteza, și acuratețea.",
+    foc_stroop3:"32 de itemi. Contează și viteza, și acuratețea.",
     foc_start_btn:"Începe testul",
     foc_start_desc:"Apasă culoarea cernelii, nu sensul cuvântului!",
     foc_result_label:"Scor de concentrare",

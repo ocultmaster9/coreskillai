@@ -288,7 +288,7 @@ window.TRANSLATIONS.fi = {
     foc_stroop_title:"Stroop-ilmiö",
     foc_stroop1:"Näytölle ilmestyy värillinen sana. Paina painiketta, joka vastaa kirjasimen väriä.",
     foc_stroop2:"Älä välitä sanan merkityksestä — reagoi näkemääsi väriin.",
-    foc_stroop3:"30 kohtaa. Sekä nopeus että tarkkuus ratkaisevat.",
+    foc_stroop3:"32 kohtaa. Sekä nopeus että tarkkuus ratkaisevat.",
     foc_start_btn:"Aloita testi",
     foc_start_desc:"Paina kirjasimen väriä, älä sanan merkitystä!",
     foc_result_label:"Keskittymispisteet",
