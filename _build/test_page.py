@@ -40,6 +40,9 @@ CONF = {
   'love-language': dict(prefix='lov', icon='💞', accent='#ec4899', minutes=3, template='vision',
               tpl_prefix='vis', tpl_minutes=5, after='personality-type', footer_after='p16_title',
               diff='diff_easy'),
+  'attachment-style': dict(prefix='att', icon='🤝', accent='#0ea5e9', minutes=4, template='vision',
+              tpl_prefix='vis', tpl_minutes=5, after='love-language', footer_after='lov_title',
+              diff='diff_easy'),
 }
 
 def structure(h):
