@@ -84,6 +84,9 @@ PAGES = [
  dict(slug='emotional-intelligence-score-meaning', kind='ref', min=6, tests=['eq'], ref=[],
       title='Emotional Intelligence Scores: What Your EQ Result Means',
       desc='What a self-report EQ score measures, how it differs from ability-based tests, and how to use your result sensibly.'),
+ dict(slug='adult-adhd-test', kind='ref', min=7, tests=[], ref=[], published='2026-12-02', published_human='December 2, 2026',
+      title='Adult ADHD Test: The WHO ASRS v1.1 Six-Question Self-Report Scale',
+      desc='Answer the six-question ASRS v1.1, the adult ADHD scale developed with the WHO, and see your 0-24 score and what the published research says it means. Free, private, not a diagnosis.'),
  # ---- standalone ----
  dict(slug='methodology', kind='page', min=7, tests=[], ref=[],
       title='Methodology: How CoreSkillAI Tests Are Built and Scored',

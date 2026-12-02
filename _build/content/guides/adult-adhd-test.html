@@ -1,0 +1,77 @@
+<p class="lead">The Adult ADHD Self-Report Scale (ASRS v1.1) Screener is the six-question scale developed with the World Health Organization and used by doctors worldwide. Answer it below and see your score and how the published research describes it. Free, private, and not a diagnosis.</p>
+
+<div class="widget" id="asrs" style="max-width:720px">
+<p style="margin:0 0 6px"><strong>Adult Self-Report Scale-V1.1 (ASRS-V1.1) Screener</strong></p>
+<p style="margin:0 0 14px">For adults aged 18 or older. Check the box that best describes how you have felt and conducted yourself over the past 6 months.</p>
+<form id="asrs-form" novalidate></form>
+<p id="asrs-miss" role="alert" style="display:none;color:#b91c1c;margin:10px 0 0">Please answer all six questions.</p>
+<p style="margin:14px 0 0"><button type="button" class="btn btn-primary" id="asrs-go">See my score</button></p>
+<div id="asrs-out" aria-live="polite"></div>
+<p style="font-size:.85rem;color:var(--text-3);margin:14px 0 0">&#128274; Your answers are scored in your browser. Nothing is sent to us or stored.</p>
+<p style="font-size:.85rem;color:var(--text-3);margin:6px 0 0">ASRS-V1.1 Screener &copy; New York University and President and Fellows of Harvard College. All rights reserved. Kessler RC et al. (2005). The World Health Organization Adult ADHD Self-Report Scale (ASRS). Psychological Medicine, 35(2), 245&ndash;256.</p>
+<noscript><p>Turn on JavaScript to answer the questionnaire here, or use the official PDF linked in the sources below.</p></noscript>
+</div>
+<script>(function(){
+var Q=["How often do you have trouble wrapping up the final details of a project, once the challenging parts have been done?",
+"How often do you have difficulty getting things in order when you have to do a task that requires organization?",
+"How often do you have problems remembering appointments or obligations?",
+"When you have a task that requires a lot of thought, how often do you avoid or delay getting started?",
+"How often do you fidget or squirm with your hands or feet when you have to sit down for a long time?",
+"How often do you feel overly active and compelled to do things, like you were driven by a motor?"];
+var O=["Never","Rarely","Sometimes","Often","Very Often"];
+var B=[[0,9,"#22c55e","Few symptoms reported","Your score is in the 0–9 range. In the scoring published by the scale’s authors, this range is the furthest below the cut-off of 14."],
+[10,13,"#eab308","Some symptoms, below the cut-off","Your score is in the 10–13 range: below the cut-off of 14 used by the scale’s authors, but not by much. If attention or restlessness problems affect your life, it is still reasonable to talk to a doctor."],
+[14,17,"#f97316","At or above the cut-off","Your score is in the 14–17 range. The scale’s authors use 14 or more as the point at which a full assessment by a doctor or psychologist is worth doing."],
+[18,24,"#ef4444","Well above the cut-off","Your score is in the 18–24 range, the highest band in the authors’ scoring. A full assessment by a doctor or psychologist is worth doing."]];
+var f=document.getElementById('asrs-form'),h='';
+for(var i=0;i<6;i++){h+='<fieldset style="border:0;padding:0;margin:0 0 16px"><legend style="font-weight:600;margin-bottom:6px">'+(i+1)+'. '+Q[i]+'</legend><div style="display:flex;flex-wrap:wrap;gap:6px 14px">';
+for(var j=0;j<5;j++)h+='<label style="display:inline-flex;align-items:center;gap:5px;cursor:pointer;font-weight:400"><input type="radio" name="q'+i+'" value="'+j+'"> '+O[j]+'</label>';
+h+='</div></fieldset>';}
+f.innerHTML=h;
+document.getElementById('asrs-go').addEventListener('click',function(){
+var s=0,miss=0;for(var i=0;i<6;i++){var r=f.querySelector('input[name="q'+i+'"]:checked');if(!r)miss++;else s+=+r.value;}
+var m=document.getElementById('asrs-miss');m.style.display=miss?'block':'none';if(miss)return;
+var b=B[0];for(var k=0;k<4;k++)if(s>=B[k][0]&&s<=B[k][1])b=B[k];
+var bar='';for(k=0;k<4;k++)bar+='<div style="flex:'+(B[k][1]-B[k][0]+1)+';background:'+B[k][2]+';opacity:'+(B[k]===b?1:.3)+';height:10px"></div>';
+var o=document.getElementById('asrs-out');
+o.innerHTML='<div style="margin-top:18px;padding:16px;border-radius:12px;border:1px solid var(--border,#ddd)"><p style="margin:0;font-size:.9rem">Your ASRS v1.1 Screener score</p><p style="margin:2px 0 8px;font-size:2rem;font-weight:700">'+s+' <span style="font-size:1rem;font-weight:400">/ 24</span> <span style="font-size:1rem;color:'+b[2]+'">'+b[3]+'</span></p><div style="display:flex;gap:2px;direction:ltr;border-radius:6px;overflow:hidden">'+bar+'</div><p style="margin:10px 0 0">'+b[4]+'</p><p style="margin:10px 0 0">No questionnaire can confirm or rule out ADHD on its own. Anxiety, depression, poor sleep and stress can all raise the score. Only a professional assessment, which also looks at childhood and at how much the symptoms affect your life, can tell.</p></div>';
+o.scrollIntoView&&o.scrollIntoView({behavior:'smooth',block:'nearest'});});
+})();</script>
+
+<h2>What the ASRS v1.1 Screener is</h2>
+<p>The Adult ADHD Self-Report Scale (ASRS) was developed by a World Health Organization work group together with Ronald Kessler at Harvard Medical School and Lenard Adler at New York University. The full checklist has 18 questions, one for each ADHD symptom listed in the DSM-IV. The six questions above are the ones that best told apart adults with and without ADHD in the original study (Kessler and colleagues, 2005). Four are about inattention and two about hyperactivity.</p>
+<p>The questions on this page are shown exactly as published, with the authors&rsquo; copyright notice. You get your total score and how the authors describe that range. It is information for you, not a diagnosis.</p>
+
+<h2>How the score works</h2>
+<p>Each answer gets points: never (0), rarely (1), sometimes (2), often (3) or very often (4). The total runs from 0 to 24. In 2024 the authors published this 0&ndash;24 method as the recommended way to score the screener, with a cut-off of 14:</p>
+<ul>
+<li><strong>0&ndash;9:</strong> furthest below the cut-off</li>
+<li><strong>10&ndash;13:</strong> below the cut-off</li>
+<li><strong>14&ndash;17:</strong> at or above the cut-off</li>
+<li><strong>18&ndash;24:</strong> well above the cut-off</li>
+</ul>
+<p>Older printed versions of the screener use a simpler rule: count the answers that fall in the shaded boxes, and four or more is a reason to see a professional. The authors replaced it because it gave high and inconsistent estimates of how common ADHD is.</p>
+
+<h2>How accurate it is</h2>
+<p>In a study of 668 members of a large US health plan, people completed the screener and then a clinical interview for adult ADHD. The four-band score above agreed strongly with the interviewers&rsquo; diagnoses: the area under the curve was 0.90, where 1.0 would be perfect and 0.5 no better than chance (Kessler and colleagues, 2007). That is good for a six-question scale, but it still means some people who score high do not have ADHD and some who have it score low.</p>
+<p>The score can also be raised by other things that affect attention and restlessness: anxiety, depression, poor sleep, long-term stress, some medicines and substance use. That is why the screener <em>cannot confirm or rule out ADHD on its own</em>. A diagnosis also needs symptoms that started in childhood and that cause problems in more than one area of life, which only a professional assessment can establish.</p>
+
+<h2>What to do with your result</h2>
+<p>If your score is 14 or more, or if attention, organisation or restlessness problems are causing you real trouble at work, in study or at home, talk to your family doctor or a psychiatrist or psychologist who assesses adults. Bring your answers with you. An assessment usually includes a longer interview, questions about your childhood, and sometimes reports from people who know you well. Adult ADHD is treatable: practical strategies, coaching, therapy and, where appropriate, medication help most people.</p>
+<p>If your mood is very low or you are thinking about harming yourself, do not wait for an ADHD assessment. Call your local emergency number or a crisis line now. You can also take our free <a href="/tests/depression/">depression test (PHQ-9)</a> or <a href="/tests/anxiety/">anxiety test (GAD-7)</a>, since both conditions often occur together with ADHD.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is my data saved?</h3>
+<p>No. The questionnaire runs only in your browser. Your answers and score are not sent to us or anyone else, and they disappear when you close the page.</p>
+<h3>Can I use it for a child or teenager?</h3>
+<p>No. The ASRS is designed for adults aged 18 or older. Children and teenagers should be assessed by a professional, together with their parents, using tools made for their age.</p>
+<h3>Why is this test only in English?</h3>
+<p>The ASRS screener may be used freely in English. Translations need the authors&rsquo; permission, which we have requested. We will add other languages only once we have it.</p>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>Kessler RC, Adler L, Ames M, et al. (2005). The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population. <em>Psychological Medicine</em>, 35(2), 245&ndash;256. <a href="https://pubmed.ncbi.nlm.nih.gov/15841682/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Kessler RC, Adler LA, Gruber MJ, et al. (2007). Validity of the World Health Organization Adult ADHD Self-Report Scale (ASRS) Screener in a representative sample of health plan members. <em>International Journal of Methods in Psychiatric Research</em>, 16(2), 52&ndash;65. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2044504/" rel="nofollow noopener" target="_blank">PMC</a></li>
+<li>Harvard Medical School, Department of Health Care Policy. ASRS v1.1 Screener (6Q): scoring update, 2024. <a href="https://www.hcp.med.harvard.edu/ncs/ftpdir/adhd/ASRS_v1.1_screener(6Q)_scoring_update.pdf" rel="nofollow noopener" target="_blank">PDF</a></li>
+<li>Harvard Medical School. Adult ADHD Self-Report Scales (ASRS), official instruments and permissions. <a href="https://www.hcp.med.harvard.edu/ncs/asrs.php" rel="nofollow noopener" target="_blank">hcp.med.harvard.edu</a></li>
+</ul>

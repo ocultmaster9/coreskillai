@@ -100,7 +100,7 @@ def head(title, desc, canon, extra_ld, head_tail):
 def ld_article(p, canon):
     return {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": p['title'], "description": p['desc'],
-         "datePublished": PUBLISHED, "dateModified": PUBLISHED,
+         "datePublished": p.get('published', PUBLISHED), "dateModified": p.get('published', PUBLISHED),
          "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "/about/"},
          "publisher": {"@type": "Organization", "name": "CoreSkillAI", "url": SITE + "/"},
          "mainEntityOfPage": canon, "inLanguage": "en"},
@@ -146,7 +146,7 @@ def render_page(p, hd):
     crumbs = '<div class="crumbs"><a href="/">Home</a> › <a href="/blog/">%s</a> › %s</div>' % (
         'Blog' if p['kind'] == 'blog' else 'Guides', esc(p['title'].split(':')[0]))
     if p['kind'] == 'page': crumbs = '<div class="crumbs"><a href="/">Home</a> › Methodology</div>'
-    byline = '<p class="byline">By <a href="/about/">%s</a> · Published %s · %d min read</p>' % (AUTHOR, PUBLISHED_HUMAN, p['min'])
+    byline = '<p class="byline">By <a href="/about/">%s</a> · Published %s · %d min read</p>' % (AUTHOR, p.get('published_human', PUBLISHED_HUMAN), p['min'])
     html = head(p['title'], p['desc'], canon, ld_article(p, canon), head_tail)
     html += pre + '<div class="page">\n<article class="article">\n%s\n<h1>%s</h1>\n%s\n%s\n%s\n%s\n%s\n%s\n</article>\n</div>\n' % (
         crumbs, esc(p['title']), byline, lead, body, cta(p), related(p), AUTHOR_BOX)
