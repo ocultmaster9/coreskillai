@@ -43,6 +43,9 @@ CONF = {
   'attachment-style': dict(prefix='att', icon='🤝', accent='#0ea5e9', minutes=4, template='vision',
               tpl_prefix='vis', tpl_minutes=5, after='love-language', footer_after='lov_title',
               diff='diff_easy'),
+  'astigmatism': dict(prefix='ast', icon='🔆', accent='#f97316', minutes=3, template='vision',
+              tpl_prefix='vis', tpl_minutes=5, after='vision', footer_after='vis_title',
+              diff='diff_easy'),
 }
 
 def structure(h):
