@@ -46,6 +46,9 @@ CONF = {
   'astigmatism': dict(prefix='ast', icon='🔆', accent='#f97316', minutes=3, template='vision',
               tpl_prefix='vis', tpl_minutes=5, after='vision', footer_after='vis_title',
               diff='diff_easy'),
+  'anxiety': dict(prefix='gad', icon='🫧', accent='#8b5cf6', minutes=2, template='vision',
+              tpl_prefix='vis', tpl_minutes=5, after='astigmatism', footer_after='ast_title',
+              diff='diff_easy'),
 }
 
 def structure(h):

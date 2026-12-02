@@ -121,6 +121,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/af/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/ar/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -237,6 +242,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/ar/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/ar/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -361,6 +371,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/bg/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/cs/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -477,6 +492,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/cs/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/cs/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -601,6 +621,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/da/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/de/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -717,6 +742,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/de/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/de/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -841,6 +871,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/el/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -957,6 +992,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1081,6 +1121,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/es/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/et/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -1197,6 +1242,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/et/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/et/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1321,6 +1371,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/fa/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/fi/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -1437,6 +1492,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/fi/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/fi/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1561,6 +1621,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/fr/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/he/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -1677,6 +1742,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/he/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/he/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1801,6 +1871,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/hi/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/hr/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -1917,6 +1992,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/hr/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/hr/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -2041,6 +2121,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/hu/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/id/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -2157,6 +2242,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/id/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/id/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -2281,6 +2371,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/it/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/ja/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -2397,6 +2492,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/ja/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/ja/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -2521,6 +2621,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/ko/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/lt/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -2637,6 +2742,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/lt/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/lt/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -2761,6 +2871,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/lv/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/mk/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -2877,6 +2992,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/mk/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/mk/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3001,6 +3121,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/ms/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/nl/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -3117,6 +3242,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/nl/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/nl/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3241,6 +3371,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/no/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/pl/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -3357,6 +3492,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/pl/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/pl/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3481,6 +3621,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/pt/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/ro/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -3597,6 +3742,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/ro/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/ro/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3721,6 +3871,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/ru/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/sk/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -3837,6 +3992,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/sk/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/sk/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3961,6 +4121,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/sl/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/sq/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -4077,6 +4242,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/sq/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/sq/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4201,6 +4371,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/sr/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/sv/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -4317,6 +4492,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/sv/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/sv/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4441,6 +4621,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/sw/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/th/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -4557,6 +4742,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/th/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/th/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4681,6 +4871,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/tl/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/tr/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -4797,6 +4992,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/tr/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/tr/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4921,6 +5121,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/uk/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/vi/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -5041,6 +5246,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://coreskillai.com/vi/tests/anxiety/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://coreskillai.com/zh/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -5157,6 +5367,11 @@
   </url>
   <url>
     <loc>https://coreskillai.com/zh/tests/astigmatism/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coreskillai.com/zh/tests/anxiety/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
