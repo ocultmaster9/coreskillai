@@ -874,4 +874,12 @@ window.TRANSLATIONS.ro = {
     eq_r_m_lo:"După propria ta evaluare, sentimentele puternice sunt greu de stăpânit. Respirația lentă, o scurtă plimbare sau scrierea gândului pot atenua; dacă te copleșește des, o discuție cu un specialist ajută.",
     b5_pct_line:"Peste {p}% din grupul de comparație",
     b5_norm_note:"Procentele compară scorul tău brut cu {n} de persoane care au răspuns online la aceleași 50 de afirmații în cadrul Open-Source Psychometrics Project (2016–2018). Sunt voluntari, nu un eșantion reprezentativ al populației.",
+    mem_mode_fwd:"Înainte: repetă în aceeași ordine",
+    mem_mode_bwd:"Invers: repetă în ordine inversă",
+    mem_type_bwd:"Scrie secvența în ordine inversă:",
+    mem_res_b_high:"O capacitate inversă de {n} cifre este mult peste intervalul tipic al adulților, de aproximativ 4–5.",
+    mem_res_b_mid:"O capacitate inversă de {n} cifre se încadrează în intervalul tipic al adulților, de aproximativ 4–5.",
+    mem_res_b_low:"O capacitate inversă de {n} este sub intervalul tipic al adulților, de aproximativ 4–5. Inversarea cifrelor e mai grea când ești obosit sau distras, așa că reîncearcă odihnit.",
+    mem_band_note:"Aceste intervale sunt aproximative, preluate din cercetări publicate, nu norme culese cu acest test.",
+    mem_typical:"Interval tipic la adulți",
 };

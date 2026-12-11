@@ -874,4 +874,12 @@ window.TRANSLATIONS.sq = {
     eq_r_m_lo:"Sipas vlerësimit tuaj, ndjenjat e forta qetësohen me vështirësi. Frymëmarrja e ngadaltë, një shëtitje e shkurtër ose shkrimi i mendimit mund t'i zbusin; nëse shpesh ju mbysin, ndihmon një bisedë me një profesionist.",
     b5_pct_line:"Më lart se {p}% e grupit krahasues",
     b5_norm_note:"Përqindjet krahasojnë rezultatin tuaj të papërpunuar me {n} njerëz që iu përgjigjën online të njëjtave 50 pohime në Open-Source Psychometrics Project (2016–2018). Janë vullnetarë, jo një kampion përfaqësues i popullsisë.",
+    mem_mode_fwd:"Përpara: përsërite në të njëjtën renditje",
+    mem_mode_bwd:"Mbrapsht: përsërite në renditje të kundërt",
+    mem_type_bwd:"Shkruaje vargun në renditje të kundërt:",
+    mem_res_b_high:"Një shtrirje mbrapsht prej {n} shifrash është shumë mbi intervalin tipik të të rriturve, rreth 4–5.",
+    mem_res_b_mid:"Një shtrirje mbrapsht prej {n} shifrash është brenda intervalit tipik të të rriturve, rreth 4–5.",
+    mem_res_b_low:"Një shtrirje mbrapsht prej {n} është nën intervalin tipik të të rriturve, rreth 4–5. Kthimi mbrapsht i shifrave është më i vështirë kur je i lodhur ose i shpërqendruar; provo sërish i çlodhur.",
+    mem_band_note:"Këto intervale janë të përafërta, nga kërkime të botuara, jo norma të mbledhura me këtë test.",
+    mem_typical:"Intervali tipik te të rriturit",
 };

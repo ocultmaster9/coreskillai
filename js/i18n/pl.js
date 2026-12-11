@@ -874,4 +874,12 @@ window.TRANSLATIONS.pl = {
     eq_r_m_lo:"Według twojej oceny silne uczucia trudno opanować. Powolny oddech, krótki spacer lub zapisanie myśli mogą pomóc; jeśli często cię to przytłacza, pomaga rozmowa ze specjalistą.",
     b5_pct_line:"Wyżej niż {p}% grupy porównawczej",
     b5_norm_note:"Procenty porównują twój wynik surowy z {n} osobami, które odpowiedziały online na te same 50 stwierdzeń w ramach Open-Source Psychometrics Project (2016–2018). To ochotnicy, a nie reprezentatywna próba populacji.",
+    mem_mode_fwd:"Wprost: powtórz w tej samej kolejności",
+    mem_mode_bwd:"Wspak: powtórz w odwrotnej kolejności",
+    mem_type_bwd:"Wpisz ciąg w odwrotnej kolejności:",
+    mem_res_b_high:"Zakres wspak {n} cyfr jest wyraźnie powyżej typowego zakresu u dorosłych, około 4–5.",
+    mem_res_b_mid:"Zakres wspak {n} cyfr mieści się w typowym zakresie u dorosłych, około 4–5.",
+    mem_res_b_low:"Zakres wspak {n} jest poniżej typowego zakresu u dorosłych, około 4–5. Odwracanie cyfr jest trudniejsze w zmęczeniu lub rozproszeniu; spróbuj ponownie wypoczęty.",
+    mem_band_note:"Te przedziały są przybliżone, zaczerpnięte z opublikowanych badań, a nie normy zebrane tym testem.",
+    mem_typical:"Typowy zakres u dorosłych",
 };

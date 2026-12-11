@@ -874,4 +874,12 @@ window.TRANSLATIONS.lt = {
     eq_r_m_lo:"Jūsų pačių vertinimu, stiprius jausmus sunku nuraminti. Lėtas kvėpavimas, trumpas pasivaikščiojimas ar minties užrašymas gali padėti; jei dažnai užlieja, padeda pokalbis su specialistu.",
     b5_pct_line:"Daugiau nei {p} % palyginamosios grupės",
     b5_norm_note:"Procentai lygina jūsų neapdorotą balą su {n} žmonių, internetu atsakiusių į tuos pačius 50 teiginių Open-Source Psychometrics Project svetainėje (2016–2018). Tai savanoriai, o ne reprezentatyvi gyventojų imtis.",
+    mem_mode_fwd:"Pirmyn: pakartokite ta pačia tvarka",
+    mem_mode_bwd:"Atgal: pakartokite atvirkštine tvarka",
+    mem_type_bwd:"Įveskite seką atvirkštine tvarka:",
+    mem_res_b_high:"{n} skaitmenų atgalinė apimtis gerokai viršija įprastą suaugusiųjų intervalą – apie 4–5.",
+    mem_res_b_mid:"{n} skaitmenų atgalinė apimtis atitinka įprastą suaugusiųjų intervalą – apie 4–5.",
+    mem_res_b_low:"{n} skaitmenų atgalinė apimtis žemesnė už įprastą suaugusiųjų intervalą – apie 4–5. Apversti skaitmenis sunkiau esant pavargusiam ar išsiblaškiusiam; bandykite dar kartą pailsėję.",
+    mem_band_note:"Šie intervalai apytiksliai, paimti iš paskelbtų tyrimų, o ne šiuo testu surinktos normos.",
+    mem_typical:"Įprastas suaugusiųjų intervalas",
 };

@@ -883,4 +883,12 @@ window.TRANSLATIONS.en = {
     eq_r_m_lo:"By your own account, strong feelings are hard to steady. Slow breathing, a short walk or writing the thought down can take the edge off; if it often feels overwhelming, talking to a professional helps.",
     b5_pct_line:"Higher than {p}% of the comparison group",
     b5_norm_note:"Percentages compare your raw score with {n} people who answered the same 50 statements online at the Open-Source Psychometrics Project (2016–2018). They are volunteers, not a representative sample of the population.",
+    mem_mode_fwd:"Forward: repeat in the same order",
+    mem_mode_bwd:"Backward: repeat in reverse order",
+    mem_type_bwd:"Type the sequence in reverse order:",
+    mem_res_b_high:"A backward span of {n} digits is well above the typical adult range of about 4 to 5.",
+    mem_res_b_mid:"A backward span of {n} digits is within the typical adult range of about 4 to 5.",
+    mem_res_b_low:"A backward span of {n} is below the typical adult range of about 4 to 5. Reversing digits is harder when you are tired or distracted, so try again when rested.",
+    mem_band_note:"These bands are approximate ranges from published research, not norms collected from this test.",
+    mem_typical:"Typical adult range",
 };

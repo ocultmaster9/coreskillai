@@ -883,4 +883,12 @@ window.TRANSLATIONS.es = {
     eq_r_m_lo:"Según tú, las emociones fuertes son difíciles de calmar. Respirar despacio, caminar un poco o escribir el pensamiento puede suavizarlas; si a menudo te desbordan, hablar con un profesional ayuda.",
     b5_pct_line:"Más alto que el {p} % del grupo de comparación",
     b5_norm_note:"Los porcentajes comparan tu puntuación bruta con {n} personas que respondieron en línea a las mismas 50 afirmaciones en el Open-Source Psychometrics Project (2016–2018). Son voluntarios, no una muestra representativa de la población.",
+    mem_mode_fwd:"Directo: repite en el mismo orden",
+    mem_mode_bwd:"Inverso: repite en orden inverso",
+    mem_type_bwd:"Escribe la secuencia en orden inverso:",
+    mem_res_b_high:"Un span inverso de {n} dígitos está muy por encima del rango típico en adultos, de unos 4 a 5.",
+    mem_res_b_mid:"Un span inverso de {n} dígitos está dentro del rango típico en adultos, de unos 4 a 5.",
+    mem_res_b_low:"Un span inverso de {n} está por debajo del rango típico en adultos, de unos 4 a 5. Invertir dígitos cuesta más con cansancio o distracción; vuelve a intentarlo descansado.",
+    mem_band_note:"Estos rangos son aproximados, tomados de investigaciones publicadas, no normas obtenidas con este test.",
+    mem_typical:"Rango típico en adultos",
 };

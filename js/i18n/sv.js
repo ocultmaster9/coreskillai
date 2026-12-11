@@ -874,4 +874,12 @@ window.TRANSLATIONS.sv = {
     eq_r_m_lo:"Enligt din egen bedömning är starka känslor svåra att stilla. Långsam andning, en kort promenad eller att skriva ner tanken kan dämpa dem; om de ofta tar över hjälper det att prata med en professionell.",
     b5_pct_line:"Högre än {p} % av jämförelsegruppen",
     b5_norm_note:"Procenten jämför din råpoäng med {n} personer som besvarade samma 50 påståenden online hos Open-Source Psychometrics Project (2016–2018). De är frivilliga, inte ett representativt urval av befolkningen.",
+    mem_mode_fwd:"Framåt: upprepa i samma ordning",
+    mem_mode_bwd:"Bakåt: upprepa i omvänd ordning",
+    mem_type_bwd:"Skriv sekvensen i omvänd ordning:",
+    mem_res_b_high:"Ett bakåtspann på {n} siffror ligger klart över det typiska intervallet för vuxna, ungefär 4–5.",
+    mem_res_b_mid:"Ett bakåtspann på {n} siffror ligger inom det typiska intervallet för vuxna, ungefär 4–5.",
+    mem_res_b_low:"Ett bakåtspann på {n} ligger under det typiska intervallet för vuxna, ungefär 4–5. Det är svårare att vända siffror när man är trött eller distraherad; försök igen utvilad.",
+    mem_band_note:"Intervallen är ungefärliga och kommer från publicerad forskning, inte normer insamlade med detta test.",
+    mem_typical:"Typiskt intervall för vuxna",
 };

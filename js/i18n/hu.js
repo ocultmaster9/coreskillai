@@ -874,4 +874,12 @@ window.TRANSLATIONS.hu = {
     eq_r_m_lo:"Saját értékelése szerint az erős érzéseket nehéz lecsillapítani. A lassú légzés, egy rövid séta vagy a gondolat leírása enyhíthet rajtuk; ha gyakran elárasztják, segít egy szakemberrel beszélni.",
     b5_pct_line:"Az összehasonlító csoport {p}%-ánál magasabb",
     b5_norm_note:"A százalékok a nyers pontszámát {n} emberrel vetik össze, akik online ugyanarra az 50 állításra válaszoltak az Open-Source Psychometrics Project oldalán (2016–2018). Ők önkéntesek, nem a népesség reprezentatív mintája.",
+    mem_mode_fwd:"Előre: ismételje ugyanabban a sorrendben",
+    mem_mode_bwd:"Visszafelé: ismételje fordított sorrendben",
+    mem_type_bwd:"Írja be a sort fordított sorrendben:",
+    mem_res_b_high:"A {n} számjegyes visszafelé terjedelem jóval a felnőttekre jellemző, körülbelül 4–5-ös tartomány felett van.",
+    mem_res_b_mid:"A {n} számjegyes visszafelé terjedelem a felnőttekre jellemző, körülbelül 4–5-ös tartományba esik.",
+    mem_res_b_low:"A {n} számjegyes visszafelé terjedelem a felnőttekre jellemző, körülbelül 4–5-ös tartomány alatt van. Fáradtan vagy szétszórtan nehezebb megfordítani a számjegyeket; próbálja újra kipihenten.",
+    mem_band_note:"Ezek a tartományok publikált kutatásokból vett közelítő értékek, nem ezzel a teszttel gyűjtött normák.",
+    mem_typical:"Felnőttekre jellemző tartomány",
 };

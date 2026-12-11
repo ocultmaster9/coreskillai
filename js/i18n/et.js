@@ -874,4 +874,12 @@ window.TRANSLATIONS.et = {
     eq_r_m_lo:"Sinu enda hinnangul on tugevaid tundeid raske vaigistada. Aeglane hingamine, lühike jalutuskäik või mõtte kirjapanek võivad leevendada; kui need sind sageli üle ujutavad, aitab vestlus spetsialistiga.",
     b5_pct_line:"Kõrgem kui {p}% võrdlusrühmast",
     b5_norm_note:"Protsendid võrdlevad sinu toorskoori {n} inimesega, kes vastasid samadele 50 väitele veebis Open-Source Psychometrics Projecti lehel (2016–2018). Nad on vabatahtlikud, mitte rahvastiku esinduslik valim.",
+    mem_mode_fwd:"Edasi: korda samas järjekorras",
+    mem_mode_bwd:"Tagasi: korda vastupidises järjekorras",
+    mem_type_bwd:"Sisesta jada vastupidises järjekorras:",
+    mem_res_b_high:"{n}-numbriline tagurpidi maht on selgelt üle täiskasvanute tüüpilise vahemiku, mis on umbes 4–5.",
+    mem_res_b_mid:"{n}-numbriline tagurpidi maht jääb täiskasvanute tüüpilisse vahemikku, mis on umbes 4–5.",
+    mem_res_b_low:"{n}-numbriline tagurpidi maht jääb alla täiskasvanute tüüpilise vahemiku, mis on umbes 4–5. Numbrite ümberpööramine on väsinuna või hajevil raskem; proovi puhanuna uuesti.",
+    mem_band_note:"Need vahemikud on ligikaudsed, võetud avaldatud uuringutest, mitte selle testiga kogutud normid.",
+    mem_typical:"Täiskasvanute tüüpiline vahemik",
 };

@@ -874,4 +874,12 @@ window.TRANSLATIONS.it = {
     eq_r_m_lo:"Secondo la tua valutazione, le emozioni forti sono difficili da calmare. Respirare lentamente, fare due passi o scrivere il pensiero può attenuarle; se ti travolgono spesso, parlarne con un professionista aiuta.",
     b5_pct_line:"Più alto del {p}% del gruppo di confronto",
     b5_norm_note:"Le percentuali confrontano il tuo punteggio grezzo con {n} persone che hanno risposto online alle stesse 50 affermazioni sull'Open-Source Psychometrics Project (2016–2018). Sono volontari, non un campione rappresentativo della popolazione.",
+    mem_mode_fwd:"In avanti: ripeti nello stesso ordine",
+    mem_mode_bwd:"All'indietro: ripeti in ordine inverso",
+    mem_type_bwd:"Scrivi la sequenza in ordine inverso:",
+    mem_res_b_high:"Uno span all'indietro di {n} cifre è ben sopra l'intervallo tipico degli adulti, di circa 4–5.",
+    mem_res_b_mid:"Uno span all'indietro di {n} cifre rientra nell'intervallo tipico degli adulti, di circa 4–5.",
+    mem_res_b_low:"Uno span all'indietro di {n} è sotto l'intervallo tipico degli adulti, di circa 4–5. Invertire le cifre è più difficile se sei stanco o distratto; riprova riposato.",
+    mem_band_note:"Questi intervalli sono indicativi, tratti da ricerche pubblicate, non norme raccolte con questo test.",
+    mem_typical:"Intervallo tipico negli adulti",
 };

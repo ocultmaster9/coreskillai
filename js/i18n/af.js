@@ -874,4 +874,12 @@ window.TRANSLATIONS.af = {
     eq_r_m_lo:"Volgens jou eie beoordeling is sterk gevoelens moeilik om te bedaar. Stadige asemhaling, 'n kort stappie of om die gedagte neer te skryf kan help; as dit jou dikwels oorweldig, help dit om met 'n kundige te praat.",
     b5_pct_line:"Hoër as {p}% van die vergelykingsgroep",
     b5_norm_note:"Die persentasies vergelyk jou rou telling met {n} mense wat dieselfde 50 stellings aanlyn by die Open-Source Psychometrics Project beantwoord het (2016–2018). Hulle is vrywilligers, nie 'n verteenwoordigende steekproef van die bevolking nie.",
+    mem_mode_fwd:"Vorentoe: herhaal in dieselfde volgorde",
+    mem_mode_bwd:"Agtertoe: herhaal in omgekeerde volgorde",
+    mem_type_bwd:"Tik die reeks in omgekeerde volgorde:",
+    mem_res_b_high:"'n Agtertoe-span van {n} syfers is ver bo die tipiese reeks vir volwassenes van sowat 4–5.",
+    mem_res_b_mid:"'n Agtertoe-span van {n} syfers val binne die tipiese reeks vir volwassenes van sowat 4–5.",
+    mem_res_b_low:"'n Agtertoe-span van {n} is onder die tipiese reeks vir volwassenes van sowat 4–5. Om syfers om te keer is moeiliker as jy moeg of afgelei is; probeer weer as jy uitgerus is.",
+    mem_band_note:"Hierdie reekse is benaderd, uit gepubliseerde navorsing, nie norme wat met hierdie toets ingesamel is nie.",
+    mem_typical:"Tipiese reeks vir volwassenes",
 };

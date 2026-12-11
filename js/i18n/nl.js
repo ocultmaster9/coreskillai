@@ -874,4 +874,12 @@ window.TRANSLATIONS.nl = {
     eq_r_m_lo:"Volgens je eigen inschatting zijn sterke gevoelens moeilijk te temperen. Langzaam ademen, een korte wandeling of de gedachte opschrijven kan helpen; als het je vaak overspoelt, helpt praten met een professional.",
     b5_pct_line:"Hoger dan {p}% van de vergelijkingsgroep",
     b5_norm_note:"De percentages vergelijken je ruwe score met {n} mensen die dezelfde 50 uitspraken online beantwoordden bij het Open-Source Psychometrics Project (2016–2018). Het zijn vrijwilligers, geen representatieve steekproef van de bevolking.",
+    mem_mode_fwd:"Voorwaarts: herhaal in dezelfde volgorde",
+    mem_mode_bwd:"Achterwaarts: herhaal in omgekeerde volgorde",
+    mem_type_bwd:"Typ de reeks in omgekeerde volgorde:",
+    mem_res_b_high:"Een achterwaartse span van {n} cijfers ligt ruim boven het gebruikelijke bereik bij volwassenen van ongeveer 4 tot 5.",
+    mem_res_b_mid:"Een achterwaartse span van {n} cijfers valt binnen het gebruikelijke bereik bij volwassenen van ongeveer 4 tot 5.",
+    mem_res_b_low:"Een achterwaartse span van {n} ligt onder het gebruikelijke bereik bij volwassenen van ongeveer 4 tot 5. Cijfers omdraaien is lastiger als je moe of afgeleid bent; probeer het uitgerust opnieuw.",
+    mem_band_note:"Deze bereiken zijn bij benadering, ontleend aan gepubliceerd onderzoek, geen normen verzameld met deze test.",
+    mem_typical:"Gebruikelijk bereik bij volwassenen",
 };

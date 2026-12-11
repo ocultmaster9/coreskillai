@@ -874,4 +874,12 @@ window.TRANSLATIONS.fi = {
     eq_r_m_lo:"Oman arviosi mukaan voimakkaita tunteita on vaikea tasata. Hidas hengitys, lyhyt kävely tai ajatuksen kirjoittaminen voivat lievittää; jos ne usein vievät mukanaan, apua on keskustelusta ammattilaisen kanssa.",
     b5_pct_line:"Korkeampi kuin {p} % vertailuryhmästä",
     b5_norm_note:"Prosentit vertaavat raakapistemäärääsi {n} ihmiseen, jotka vastasivat samoihin 50 väittämään verkossa Open-Source Psychometrics Projectissa (2016–2018). He ovat vapaaehtoisia, eivät väestöä edustava otos.",
+    mem_mode_fwd:"Eteenpäin: toista samassa järjestyksessä",
+    mem_mode_bwd:"Taaksepäin: toista käänteisessä järjestyksessä",
+    mem_type_bwd:"Kirjoita jono käänteisessä järjestyksessä:",
+    mem_res_b_high:"{n} numeron takaperoinen muistijänne on selvästi aikuisten tyypillisen vaihteluvälin, noin 4–5, yläpuolella.",
+    mem_res_b_mid:"{n} numeron takaperoinen muistijänne on aikuisten tyypillisellä vaihteluvälillä, noin 4–5.",
+    mem_res_b_low:"{n} numeron takaperoinen muistijänne on aikuisten tyypillisen vaihteluvälin, noin 4–5, alapuolella. Numeroiden kääntäminen on vaikeampaa väsyneenä tai hajamielisenä; yritä uudelleen levänneenä.",
+    mem_band_note:"Nämä vaihteluvälit ovat julkaistusta tutkimuksesta otettuja likiarvoja, eivät tällä testillä kerättyjä normeja.",
+    mem_typical:"Aikuisten tyypillinen vaihteluväli",
 };

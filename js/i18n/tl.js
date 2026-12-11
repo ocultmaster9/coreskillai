@@ -874,4 +874,12 @@ window.TRANSLATIONS.tl = {
     eq_r_m_lo:"Ayon sa sarili mong pagtatasa, mahirap pakalmahin ang matitinding damdamin. Mabagal na paghinga, maikling lakad o pagsulat ng iniisip ay makatutulong; kung madalas kang nalulunod dito, makatutulong ang pakikipag-usap sa isang propesyonal.",
     b5_pct_line:"Mas mataas kaysa {p}% ng pangkat ng paghahambing",
     b5_norm_note:"Inihahambing ng mga porsiyento ang raw score mo sa {n} taong sumagot online sa parehong 50 pahayag sa Open-Source Psychometrics Project (2016–2018). Mga boluntaryo sila, hindi kinatawang sample ng populasyon.",
+    mem_mode_fwd:"Pasulong: ulitin sa parehong pagkakasunod",
+    mem_mode_bwd:"Paurong: ulitin sa baligtad na pagkakasunod",
+    mem_type_bwd:"I-type ang serye nang baligtad:",
+    mem_res_b_high:"Ang paurong na span na {n} digit ay malayong lampas sa karaniwang saklaw ng adulto na mga 4–5.",
+    mem_res_b_mid:"Ang paurong na span na {n} digit ay pasok sa karaniwang saklaw ng adulto na mga 4–5.",
+    mem_res_b_low:"Ang paurong na span na {n} ay mas mababa sa karaniwang saklaw ng adulto na mga 4–5. Mas mahirap baligtarin ang mga digit kapag pagod o naaabala; subukan muli kapag nakapagpahinga.",
+    mem_band_note:"Tinatayang saklaw lamang ang mga ito mula sa nailathalang pananaliksik, hindi mga norm na kinolekta sa test na ito.",
+    mem_typical:"Karaniwang saklaw ng adulto",
 };

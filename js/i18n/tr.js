@@ -874,4 +874,12 @@ window.TRANSLATIONS.tr = {
     eq_r_m_lo:"Kendi değerlendirmenize göre güçlü duyguları yatıştırmak zor. Yavaş nefes, kısa bir yürüyüş ya da düşünceyi yazmak etkisini hafifletebilir; sık sık bunaltıyorsa bir uzmanla konuşmak yardımcı olur.",
     b5_pct_line:"Karşılaştırma grubuna göre yüzdelik dilim: {p}",
     b5_norm_note:"Yüzdeler ham puanınızı, Open-Source Psychometrics Project'te aynı 50 ifadeyi çevrim içi yanıtlayan {n} kişiyle karşılaştırır (2016–2018). Bunlar gönüllülerdir, nüfusu temsil eden bir örneklem değildir.",
+    mem_mode_fwd:"İleri: aynı sırayla tekrarla",
+    mem_mode_bwd:"Geri: ters sırayla tekrarla",
+    mem_type_bwd:"Diziyi ters sırayla yaz:",
+    mem_res_b_high:"{n} rakamlık geri sayı uzamı, yetişkinlerdeki yaklaşık 4–5'lik tipik aralığın belirgin şekilde üzerinde.",
+    mem_res_b_mid:"{n} rakamlık geri sayı uzamı, yetişkinlerdeki yaklaşık 4–5'lik tipik aralığın içinde.",
+    mem_res_b_low:"{n} rakamlık geri sayı uzamı, yetişkinlerdeki yaklaşık 4–5'lik tipik aralığın altında. Yorgun ya da dalgınken rakamları ters çevirmek zorlaşır; dinlenince yeniden dene.",
+    mem_band_note:"Bu aralıklar yayımlanmış araştırmalardan alınan yaklaşık değerlerdir, bu testle toplanmış normlar değildir.",
+    mem_typical:"Yetişkinlerde tipik aralık",
 };

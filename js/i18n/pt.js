@@ -883,4 +883,12 @@ window.TRANSLATIONS.pt = {
     eq_r_m_lo:"Segundo a sua avaliação, as emoções fortes são difíceis de acalmar. Respirar devagar, dar uma pequena caminhada ou escrever o pensamento pode atenuar; se muitas vezes o sobrecarregam, falar com um profissional ajuda.",
     b5_pct_line:"Acima de {p}% do grupo de comparação",
     b5_norm_note:"As percentagens comparam a sua pontuação bruta com {n} pessoas que responderam online às mesmas 50 afirmações no Open-Source Psychometrics Project (2016–2018). São voluntários, não uma amostra representativa da população.",
+    mem_mode_fwd:"Direto: repita na mesma ordem",
+    mem_mode_bwd:"Inverso: repita na ordem inversa",
+    mem_type_bwd:"Escreva a sequência na ordem inversa:",
+    mem_res_b_high:"Uma amplitude inversa de {n} dígitos está bem acima da faixa típica em adultos, de cerca de 4 a 5.",
+    mem_res_b_mid:"Uma amplitude inversa de {n} dígitos está dentro da faixa típica em adultos, de cerca de 4 a 5.",
+    mem_res_b_low:"Uma amplitude inversa de {n} está abaixo da faixa típica em adultos, de cerca de 4 a 5. Inverter dígitos custa mais com cansaço ou distração; tente de novo descansado.",
+    mem_band_note:"Estas faixas são aproximadas, retiradas de investigação publicada, não normas recolhidas com este teste.",
+    mem_typical:"Faixa típica em adultos",
 };

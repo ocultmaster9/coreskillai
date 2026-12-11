@@ -874,4 +874,12 @@ window.TRANSLATIONS.ms = {
     eq_r_m_lo:"Menurut penilaian anda sendiri, perasaan yang kuat sukar ditenangkan. Pernafasan perlahan, berjalan sebentar atau menulis fikiran boleh meredakannya; jika ia kerap menenggelamkan anda, bercakap dengan profesional membantu.",
     b5_pct_line:"Lebih tinggi daripada {p}% kumpulan perbandingan",
     b5_norm_note:"Peratusan membandingkan skor mentah anda dengan {n} orang yang menjawab 50 pernyataan yang sama dalam talian di Open-Source Psychometrics Project (2016–2018). Mereka sukarelawan, bukan sampel yang mewakili populasi.",
+    mem_mode_fwd:"Ke depan: ulang mengikut urutan yang sama",
+    mem_mode_bwd:"Ke belakang: ulang mengikut urutan terbalik",
+    mem_type_bwd:"Taip jujukan mengikut urutan terbalik:",
+    mem_res_b_high:"Rentang ke belakang {n} digit jauh melebihi julat biasa orang dewasa, kira-kira 4–5.",
+    mem_res_b_mid:"Rentang ke belakang {n} digit berada dalam julat biasa orang dewasa, kira-kira 4–5.",
+    mem_res_b_low:"Rentang ke belakang {n} di bawah julat biasa orang dewasa, kira-kira 4–5. Menterbalikkan digit lebih sukar ketika letih atau terganggu; cuba lagi selepas berehat.",
+    mem_band_note:"Julat ini anggaran daripada penyelidikan yang diterbitkan, bukan norma yang dikumpul dengan ujian ini.",
+    mem_typical:"Julat biasa orang dewasa",
 };

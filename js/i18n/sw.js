@@ -874,4 +874,12 @@ window.TRANSLATIONS.sw = {
     eq_r_m_lo:"Kwa tathmini yako mwenyewe, hisia kali ni ngumu kutuliza. Kupumua polepole, kutembea kidogo au kuandika wazo kunaweza kusaidia; zikikuzidi mara nyingi, kuzungumza na mtaalamu husaidia.",
     b5_pct_line:"Juu kuliko {p}% ya kundi la ulinganisho",
     b5_norm_note:"Asilimia zinalinganisha alama yako ghafi na watu {n} waliojibu mtandaoni kauli zilezile 50 katika Open-Source Psychometrics Project (2016–2018). Ni watu wa kujitolea, si sampuli inayowakilisha idadi ya watu.",
+    mem_mode_fwd:"Mbele: rudia kwa mpangilio uleule",
+    mem_mode_bwd:"Nyuma: rudia kwa mpangilio wa kinyume",
+    mem_type_bwd:"Andika mfuatano kwa mpangilio wa kinyume:",
+    mem_res_b_high:"Uwezo wa kurudia kinyume wa tarakimu {n} uko juu sana ya kiwango cha kawaida kwa watu wazima, takriban 4–5.",
+    mem_res_b_mid:"Uwezo wa kurudia kinyume wa tarakimu {n} uko ndani ya kiwango cha kawaida kwa watu wazima, takriban 4–5.",
+    mem_res_b_low:"Uwezo wa kurudia kinyume wa {n} uko chini ya kiwango cha kawaida kwa watu wazima, takriban 4–5. Kugeuza tarakimu ni kugumu zaidi ukiwa umechoka au umevurugika; jaribu tena ukiwa umepumzika.",
+    mem_band_note:"Viwango hivi ni makadirio kutoka kwa tafiti zilizochapishwa, si viwango vilivyokusanywa kwa kipimo hiki.",
+    mem_typical:"Kiwango cha kawaida kwa watu wazima",
 };

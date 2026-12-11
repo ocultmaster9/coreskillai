@@ -874,4 +874,12 @@ window.TRANSLATIONS.sk = {
     eq_r_m_lo:"Podľa vlastného hodnotenia sa silné pocity ťažko upokojujú. Pomalé dýchanie, krátka prechádzka alebo zapísanie myšlienky ich môžu zmierniť; ak vás často zahlcujú, pomáha rozhovor s odborníkom.",
     b5_pct_line:"Vyššie ako {p} % porovnávacej skupiny",
     b5_norm_note:"Percentá porovnávajú váš hrubý skór s {n} ľuďmi, ktorí online odpovedali na rovnakých 50 výrokov v rámci Open-Source Psychometrics Project (2016–2018). Sú to dobrovoľníci, nie reprezentatívna vzorka populácie.",
+    mem_mode_fwd:"Dopredu: zopakujte v rovnakom poradí",
+    mem_mode_bwd:"Odzadu: zopakujte v obrátenom poradí",
+    mem_type_bwd:"Napíšte rad v obrátenom poradí:",
+    mem_res_b_high:"Rozsah odzadu {n} číslic je výrazne nad typickým rozpätím dospelých, asi 4–5.",
+    mem_res_b_mid:"Rozsah odzadu {n} číslic je v typickom rozpätí dospelých, asi 4–5.",
+    mem_res_b_low:"Rozsah odzadu {n} je pod typickým rozpätím dospelých, asi 4–5. Obracať číslice je ťažšie pri únave či rozptýlení; skúste to znova oddýchnutí.",
+    mem_band_note:"Tieto pásma sú približné, prevzaté z publikovaného výskumu, nie normy získané týmto testom.",
+    mem_typical:"Typické rozpätie u dospelých",
 };

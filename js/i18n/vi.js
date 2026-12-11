@@ -874,4 +874,12 @@ window.TRANSLATIONS.vi = {
     eq_r_m_lo:"Theo tự đánh giá của bạn, cảm xúc mạnh khó làm dịu. Thở chậm, đi bộ một lát hoặc viết suy nghĩ ra giấy có thể giúp; nếu thường xuyên bị cuốn đi, trò chuyện với chuyên gia sẽ có ích.",
     b5_pct_line:"Cao hơn {p}% nhóm so sánh",
     b5_norm_note:"Tỷ lệ phần trăm so sánh điểm thô của bạn với {n} người đã trả lời trực tuyến cùng 50 câu này tại Open-Source Psychometrics Project (2016–2018). Họ là tình nguyện viên, không phải mẫu đại diện cho dân số.",
+    mem_mode_fwd:"Xuôi: lặp lại theo đúng thứ tự",
+    mem_mode_bwd:"Ngược: lặp lại theo thứ tự đảo ngược",
+    mem_type_bwd:"Nhập dãy số theo thứ tự đảo ngược:",
+    mem_res_b_high:"Độ dài ghi nhớ ngược {n} chữ số cao hơn hẳn khoảng thường gặp ở người lớn, khoảng 4–5.",
+    mem_res_b_mid:"Độ dài ghi nhớ ngược {n} chữ số nằm trong khoảng thường gặp ở người lớn, khoảng 4–5.",
+    mem_res_b_low:"Độ dài ghi nhớ ngược {n} thấp hơn khoảng thường gặp ở người lớn, khoảng 4–5. Đảo ngược chữ số khó hơn khi mệt hoặc mất tập trung; hãy thử lại khi đã nghỉ ngơi.",
+    mem_band_note:"Các khoảng này là ước lượng từ nghiên cứu đã công bố, không phải chuẩn thu thập bằng bài kiểm tra này.",
+    mem_typical:"Khoảng thường gặp ở người lớn",
 };

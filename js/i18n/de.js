@@ -883,4 +883,12 @@ window.TRANSLATIONS.de = {
     eq_r_m_lo:"Nach eigener Einschätzung sind starke Gefühle schwer zu bändigen. Langsames Atmen, ein kurzer Spaziergang oder das Aufschreiben des Gedankens nehmen die Spitze; wenn es dich oft überwältigt, hilft ein Gespräch mit einer Fachperson.",
     b5_pct_line:"Höher als {p} % der Vergleichsgruppe",
     b5_norm_note:"Die Prozentwerte vergleichen deinen Rohwert mit {n} Menschen, die dieselben 50 Aussagen online beim Open-Source Psychometrics Project beantwortet haben (2016–2018). Es sind Freiwillige, keine repräsentative Stichprobe der Bevölkerung.",
+    mem_mode_fwd:"Vorwärts: in derselben Reihenfolge wiederholen",
+    mem_mode_bwd:"Rückwärts: in umgekehrter Reihenfolge wiederholen",
+    mem_type_bwd:"Gib die Folge in umgekehrter Reihenfolge ein:",
+    mem_res_b_high:"Eine Rückwärtsspanne von {n} Ziffern liegt deutlich über dem typischen Bereich Erwachsener von etwa 4 bis 5.",
+    mem_res_b_mid:"Eine Rückwärtsspanne von {n} Ziffern liegt im typischen Bereich Erwachsener von etwa 4 bis 5.",
+    mem_res_b_low:"Eine Rückwärtsspanne von {n} liegt unter dem typischen Bereich Erwachsener von etwa 4 bis 5. Ziffern umzukehren fällt bei Müdigkeit oder Ablenkung schwerer, versuch es ausgeruht noch einmal.",
+    mem_band_note:"Diese Bereiche sind ungefähre Werte aus veröffentlichter Forschung, keine mit diesem Test erhobenen Normen.",
+    mem_typical:"Typischer Bereich bei Erwachsenen",
 };

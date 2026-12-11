@@ -874,4 +874,12 @@ window.TRANSLATIONS.da = {
     eq_r_m_lo:"Efter din egen vurdering er stærke følelser svære at dæmpe. Langsom vejrtrækning, en kort gåtur eller at skrive tanken ned kan tage toppen af; hvis de ofte tager over, hjælper det at tale med en fagperson.",
     b5_pct_line:"Højere end {p} % af sammenligningsgruppen",
     b5_norm_note:"Procenterne sammenligner din råscore med {n} mennesker, der besvarede de samme 50 udsagn online hos Open-Source Psychometrics Project (2016–2018). De er frivillige, ikke en repræsentativ stikprøve af befolkningen.",
+    mem_mode_fwd:"Fremad: gentag i samme rækkefølge",
+    mem_mode_bwd:"Baglæns: gentag i omvendt rækkefølge",
+    mem_type_bwd:"Skriv rækken i omvendt rækkefølge:",
+    mem_res_b_high:"Et baglæns spænd på {n} cifre ligger klart over det typiske interval for voksne på omkring 4–5.",
+    mem_res_b_mid:"Et baglæns spænd på {n} cifre ligger inden for det typiske interval for voksne på omkring 4–5.",
+    mem_res_b_low:"Et baglæns spænd på {n} ligger under det typiske interval for voksne på omkring 4–5. Det er sværere at vende cifre, når man er træt eller distraheret; prøv igen udhvilet.",
+    mem_band_note:"Disse intervaller er omtrentlige og stammer fra publiceret forskning, ikke normer indsamlet med denne test.",
+    mem_typical:"Typisk interval for voksne",
 };

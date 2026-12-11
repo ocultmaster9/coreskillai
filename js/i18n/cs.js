@@ -874,4 +874,12 @@ window.TRANSLATIONS.cs = {
     eq_r_m_lo:"Podle vlastního hodnocení se silné pocity těžko zklidňují. Pomalé dýchání, krátká procházka nebo zapsání myšlenky je mohou zmírnit; pokud vás často zahlcují, pomáhá rozhovor s odborníkem.",
     b5_pct_line:"Výš než {p} % srovnávací skupiny",
     b5_norm_note:"Procenta srovnávají váš hrubý skór s {n} lidmi, kteří online odpověděli na stejných 50 výroků v rámci Open-Source Psychometrics Project (2016–2018). Jsou to dobrovolníci, ne reprezentativní vzorek populace.",
+    mem_mode_fwd:"Dopředu: zopakujte ve stejném pořadí",
+    mem_mode_bwd:"Pozpátku: zopakujte v obráceném pořadí",
+    mem_type_bwd:"Napište řadu v obráceném pořadí:",
+    mem_res_b_high:"Rozsah pozpátku {n} číslic je výrazně nad typickým rozmezím dospělých, asi 4–5.",
+    mem_res_b_mid:"Rozsah pozpátku {n} číslic je v typickém rozmezí dospělých, asi 4–5.",
+    mem_res_b_low:"Rozsah pozpátku {n} je pod typickým rozmezím dospělých, asi 4–5. Obracet číslice je těžší při únavě či rozptýlení; zkuste to znovu odpočatí.",
+    mem_band_note:"Tato pásma jsou přibližná, převzatá z publikovaného výzkumu, nejde o normy získané tímto testem.",
+    mem_typical:"Typické rozmezí u dospělých",
 };

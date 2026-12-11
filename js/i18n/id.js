@@ -874,4 +874,12 @@ window.TRANSLATIONS.id = {
     eq_r_m_lo:"Menurut penilaian Anda sendiri, perasaan yang kuat sulit diredakan. Napas pelan, jalan singkat, atau menuliskan pikiran dapat meredakannya; jika sering terasa membanjiri, berbicara dengan profesional akan membantu.",
     b5_pct_line:"Lebih tinggi dari {p}% kelompok pembanding",
     b5_norm_note:"Persentase membandingkan skor mentah Anda dengan {n} orang yang menjawab 50 pernyataan yang sama secara daring di Open-Source Psychometrics Project (2016–2018). Mereka sukarelawan, bukan sampel representatif dari populasi.",
+    mem_mode_fwd:"Maju: ulangi dengan urutan yang sama",
+    mem_mode_bwd:"Mundur: ulangi dengan urutan terbalik",
+    mem_type_bwd:"Ketik urutan secara terbalik:",
+    mem_res_b_high:"Rentang mundur {n} digit jauh di atas kisaran khas orang dewasa, sekitar 4–5.",
+    mem_res_b_mid:"Rentang mundur {n} digit berada dalam kisaran khas orang dewasa, sekitar 4–5.",
+    mem_res_b_low:"Rentang mundur {n} berada di bawah kisaran khas orang dewasa, sekitar 4–5. Membalik digit lebih sulit saat lelah atau terganggu; coba lagi setelah beristirahat.",
+    mem_band_note:"Kisaran ini perkiraan dari penelitian yang dipublikasikan, bukan norma yang dikumpulkan dengan tes ini.",
+    mem_typical:"Kisaran khas orang dewasa",
 };

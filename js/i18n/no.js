@@ -874,4 +874,12 @@ window.TRANSLATIONS.no = {
     eq_r_m_lo:"Etter din egen vurdering er sterke følelser vanskelige å roe. Langsom pust, en kort tur eller å skrive ned tanken kan dempe dem; om de ofte tar overhånd, hjelper det å snakke med en fagperson.",
     b5_pct_line:"Høyere enn {p} % av sammenligningsgruppen",
     b5_norm_note:"Prosentene sammenligner råskåren din med {n} personer som besvarte de samme 50 påstandene på nett hos Open-Source Psychometrics Project (2016–2018). De er frivillige, ikke et representativt utvalg av befolkningen.",
+    mem_mode_fwd:"Forlengs: gjenta i samme rekkefølge",
+    mem_mode_bwd:"Baklengs: gjenta i omvendt rekkefølge",
+    mem_type_bwd:"Skriv rekken i omvendt rekkefølge:",
+    mem_res_b_high:"Et baklengs spenn på {n} sifre ligger klart over det typiske intervallet for voksne på rundt 4–5.",
+    mem_res_b_mid:"Et baklengs spenn på {n} sifre ligger innenfor det typiske intervallet for voksne på rundt 4–5.",
+    mem_res_b_low:"Et baklengs spenn på {n} ligger under det typiske intervallet for voksne på rundt 4–5. Det er vanskeligere å snu sifre når man er sliten eller distrahert; prøv igjen uthvilt.",
+    mem_band_note:"Disse intervallene er omtrentlige og kommer fra publisert forskning, ikke normer samlet inn med denne testen.",
+    mem_typical:"Typisk intervall for voksne",
 };

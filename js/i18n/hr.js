@@ -874,4 +874,12 @@ window.TRANSLATIONS.hr = {
     eq_r_m_lo:"Prema vlastitoj procjeni, jake osjećaje teško je smiriti. Sporo disanje, kratka šetnja ili zapisivanje misli mogu ublažiti; ako vas često preplave, pomaže razgovor sa stručnjakom.",
     b5_pct_line:"Više od {p} % usporedne skupine",
     b5_norm_note:"Postoci uspoređuju vaš sirovi rezultat s {n} ljudi koji su online odgovorili na istih 50 tvrdnji u sklopu Open-Source Psychometrics Projecta (2016.–2018.). To su dobrovoljci, a ne reprezentativni uzorak populacije.",
+    mem_mode_fwd:"Unaprijed: ponovite istim redom",
+    mem_mode_bwd:"Unatrag: ponovite obrnutim redom",
+    mem_type_bwd:"Upišite niz obrnutim redom:",
+    mem_res_b_high:"Raspon unatrag od {n} znamenki znatno je iznad uobičajenog raspona odraslih, oko 4–5.",
+    mem_res_b_mid:"Raspon unatrag od {n} znamenki unutar je uobičajenog raspona odraslih, oko 4–5.",
+    mem_res_b_low:"Raspon unatrag od {n} ispod je uobičajenog raspona odraslih, oko 4–5. Obrtanje znamenki teže je kad ste umorni ili rastreseni; pokušajte ponovno odmorni.",
+    mem_band_note:"Ovi su rasponi približni, preuzeti iz objavljenih istraživanja, a ne norme prikupljene ovim testom.",
+    mem_typical:"Uobičajeni raspon kod odraslih",
 };

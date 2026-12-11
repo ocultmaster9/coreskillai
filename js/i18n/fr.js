@@ -883,4 +883,12 @@ window.TRANSLATIONS.fr = {
     eq_r_m_lo:"D'après vous, les émotions fortes sont difficiles à maîtriser. Respirer lentement, marcher un peu ou écrire la pensée peut adoucir ; si cela vous submerge souvent, en parler à un professionnel aide.",
     b5_pct_line:"Plus élevé que {p} % du groupe de comparaison",
     b5_norm_note:"Les pourcentages comparent votre score brut à {n} personnes qui ont répondu en ligne aux mêmes 50 affirmations sur l'Open-Source Psychometrics Project (2016–2018). Ce sont des volontaires, pas un échantillon représentatif de la population.",
+    mem_mode_fwd:"Endroit : répéter dans le même ordre",
+    mem_mode_bwd:"Envers : répéter dans l'ordre inverse",
+    mem_type_bwd:"Tapez la séquence dans l'ordre inverse :",
+    mem_res_b_high:"Un empan envers de {n} chiffres est nettement au-dessus de la fourchette habituelle chez l'adulte, d'environ 4 à 5.",
+    mem_res_b_mid:"Un empan envers de {n} chiffres se situe dans la fourchette habituelle chez l'adulte, d'environ 4 à 5.",
+    mem_res_b_low:"Un empan envers de {n} est en dessous de la fourchette habituelle chez l'adulte, d'environ 4 à 5. Inverser des chiffres est plus difficile quand on est fatigué ou distrait ; réessayez reposé.",
+    mem_band_note:"Ces fourchettes sont des repères approximatifs tirés de recherches publiées, pas des normes établies avec ce test.",
+    mem_typical:"Fourchette habituelle chez l'adulte",
 };
