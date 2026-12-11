@@ -306,8 +306,18 @@
     // Instead, walk a target ladder across the whole observed range and take the
     // nearest unused item at each rung. That turns the test into a real ramp,
     // which is what makes an ability estimate possible at both ends.
+    // CALIBRATED CEILING (2026-12-11). Our own data (849 completed attempts,
+    // /test-data-report/) showed rule combinations costing more than about 7
+    // were answered at close to chance (18-24% vs 17%) with item-total
+    // correlations of 0.05-0.18: they added noise, not information. The ladder
+    // now tops out at MAX_DIFFICULTY, where success was still about 30% and
+    // discrimination about 0.2. Logged per item as `difficulty`, so attempts
+    // before and after this change can be told apart.
+    const MAX_DIFFICULTY = 7;
+    const capped = pool.filter(it => it.difficulty <= MAX_DIFFICULTY);
+    if (capped.length >= n) { pool.length = 0; Array.prototype.push.apply(pool, capped); }
     pool.sort((a, b) => a.difficulty - b.difficulty);
-    const lo = pool[0].difficulty, hi = pool[pool.length - 1].difficulty;
+    const lo = pool[0].difficulty, hi = Math.min(MAX_DIFFICULTY, pool[pool.length - 1].difficulty);
     const used = new Set();
     const chosen = [];
     for (let i = 0; i < n; i++) {
