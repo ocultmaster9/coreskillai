@@ -1343,12 +1343,32 @@ function normalCDF(z){
   return z>=0?1-d:d;
 }
 function label(total){
-  if(total>=130) return{text:_t('rt_r_exceptional','Exceptional')+' ❤️',color:'#6366f1'};
-  if(total>=115) return{text:_t('rt_r_superior','Superior'),color:'#8b5cf6'};
-  if(total>=105) return{text:_t('rt_r_above','Above Average'),color:'#10b981'};
-  if(total>=95)  return{text:_t('rt_r_average','Average'),color:'#06b6d4'};
-  if(total>=85)  return{text:_t('rt_r_below','Below Average'),color:'#f59e0b'};
-  return{text:_t('rt_r_practice','Keep Practicing'),color:'#ef4444'};
+  // 100 is the midpoint of the answer scale, not a population average.
+  if(total>=130) return{text:_t('eq_l_vhigh','Very high self-rating'),color:'#6366f1'};
+  if(total>=115) return{text:_t('eq_l_high','High self-rating'),color:'#8b5cf6'};
+  if(total>=105) return{text:_t('eq_l_above','Above the scale midpoint'),color:'#10b981'};
+  if(total>=95)  return{text:_t('eq_l_mid','Around the scale midpoint'),color:'#06b6d4'};
+  if(total>=85)  return{text:_t('eq_l_below','Below the scale midpoint'),color:'#f59e0b'};
+  return{text:_t('eq_l_low','Low self-rating'),color:'#ef4444'};
+}
+const EQ_TIP_EN={
+  p_hi:"You see yourself as quick to read faces, voices and moods. Check it now and then by asking people whether your read of them was right.",
+  p_mid:"You pick up many emotional cues but miss some. In conversations, notice the face and tone for a moment before you reply.",
+  p_lo:"By your own account, reading other people's feelings does not come easily. A simple question such as How are you finding this? fills the gap.",
+  u_hi:"You feel able to put your moods to work. Keep matching mood to task: big-picture ideas when upbeat, careful checking when calm.",
+  u_mid:"Sometimes your feelings help your thinking and sometimes they get in the way. Before a task, notice your mood and ask whether it suits the job.",
+  u_lo:"You rarely feel that your emotions help you think or get going. Start with a five-minute piece of the task and let momentum build.",
+  n_hi:"You rate your grasp of how emotions arise and change as strong. Use it when things get tense: consider what may lie behind a reaction before you respond.",
+  n_mid:"You understand many emotional patterns, but some still puzzle you. When a reaction surprises you, ask what the person may have expected or lost.",
+  n_lo:"Other people's emotions often seem hard to explain. Learning more precise emotion words, such as annoyed, frustrated or resentful, makes patterns easier to see.",
+  m_hi:"You feel able to calm yourself and help others. Keep the habits that work, and notice when you are taking on other people's stress.",
+  m_mid:"You manage emotions well on some days and less well on others. Putting the feeling into words and taking a short pause both loosen its grip.",
+  m_lo:"By your own account, strong feelings are hard to steady. Slow breathing, a short walk or writing the thought down can take the edge off; if it often feels overwhelming, talking to a professional helps."
+};
+function eqTip(b,score){
+  const lvl=score>=115?'hi':score<85?'lo':'mid';
+  const k=b.toLowerCase()+'_'+lvl;
+  return _t('eq_r_'+k, EQ_TIP_EN[k]);
 }
 
 function renderShell(){
@@ -1410,6 +1430,7 @@ function showResults(){
       <div class="trait-bar-top"><span class="trait-name" style="color:${info.color}">${bname}</span><span class="trait-pct">EQ ${eq}</span></div>
       <div class="trait-bar-track"><div class="trait-bar-fill" style="width:${bp}%;background:${info.color}"></div></div>
       <p style="font-size:.78rem;color:var(--text-2);margin-top:5px">${bdesc}</p>
+      <p style="font-size:.85rem;color:var(--text-1);margin-top:6px;line-height:1.55">${eqTip(b,eq)}</p>
     </div>`;
   }).join('');
 
@@ -1426,13 +1447,13 @@ function showResults(){
     </div>
     <div class="result-info">
       <h2>${text}</h2>
-      <p class="result-desc">${totalEQ>=115?_t('eq_res_high',"Your emotional intelligence is genuinely high. You read, use and manage emotions with exceptional skill — a strong predictor of relationship quality and teamwork."):totalEQ>=95?_t('eq_res_mid',"Your EQ is solid and functional. You navigate emotions well in most situations, with room to deepen specific dimensions."):_t('eq_res_low',"Your EQ has room to grow. Emotional intelligence is one of the most trainable skills there is — labelling feelings precisely and deliberate practice both show measurable gains.")}</p>
+      <p class="result-desc">${totalEQ>=115?_t('eq_res_high',"Your answers describe strong emotional skills in most areas. This is how you see yourself; people who know you well can tell you whether they see the same."):totalEQ>=95?_t('eq_res_mid',"Your answers describe solid emotional skills, with some areas stronger than others. The notes below show where practice would help most."):_t('eq_res_low',"Your answers describe emotional skills you find hard at the moment. These skills can be learned, and the notes below suggest where to start.")}</p>
     </div>
   </div>
   <div class="trait-bars" style="margin-top:20px">${bars}</div>
   <div class="result-breakdown" style="margin-top:20px">
     ${ORDER.map(b=>`<div class="breakdown-item"><div class="b-label">${_t('eq_b_'+b.toLowerCase(),BRANCHES[b].name)}</div><div class="b-val" style="color:${BRANCHES[b].color}">${eqScores[b]}</div></div>`).join('')}
-    <div class="breakdown-item"><div class="b-label">${_t('eq_result_label',"EQ Score")}</div><div class="b-val" style="color:${color}">${totalEQ}</div><div class="b-sub">${_t('rt_average',"Average")}: 100</div></div>
+    <div class="breakdown-item"><div class="b-label">${_t('eq_result_label',"EQ Score")}</div><div class="b-val" style="color:${color}">${totalEQ}</div><div class="b-sub">${_t('eq_mid100',"Scale midpoint: 100")}</div></div>
   </div>
   <div class="share-row">
     <button class="share-btn" id="share-copy" onclick="EQTest.copy()">📋 ${_t('share_copy',"Copy Result")}</button>
