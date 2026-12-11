@@ -186,7 +186,10 @@ def patch_nav_footer(h):
 
 def put_block(h, key, block, anchor):
     """Insert/replace <!--key-->...<!--/key--> immediately before `anchor`."""
-    pat = re.compile(r'<!--%s-->.*?<!--/%s-->\n?' % (key, key), re.S)
+    # (?!...) keeps a stray opening marker earlier in the page from swallowing
+    # everything up to the real block (it deleted the EN anxiety/depression
+    # articles on 2026-12-11).
+    pat = re.compile(r'<!--%s-->(?:(?!<!--%s-->).)*?<!--/%s-->\n?' % (key, key, key), re.S)
     new = '<!--%s-->\n%s\n<!--/%s-->\n' % (key, block, key)
     if pat.search(h): return pat.sub(lambda m: new, h, count=1)
     i = h.rindex(anchor)

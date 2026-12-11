@@ -20,7 +20,7 @@
 <tr><td><a href="/tests/focus/">Focus (Stroop)</a></td><td>32 trials, half incongruent</td><td>Interference: median incongruent minus median congruent time, correct trials only</td><td>No. Model centred on 120 ms</td></tr>
 <tr><td><a href="/tests/color-vision/">Colour vision</a></td><td>4 rows of 8 movable hue chips</td><td>Total error score, converted to bands</td><td>No. Screens are not calibrated</td></tr>
 <tr><td><a href="/tests/typing/">Typing</a></td><td>60 seconds, real text</td><td>Net WPM (or characters per minute) and accuracy</td><td>No. Reference curve near 52–55 WPM for Latin scripts</td></tr>
-<tr><td><a href="/tests/big-five/">Big Five</a></td><td>50 IPIP items, 10 per trait</td><td>Raw 10–50 per trait, shown out of 100</td><td>No. Not a percentile</td></tr>
+<tr><td><a href="/tests/big-five/">Big Five</a></td><td>50 IPIP items, 10 per trait</td><td>Raw 10–50 per trait, shown out of 100, plus a percentile</td><td>Compared with 603,322 online respondents to the same items (Open-Source Psychometrics Project); volunteers, not a representative sample</td></tr>
 <tr><td><a href="/tests/eq/">Emotional intelligence</a></td><td>28 self-report statements, 7 per branch</td><td>Branch scores 60–140; overall is their average</td><td>No. Self-rating, not a percentile</td></tr>
 </tbody></table></div>
 
@@ -30,7 +30,7 @@
 <h3>Converting to a scale</h3>
 <p>The corrected proportion is placed on a normal scale under a stated assumption. For the IQ test, that gives a figure with mean 100 and standard deviation 15, which is then limited to the range our short test can support. These conversions are assumptions, not norm tables, and we label them as such.</p>
 <h3>Confidence intervals</h3>
-<p>Every test score has error. For the IQ test we assume a reliability of 0.85 (typical for matrix tests of this length), which gives a standard error of measurement of 15 × √(1 − 0.85) ≈ 5.8 points and a 95% interval of about ±11. This reliability is an assumption until we can estimate it from data.</p>
+<p>Every test score has error. For the IQ test, reliability is now measured from our own anonymous data: KR-20 = 0.72 from 849 completed attempts, which gives a standard error of measurement of 15 × √(1 − 0.72) ≈ 8 points and a 95% interval of about ±16. The mental rotation test measures 0.94. The details, including the items that do not work well yet, are in our <a href="/test-data-report/">test data report</a>.</p>
 <h3>Medians, filters and caps</h3>
 <p>Reaction times and Stroop times are skewed, with a few very slow trials, so we use medians. We drop responses that are too fast to be real reactions (anticipations) and responses so slow that they are lapses. A run is scored only if enough valid trials remain.</p>
 
@@ -38,7 +38,7 @@
 <p>Where we cite a number, it comes from a source named on the page. Examples: about 52 WPM average typing speed (Dhakal et al., 2018, 168,000 participants); about 8% of men and 0.5% of women of Northern European descent with a red-green deficiency (Birch, 2012); a working memory capacity of about four chunks (Cowan, 2001). Our own articles list their sources at the end.</p>
 
 <h2>What data we collect</h2>
-<p>Results are computed in your browser. The IQ, pattern recognition and mental rotation tests can also send anonymous item-level data: which puzzle rules appeared, whether each was answered correctly, timings, the total score, the language and the date. We store no name, email, IP address, cookie or device identifier. Our aim is to use this to estimate item difficulty and reliability, so that the figures in the table above can eventually be measured instead of assumed. See the <a href="/privacy/">privacy policy</a> for the full statement.</p>
+<p>Results are computed in your browser. The IQ and mental rotation tests can also send anonymous item-level data: which puzzle rules appeared, whether each was answered correctly, timings, the total score, the language and the date. We store no name, email, IP address, cookie or device identifier. Our aim is to use this to estimate item difficulty and reliability, so that the figures in the table above can eventually be measured instead of assumed. See the <a href="/privacy/">privacy policy</a> for the full statement.</p>
 
 <h2>How we write and check content</h2>
 <ul>

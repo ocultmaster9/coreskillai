@@ -57,11 +57,11 @@ function scoreToIQ(raw){
 function isBelowFloor(raw){ return raw <= N_ITEMS/N_OPTIONS + 1; }
 
 // Standard error of measurement: SEM = SD * sqrt(1 - reliability).
-// Matrix tests of this length typically land near alpha = .85, which gives
-// SEM ≈ 15 * sqrt(.15) ≈ 5.8, so a 95% interval is roughly ±11 points. Showing
-// that band is the single biggest honesty difference between this test and the
-// competition, all of whom report a bare number they cannot justify.
-const SEM = 5.8;
+// Reliability is MEASURED on our own data: KR-20 = .72 from 849 completed
+// attempts (D1 coreskillai-responses, 2026-12-11; see /test-data-report/).
+// SEM = 15 * sqrt(.28) ≈ 8.0, so the 95% interval is about ±16 points.
+// (It used to assume .85 / SEM 5.8 / ±11, which was too narrow.)
+const SEM = 8.0;
 function confInterval(iq){
   const half = Math.round(1.96*SEM);
   return [Math.max(55, iq-half), Math.min(145, iq+half)];

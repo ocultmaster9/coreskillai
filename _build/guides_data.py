@@ -95,8 +95,11 @@ PAGES = [
  dict(slug='adult-adhd-test', kind='ref', min=7, tests=[], ref=['methodology'], rel_tests=['depression', 'anxiety', 'focus'], published='2026-12-02', published_human='December 2, 2026',
       title='Adult ADHD Test: The WHO ASRS v1.1 Six-Question Self-Report Scale',
       desc='Answer the six-question ASRS v1.1, the adult ADHD scale developed with the WHO, and see your 0-24 score and what the published research says it means. Free, private, not a diagnosis.'),
+ dict(slug='test-data-report', kind='ref', min=8, tests=['iq', 'rotation'], ref=['methodology', 'are-online-iq-tests-accurate'], published='2026-12-11', published_human='December 11, 2026',
+      title='Our Own Test Data: Reliability and Item Difficulty for the IQ and Mental Rotation Tests',
+      desc='What 1,109 anonymous completed attempts show about how consistent our IQ and mental rotation tests are, which items work, which do not, and what we changed.'),
  # ---- standalone ----
- dict(slug='methodology', kind='page', min=7, tests=[], ref=['iq-score-chart', 'digit-span-norms', 'reaction-time-by-age', 'average-typing-speed', 'big-five-score-meaning', 'adult-adhd-test'],
+ dict(slug='methodology', kind='page', min=7, tests=[], ref=['iq-score-chart', 'digit-span-norms', 'reaction-time-by-age', 'average-typing-speed', 'big-five-score-meaning', 'adult-adhd-test', 'test-data-report'],
       title='Methodology: How CoreSkillAI Tests Are Built and Scored',
       desc='How each CoreSkillAI test is designed, how scores and percentiles are calculated, what the limits are, and how we handle corrections.'),
 ]
