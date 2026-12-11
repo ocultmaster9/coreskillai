@@ -872,4 +872,6 @@ window.TRANSLATIONS.et = {
     eq_r_m_hi:"Tunned, et suudad end rahustada ja teisi aidata. Hoia alles toimivad harjumused ja märka, millal võtad üle teiste stressi.",
     eq_r_m_mid:"Mõnel päeval tuled emotsioonidega hästi toime, teisel halvemini. Tunde sõnastamine ja lühike paus vähendavad mõlemad selle haaret.",
     eq_r_m_lo:"Sinu enda hinnangul on tugevaid tundeid raske vaigistada. Aeglane hingamine, lühike jalutuskäik või mõtte kirjapanek võivad leevendada; kui need sind sageli üle ujutavad, aitab vestlus spetsialistiga.",
+    b5_pct_line:"Kõrgem kui {p}% võrdlusrühmast",
+    b5_norm_note:"Protsendid võrdlevad sinu toorskoori {n} inimesega, kes vastasid samadele 50 väitele veebis Open-Source Psychometrics Projecti lehel (2016–2018). Nad on vabatahtlikud, mitte rahvastiku esinduslik valim.",
 };

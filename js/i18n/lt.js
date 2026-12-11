@@ -872,4 +872,6 @@ window.TRANSLATIONS.lt = {
     eq_r_m_hi:"Jaučiate, kad galite nusiraminti ir padėti kitiems. Išlaikykite veikiančius įpročius ir pastebėkite, kada perimate kitų stresą.",
     eq_r_m_mid:"Kai kuriomis dienomis su emocijomis susitvarkote gerai, kitomis prasčiau. Įvardyti jausmą žodžiais ir trumpa pauzė abu sumažina jo gniaužtus.",
     eq_r_m_lo:"Jūsų pačių vertinimu, stiprius jausmus sunku nuraminti. Lėtas kvėpavimas, trumpas pasivaikščiojimas ar minties užrašymas gali padėti; jei dažnai užlieja, padeda pokalbis su specialistu.",
+    b5_pct_line:"Daugiau nei {p} % palyginamosios grupės",
+    b5_norm_note:"Procentai lygina jūsų neapdorotą balą su {n} žmonių, internetu atsakiusių į tuos pačius 50 teiginių Open-Source Psychometrics Project svetainėje (2016–2018). Tai savanoriai, o ne reprezentatyvi gyventojų imtis.",
 };

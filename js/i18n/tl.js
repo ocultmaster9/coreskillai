@@ -872,4 +872,6 @@ window.TRANSLATIONS.tl = {
     eq_r_m_hi:"Pakiramdam mo ay kaya mong pakalmahin ang sarili at tulungan ang iba. Panatilihin ang mga gawing gumagana, at pansinin kapag inaako mo ang stress ng iba.",
     eq_r_m_mid:"May mga araw na mahusay mong napapamahalaan ang emosyon, may mga araw na hindi gaano. Ang pagsasalita ng damdamin at maikling paghinto ay parehong nagpapaluwag sa kapit nito.",
     eq_r_m_lo:"Ayon sa sarili mong pagtatasa, mahirap pakalmahin ang matitinding damdamin. Mabagal na paghinga, maikling lakad o pagsulat ng iniisip ay makatutulong; kung madalas kang nalulunod dito, makatutulong ang pakikipag-usap sa isang propesyonal.",
+    b5_pct_line:"Mas mataas kaysa {p}% ng pangkat ng paghahambing",
+    b5_norm_note:"Inihahambing ng mga porsiyento ang raw score mo sa {n} taong sumagot online sa parehong 50 pahayag sa Open-Source Psychometrics Project (2016–2018). Mga boluntaryo sila, hindi kinatawang sample ng populasyon.",
 };

@@ -872,4 +872,6 @@ window.TRANSLATIONS.ms = {
     eq_r_m_hi:"Anda rasa mampu menenangkan diri dan membantu orang lain. Kekalkan tabiat yang berkesan, dan sedari bila anda menanggung tekanan orang lain.",
     eq_r_m_mid:"Ada hari anda mengurus emosi dengan baik, ada hari kurang. Menamakan perasaan dengan kata-kata dan berhenti seketika kedua-duanya melonggarkan cengkamannya.",
     eq_r_m_lo:"Menurut penilaian anda sendiri, perasaan yang kuat sukar ditenangkan. Pernafasan perlahan, berjalan sebentar atau menulis fikiran boleh meredakannya; jika ia kerap menenggelamkan anda, bercakap dengan profesional membantu.",
+    b5_pct_line:"Lebih tinggi daripada {p}% kumpulan perbandingan",
+    b5_norm_note:"Peratusan membandingkan skor mentah anda dengan {n} orang yang menjawab 50 pernyataan yang sama dalam talian di Open-Source Psychometrics Project (2016–2018). Mereka sukarelawan, bukan sampel yang mewakili populasi.",
 };

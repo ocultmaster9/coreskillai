@@ -5,7 +5,7 @@ const fs=require('fs'),path=require('path');const {JSDOM,VirtualConsole}=require
 const ROOT=process.env.ROOT||path.resolve(__dirname,'..');
 const SKIP=/adsbygoogle|googletagmanager|googlesyndication|fundingchoices|cloudflareinsights/i;
 const NONLAT={ar:1,fa:1,he:1,ja:1,zh:1,ko:1,ru:1,uk:1,bg:1,sr:1,mk:1,el:1,hi:1,th:1};
-const LATIN_OK=/^(CoreSkillAI|Google|IQ|EQ|WPM|CPM|CPS|MBTI|AI|SD|Stroop|Raven|Miller|Goldberg|IPIP|MSCEIT|WAIS|Binet|Ishihara|Farnsworth|Munsell|OCEAN|Mayer|Salovey|Caruso|QWERTY|ms|min|Hz|kHz|dB|logMAR|GAD|PHQ|ASRS|Snellen|ECR|RIASEC|IASP|NYU|Harvard|Pfizer|Spitzer|Williams|Kroenke|Kessler|Cochrane|Holland|Chapman|Fraley|Brennan|Shaver|Jung|Myers|Briggs|cm|mm|px|Hz|Bay|Area|Scale|O\*NET|ONET|LogMAR|Sloan|ETDRS|CBT|Samaritans)$/i;
+const LATIN_OK=/^(CoreSkillAI|Google|IQ|EQ|WPM|CPM|CPS|MBTI|AI|SD|Stroop|Raven|Miller|Goldberg|IPIP|MSCEIT|WAIS|Binet|Ishihara|Farnsworth|Munsell|OCEAN|Mayer|Salovey|Caruso|QWERTY|ms|min|Hz|kHz|dB|logMAR|GAD|PHQ|ASRS|Snellen|ECR|RIASEC|IASP|NYU|Harvard|Pfizer|Spitzer|Williams|Kroenke|Kessler|Cochrane|Holland|Chapman|Fraley|Brennan|Shaver|Jung|Myers|Briggs|cm|mm|px|Hz|Bay|Area|Scale|O\*NET|ONET|LogMAR|Sloan|ETDRS|CBT|Samaritans|Open|Source|Psychometrics|Project)$/i;
 function load(lang,test){
   const rel=(lang==='en'?'':lang+'/')+test+'/index.html';
   let html=fs.readFileSync(path.join(ROOT,rel),'utf8');

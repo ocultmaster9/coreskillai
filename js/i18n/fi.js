@@ -872,4 +872,6 @@ window.TRANSLATIONS.fi = {
     eq_r_m_hi:"Koet pystyväsi rauhoittumaan ja auttamaan muita. Pidä kiinni toimivista tavoista ja huomaa, milloin otat kantaasi muiden stressiä.",
     eq_r_m_mid:"Joinain päivinä hallitset tunteesi hyvin, toisina huonommin. Tunteen pukeminen sanoiksi ja lyhyt tauko löysäävät molemmat sen otetta.",
     eq_r_m_lo:"Oman arviosi mukaan voimakkaita tunteita on vaikea tasata. Hidas hengitys, lyhyt kävely tai ajatuksen kirjoittaminen voivat lievittää; jos ne usein vievät mukanaan, apua on keskustelusta ammattilaisen kanssa.",
+    b5_pct_line:"Korkeampi kuin {p} % vertailuryhmästä",
+    b5_norm_note:"Prosentit vertaavat raakapistemäärääsi {n} ihmiseen, jotka vastasivat samoihin 50 väittämään verkossa Open-Source Psychometrics Projectissa (2016–2018). He ovat vapaaehtoisia, eivät väestöä edustava otos.",
 };

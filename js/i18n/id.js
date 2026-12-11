@@ -872,4 +872,6 @@ window.TRANSLATIONS.id = {
     eq_r_m_hi:"Anda merasa mampu menenangkan diri dan membantu orang lain. Pertahankan kebiasaan yang berhasil, dan sadari saat Anda ikut menanggung stres orang lain.",
     eq_r_m_mid:"Ada hari Anda mengelola emosi dengan baik, ada hari kurang. Menamai perasaan dengan kata-kata dan jeda singkat sama-sama melonggarkan cengkeramannya.",
     eq_r_m_lo:"Menurut penilaian Anda sendiri, perasaan yang kuat sulit diredakan. Napas pelan, jalan singkat, atau menuliskan pikiran dapat meredakannya; jika sering terasa membanjiri, berbicara dengan profesional akan membantu.",
+    b5_pct_line:"Lebih tinggi dari {p}% kelompok pembanding",
+    b5_norm_note:"Persentase membandingkan skor mentah Anda dengan {n} orang yang menjawab 50 pernyataan yang sama secara daring di Open-Source Psychometrics Project (2016–2018). Mereka sukarelawan, bukan sampel representatif dari populasi.",
 };

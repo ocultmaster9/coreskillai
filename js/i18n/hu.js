@@ -872,4 +872,6 @@ window.TRANSLATIONS.hu = {
     eq_r_m_hi:"Úgy érzi, meg tud nyugodni és segíteni másoknak. Tartsa meg a működő szokásokat, és vegye észre, mikor veszi át mások stresszét.",
     eq_r_m_mid:"Egyes napokon jól kezeli az érzelmeit, máskor kevésbé. Ha szavakba önti az érzést és rövid szünetet tart, mindkettő enyhíti a szorítását.",
     eq_r_m_lo:"Saját értékelése szerint az erős érzéseket nehéz lecsillapítani. A lassú légzés, egy rövid séta vagy a gondolat leírása enyhíthet rajtuk; ha gyakran elárasztják, segít egy szakemberrel beszélni.",
+    b5_pct_line:"Az összehasonlító csoport {p}%-ánál magasabb",
+    b5_norm_note:"A százalékok a nyers pontszámát {n} emberrel vetik össze, akik online ugyanarra az 50 állításra válaszoltak az Open-Source Psychometrics Project oldalán (2016–2018). Ők önkéntesek, nem a népesség reprezentatív mintája.",
 };

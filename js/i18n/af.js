@@ -872,4 +872,6 @@ window.TRANSLATIONS.af = {
     eq_r_m_hi:"Jy voel jy kan jouself kalmeer en ander help. Behou die gewoontes wat werk, en let op wanneer jy ander se stres op jou neem.",
     eq_r_m_mid:"Party dae hanteer jy emosies goed, ander dae minder. Om die gevoel in woorde te sit en 'n kort pouse te neem, verslap albei sy greep.",
     eq_r_m_lo:"Volgens jou eie beoordeling is sterk gevoelens moeilik om te bedaar. Stadige asemhaling, 'n kort stappie of om die gedagte neer te skryf kan help; as dit jou dikwels oorweldig, help dit om met 'n kundige te praat.",
+    b5_pct_line:"Hoër as {p}% van die vergelykingsgroep",
+    b5_norm_note:"Die persentasies vergelyk jou rou telling met {n} mense wat dieselfde 50 stellings aanlyn by die Open-Source Psychometrics Project beantwoord het (2016–2018). Hulle is vrywilligers, nie 'n verteenwoordigende steekproef van die bevolking nie.",
 };

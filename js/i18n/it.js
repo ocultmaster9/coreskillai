@@ -872,4 +872,6 @@ window.TRANSLATIONS.it = {
     eq_r_m_hi:"Ti senti in grado di calmarti e di aiutare gli altri. Mantieni le abitudini che funzionano e nota quando ti fai carico dello stress altrui.",
     eq_r_m_mid:"Alcuni giorni gestisci bene le emozioni, altri meno. Mettere il sentimento in parole e fare una breve pausa ne allentano la presa.",
     eq_r_m_lo:"Secondo la tua valutazione, le emozioni forti sono difficili da calmare. Respirare lentamente, fare due passi o scrivere il pensiero può attenuarle; se ti travolgono spesso, parlarne con un professionista aiuta.",
+    b5_pct_line:"Più alto del {p}% del gruppo di confronto",
+    b5_norm_note:"Le percentuali confrontano il tuo punteggio grezzo con {n} persone che hanno risposto online alle stesse 50 affermazioni sull'Open-Source Psychometrics Project (2016–2018). Sono volontari, non un campione rappresentativo della popolazione.",
 };

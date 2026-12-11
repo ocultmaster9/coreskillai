@@ -872,4 +872,6 @@ window.TRANSLATIONS.sw = {
     eq_r_m_hi:"Unahisi unaweza kujituliza na kuwasaidia wengine. Shikilia mazoea yanayofanya kazi, na tambua unapobeba msongo wa wengine.",
     eq_r_m_mid:"Siku nyingine unasimamia hisia vizuri, siku nyingine chini ya hapo. Kutaja hisia kwa maneno na kupumzika kidogo vyote hupunguza nguvu yake.",
     eq_r_m_lo:"Kwa tathmini yako mwenyewe, hisia kali ni ngumu kutuliza. Kupumua polepole, kutembea kidogo au kuandika wazo kunaweza kusaidia; zikikuzidi mara nyingi, kuzungumza na mtaalamu husaidia.",
+    b5_pct_line:"Juu kuliko {p}% ya kundi la ulinganisho",
+    b5_norm_note:"Asilimia zinalinganisha alama yako ghafi na watu {n} waliojibu mtandaoni kauli zilezile 50 katika Open-Source Psychometrics Project (2016–2018). Ni watu wa kujitolea, si sampuli inayowakilisha idadi ya watu.",
 };

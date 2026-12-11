@@ -872,4 +872,6 @@ window.TRANSLATIONS.tr = {
     eq_r_m_hi:"Kendinizi sakinleştirebildiğinizi ve başkalarına yardım edebildiğinizi hissediyorsunuz. İşe yarayan alışkanlıkları sürdürün ve başkalarının stresini üstlendiğiniz anları fark edin.",
     eq_r_m_mid:"Bazı günler duygularınızı iyi yönetiyorsunuz, bazı günler daha az. Duyguyu sözcüklere dökmek ve kısa bir ara vermek etkisini azaltır.",
     eq_r_m_lo:"Kendi değerlendirmenize göre güçlü duyguları yatıştırmak zor. Yavaş nefes, kısa bir yürüyüş ya da düşünceyi yazmak etkisini hafifletebilir; sık sık bunaltıyorsa bir uzmanla konuşmak yardımcı olur.",
+    b5_pct_line:"Karşılaştırma grubuna göre yüzdelik dilim: {p}",
+    b5_norm_note:"Yüzdeler ham puanınızı, Open-Source Psychometrics Project'te aynı 50 ifadeyi çevrim içi yanıtlayan {n} kişiyle karşılaştırır (2016–2018). Bunlar gönüllülerdir, nüfusu temsil eden bir örneklem değildir.",
 };

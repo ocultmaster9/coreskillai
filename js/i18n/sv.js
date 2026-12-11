@@ -872,4 +872,6 @@ window.TRANSLATIONS.sv = {
     eq_r_m_hi:"Du känner att du kan lugna dig själv och hjälpa andra. Behåll vanorna som fungerar och lägg märke till när du tar på dig andras stress.",
     eq_r_m_mid:"Vissa dagar hanterar du känslor bra, andra mindre bra. Att sätta ord på känslan och ta en kort paus minskar båda dess grepp.",
     eq_r_m_lo:"Enligt din egen bedömning är starka känslor svåra att stilla. Långsam andning, en kort promenad eller att skriva ner tanken kan dämpa dem; om de ofta tar över hjälper det att prata med en professionell.",
+    b5_pct_line:"Högre än {p} % av jämförelsegruppen",
+    b5_norm_note:"Procenten jämför din råpoäng med {n} personer som besvarade samma 50 påståenden online hos Open-Source Psychometrics Project (2016–2018). De är frivilliga, inte ett representativt urval av befolkningen.",
 };

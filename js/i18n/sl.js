@@ -872,4 +872,6 @@ window.TRANSLATIONS.sl = {
     eq_r_m_hi:"Čutite, da se znate pomiriti in pomagati drugim. Ohranite navade, ki delujejo, in opazite, kdaj prevzemate stres drugih.",
     eq_r_m_mid:"Nekatere dni dobro obvladujete čustva, druge manj. Poimenovati občutek z besedami in kratek premor oba zrahljata njegov prijem.",
     eq_r_m_lo:"Po lastni oceni močna čustva težko umirite. Počasno dihanje, kratek sprehod ali zapis misli jih lahko omilijo; če vas pogosto preplavijo, pomaga pogovor s strokovnjakom.",
+    b5_pct_line:"Višje od {p} % primerjalne skupine",
+    b5_norm_note:"Odstotki primerjajo vaš surovi rezultat z {n} ljudmi, ki so na spletu odgovorili na istih 50 trditev v okviru Open-Source Psychometrics Project (2016–2018). To so prostovoljci, ne reprezentativni vzorec prebivalstva.",
 };

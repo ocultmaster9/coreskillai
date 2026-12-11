@@ -881,4 +881,6 @@ window.TRANSLATIONS.fr = {
     eq_r_m_hi:"Vous vous sentez capable de vous apaiser et d'aider les autres. Gardez les habitudes qui marchent et remarquez quand vous prenez sur vous le stress des autres.",
     eq_r_m_mid:"Certains jours vous gérez bien vos émotions, d'autres moins. Mettre des mots sur le sentiment et faire une courte pause en réduisent tous deux l'emprise.",
     eq_r_m_lo:"D'après vous, les émotions fortes sont difficiles à maîtriser. Respirer lentement, marcher un peu ou écrire la pensée peut adoucir ; si cela vous submerge souvent, en parler à un professionnel aide.",
+    b5_pct_line:"Plus élevé que {p} % du groupe de comparaison",
+    b5_norm_note:"Les pourcentages comparent votre score brut à {n} personnes qui ont répondu en ligne aux mêmes 50 affirmations sur l'Open-Source Psychometrics Project (2016–2018). Ce sont des volontaires, pas un échantillon représentatif de la population.",
 };

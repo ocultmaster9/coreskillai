@@ -872,4 +872,6 @@ window.TRANSLATIONS.nl = {
     eq_r_m_hi:"Je voelt je in staat jezelf te kalmeren en anderen te helpen. Houd vast aan wat werkt en let op wanneer je de stress van anderen overneemt.",
     eq_r_m_mid:"Op sommige dagen ga je goed met emoties om, op andere minder. Het gevoel benoemen en een korte pauze nemen verminderen allebei de greep ervan.",
     eq_r_m_lo:"Volgens je eigen inschatting zijn sterke gevoelens moeilijk te temperen. Langzaam ademen, een korte wandeling of de gedachte opschrijven kan helpen; als het je vaak overspoelt, helpt praten met een professional.",
+    b5_pct_line:"Hoger dan {p}% van de vergelijkingsgroep",
+    b5_norm_note:"De percentages vergelijken je ruwe score met {n} mensen die dezelfde 50 uitspraken online beantwoordden bij het Open-Source Psychometrics Project (2016–2018). Het zijn vrijwilligers, geen representatieve steekproef van de bevolking.",
 };

@@ -881,4 +881,6 @@ window.TRANSLATIONS.pt = {
     eq_r_m_hi:"Sente que consegue acalmar-se e ajudar os outros. Mantenha os hábitos que funcionam e repare quando está a absorver o stress dos outros.",
     eq_r_m_mid:"Em alguns dias gere bem as emoções e noutros menos. Pôr o sentimento em palavras e fazer uma pausa curta reduzem a sua força.",
     eq_r_m_lo:"Segundo a sua avaliação, as emoções fortes são difíceis de acalmar. Respirar devagar, dar uma pequena caminhada ou escrever o pensamento pode atenuar; se muitas vezes o sobrecarregam, falar com um profissional ajuda.",
+    b5_pct_line:"Acima de {p}% do grupo de comparação",
+    b5_norm_note:"As percentagens comparam a sua pontuação bruta com {n} pessoas que responderam online às mesmas 50 afirmações no Open-Source Psychometrics Project (2016–2018). São voluntários, não uma amostra representativa da população.",
 };

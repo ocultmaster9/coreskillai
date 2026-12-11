@@ -872,4 +872,6 @@ window.TRANSLATIONS.hr = {
     eq_r_m_hi:"Osjećate da se možete smiriti i pomoći drugima. Zadržite navike koje djeluju i primijetite kad preuzimate tuđi stres.",
     eq_r_m_mid:"Nekim danima dobro upravljate emocijama, drugim manje. Imenovati osjećaj riječima i kratka stanka oboje slabe njegov stisak.",
     eq_r_m_lo:"Prema vlastitoj procjeni, jake osjećaje teško je smiriti. Sporo disanje, kratka šetnja ili zapisivanje misli mogu ublažiti; ako vas često preplave, pomaže razgovor sa stručnjakom.",
+    b5_pct_line:"Više od {p} % usporedne skupine",
+    b5_norm_note:"Postoci uspoređuju vaš sirovi rezultat s {n} ljudi koji su online odgovorili na istih 50 tvrdnji u sklopu Open-Source Psychometrics Projecta (2016.–2018.). To su dobrovoljci, a ne reprezentativni uzorak populacije.",
 };

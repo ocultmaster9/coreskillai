@@ -872,4 +872,6 @@ window.TRANSLATIONS.da = {
     eq_r_m_hi:"Du føler, at du kan berolige dig selv og hjælpe andre. Hold fast i de vaner, der virker, og læg mærke til, når du tager andres stress på dig.",
     eq_r_m_mid:"Nogle dage håndterer du følelser godt, andre dage mindre godt. At sætte ord på følelsen og tage en kort pause mindsker begge dens greb.",
     eq_r_m_lo:"Efter din egen vurdering er stærke følelser svære at dæmpe. Langsom vejrtrækning, en kort gåtur eller at skrive tanken ned kan tage toppen af; hvis de ofte tager over, hjælper det at tale med en fagperson.",
+    b5_pct_line:"Højere end {p} % af sammenligningsgruppen",
+    b5_norm_note:"Procenterne sammenligner din råscore med {n} mennesker, der besvarede de samme 50 udsagn online hos Open-Source Psychometrics Project (2016–2018). De er frivillige, ikke en repræsentativ stikprøve af befolkningen.",
 };

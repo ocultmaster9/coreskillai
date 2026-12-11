@@ -881,4 +881,6 @@ window.TRANSLATIONS.de = {
     eq_r_m_hi:"Du fühlst dich in der Lage, dich zu beruhigen und anderen zu helfen. Behalte bei, was funktioniert, und achte darauf, wann du den Stress anderer übernimmst.",
     eq_r_m_mid:"An manchen Tagen gelingt dir der Umgang mit Gefühlen gut, an anderen weniger. Das Gefühl in Worte zu fassen und eine kurze Pause lockern beide seinen Griff.",
     eq_r_m_lo:"Nach eigener Einschätzung sind starke Gefühle schwer zu bändigen. Langsames Atmen, ein kurzer Spaziergang oder das Aufschreiben des Gedankens nehmen die Spitze; wenn es dich oft überwältigt, hilft ein Gespräch mit einer Fachperson.",
+    b5_pct_line:"Höher als {p} % der Vergleichsgruppe",
+    b5_norm_note:"Die Prozentwerte vergleichen deinen Rohwert mit {n} Menschen, die dieselben 50 Aussagen online beim Open-Source Psychometrics Project beantwortet haben (2016–2018). Es sind Freiwillige, keine repräsentative Stichprobe der Bevölkerung.",
 };

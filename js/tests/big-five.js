@@ -2273,6 +2273,11 @@ let current=0, answers={};
 // This used to be labelled a "percentile" "based on normative data". There is
 // no norm sample behind it - it is a linear rescale of the raw score - so it is
 // shown as a score out of 100, never as a comparison with other people.
+// Comparison group: Open-Source Psychometrics Project, IPIP-FFM-data-8Nov2018,
+// IPC==1 and all 50 answers present. Mid-rank percentile per raw sum 10..50.
+// Built by _build/b5_norms_i18n.py from _build/data/b5_norms.json.
+const B5_NORMS={"n":603322,"E":[0.4,1.1,2.0,3.0,4.4,6.0,7.9,10.0,12.4,15.0,17.8,20.9,24.2,27.6,31.2,34.8,38.6,42.4,46.3,50.2,54.1,57.9,61.6,65.3,68.8,72.1,75.3,78.4,81.3,84.0,86.5,88.8,90.9,92.7,94.3,95.7,96.9,97.8,98.6,99.2,99.7],"A":[0.0,0.1,0.2,0.2,0.4,0.6,0.8,1.0,1.3,1.7,2.2,2.8,3.5,4.3,5.2,6.4,7.7,9.2,11.0,12.9,15.3,18.0,21.0,24.4,28.2,32.3,36.9,41.8,47.2,52.8,58.5,64.2,69.6,74.8,79.7,84.1,88.2,91.8,94.7,97.2,99.1],"C":[0.0,0.0,0.1,0.1,0.3,0.5,0.8,1.2,1.8,2.6,3.6,4.9,6.5,8.5,10.8,13.5,16.6,20.2,24.1,28.3,32.9,37.7,42.6,47.6,52.7,57.7,62.5,67.2,71.7,76.0,79.9,83.4,86.6,89.4,91.8,93.9,95.7,97.1,98.2,99.0,99.7],"N":[0.2,0.6,1.1,1.7,2.6,3.6,4.7,6.1,7.8,9.7,11.8,14.2,16.9,19.8,23.0,26.4,30.0,33.8,37.7,41.7,45.8,50.0,54.2,58.4,62.5,66.5,70.4,74.2,77.8,81.2,84.3,87.1,89.7,91.9,93.8,95.4,96.8,97.9,98.6,99.2,99.7],"O":[0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,0.2,0.2,0.3,0.5,0.7,0.9,1.3,1.7,2.4,3.3,4.4,5.8,7.6,9.9,12.6,15.8,19.4,23.6,28.2,33.2,38.8,44.6,50.7,56.9,63.0,69.0,74.6,79.9,84.8,89.2,92.8,95.9,98.6]};
+function normPct(t,raw){const p=B5_NORMS[t][raw-10];return Math.max(1,Math.min(99,Math.round(p)));}
 function pct(raw){
   return Math.round((raw-10)/40*100);
 }
@@ -2349,6 +2354,7 @@ function showResults(){
       </div>
       <div class="trait-bar-track"><div class="trait-bar-fill" style="width:${p}%;background:${info.color}"></div></div>
       <p style="font-size:.78rem;color:var(--text-2);margin-top:6px;line-height:1.5">${desc}</p>
+      <p style="font-size:.85rem;color:var(--text-1);margin-top:4px;font-weight:600">${_t('b5_pct_line','Higher than {p}% of the comparison group').replace('{p}',normPct(t,raw[t]))}</p>
     </div>`;
   }).join('');
 
@@ -2362,6 +2368,7 @@ function showResults(){
     <p style="color:var(--text-2);font-size:.9rem;margin-top:6px">${_t('b5_dominant',"Dominant trait:")} <strong style="color:${domInfo.color}">${traitName(dom)}</strong></p>
   </div>
   <div class="trait-bars">${bars}</div>
+  <p style="font-size:.78rem;color:var(--text-2);margin-top:12px;line-height:1.5">${_t('b5_norm_note','Percentages compare your raw score with {n} people who answered the same 50 statements online at the Open-Source Psychometrics Project (2016–2018). They are volunteers, not a representative sample of the population.').replace('{n}',B5_NORMS.n.toLocaleString(window.I18n?.lang||'en'))}</p>
   <canvas id="b5-radar" style="max-width:320px;width:100%;display:block;margin:24px auto"></canvas>
   <div class="share-row" style="margin-top:8px">
     <button class="share-btn" id="share-copy" onclick="B5Test.copy()">📋 ${_t('share_copy',"Copy Result")}</button>

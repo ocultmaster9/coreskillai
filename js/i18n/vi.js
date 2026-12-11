@@ -872,4 +872,6 @@ window.TRANSLATIONS.vi = {
     eq_r_m_hi:"Bạn cảm thấy có thể tự trấn tĩnh và giúp người khác. Hãy giữ những thói quen hiệu quả và để ý khi bạn gánh lấy căng thẳng của người khác.",
     eq_r_m_mid:"Có ngày bạn kiểm soát cảm xúc tốt, có ngày kém hơn. Gọi tên cảm xúc bằng lời và dừng lại một chút đều làm giảm sức ép của nó.",
     eq_r_m_lo:"Theo tự đánh giá của bạn, cảm xúc mạnh khó làm dịu. Thở chậm, đi bộ một lát hoặc viết suy nghĩ ra giấy có thể giúp; nếu thường xuyên bị cuốn đi, trò chuyện với chuyên gia sẽ có ích.",
+    b5_pct_line:"Cao hơn {p}% nhóm so sánh",
+    b5_norm_note:"Tỷ lệ phần trăm so sánh điểm thô của bạn với {n} người đã trả lời trực tuyến cùng 50 câu này tại Open-Source Psychometrics Project (2016–2018). Họ là tình nguyện viên, không phải mẫu đại diện cho dân số.",
 };

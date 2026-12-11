@@ -872,4 +872,6 @@ window.TRANSLATIONS.no = {
     eq_r_m_hi:"Du føler at du kan roe deg selv og hjelpe andre. Hold på vanene som virker, og legg merke til når du tar på deg andres stress.",
     eq_r_m_mid:"Noen dager håndterer du følelser godt, andre dager mindre godt. Å sette ord på følelsen og ta en kort pause demper begge grepet den har.",
     eq_r_m_lo:"Etter din egen vurdering er sterke følelser vanskelige å roe. Langsom pust, en kort tur eller å skrive ned tanken kan dempe dem; om de ofte tar overhånd, hjelper det å snakke med en fagperson.",
+    b5_pct_line:"Høyere enn {p} % av sammenligningsgruppen",
+    b5_norm_note:"Prosentene sammenligner råskåren din med {n} personer som besvarte de samme 50 påstandene på nett hos Open-Source Psychometrics Project (2016–2018). De er frivillige, ikke et representativt utvalg av befolkningen.",
 };

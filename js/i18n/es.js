@@ -881,4 +881,6 @@ window.TRANSLATIONS.es = {
     eq_r_m_hi:"Sientes que puedes calmarte y ayudar a los demás. Mantén los hábitos que funcionan y fíjate en cuándo cargas con el estrés ajeno.",
     eq_r_m_mid:"Algunos días manejas bien tus emociones y otros menos. Poner el sentimiento en palabras y hacer una breve pausa reducen su fuerza.",
     eq_r_m_lo:"Según tú, las emociones fuertes son difíciles de calmar. Respirar despacio, caminar un poco o escribir el pensamiento puede suavizarlas; si a menudo te desbordan, hablar con un profesional ayuda.",
+    b5_pct_line:"Más alto que el {p} % del grupo de comparación",
+    b5_norm_note:"Los porcentajes comparan tu puntuación bruta con {n} personas que respondieron en línea a las mismas 50 afirmaciones en el Open-Source Psychometrics Project (2016–2018). Son voluntarios, no una muestra representativa de la población.",
 };

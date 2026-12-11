@@ -872,4 +872,6 @@ window.TRANSLATIONS.lv = {
     eq_r_m_hi:"Jūs jūtat, ka spējat nomierināties un palīdzēt citiem. Saglabājiet ieradumus, kas darbojas, un pamaniet, kad pārņemat citu stresu.",
     eq_r_m_mid:"Dažās dienās jūs labi tiekat galā ar emocijām, citās sliktāk. Nosaukt jūtas vārdos un īsa pauze abas mazina to tvērienu.",
     eq_r_m_lo:"Pēc jūsu pašu vērtējuma, spēcīgas jūtas ir grūti nomierināt. Lēna elpošana, īsa pastaiga vai domas pierakstīšana var palīdzēt; ja tās bieži pārņem, palīdz saruna ar speciālistu.",
+    b5_pct_line:"Augstāk nekā {p}% salīdzinājuma grupas",
+    b5_norm_note:"Procenti salīdzina jūsu neapstrādāto rezultātu ar {n} cilvēkiem, kas tiešsaistē atbildēja uz tiem pašiem 50 apgalvojumiem Open-Source Psychometrics Project vietnē (2016–2018). Tie ir brīvprātīgie, nevis reprezentatīva iedzīvotāju izlase.",
 };

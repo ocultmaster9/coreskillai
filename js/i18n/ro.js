@@ -872,4 +872,6 @@ window.TRANSLATIONS.ro = {
     eq_r_m_hi:"Simți că te poți calma și îi poți ajuta pe alții. Păstrează obiceiurile care funcționează și observă când preiei stresul altora.",
     eq_r_m_mid:"Unele zile gestionezi bine emoțiile, altele mai puțin. Să numești sentimentul în cuvinte și o scurtă pauză îi slăbesc amândouă strânsoarea.",
     eq_r_m_lo:"După propria ta evaluare, sentimentele puternice sunt greu de stăpânit. Respirația lentă, o scurtă plimbare sau scrierea gândului pot atenua; dacă te copleșește des, o discuție cu un specialist ajută.",
+    b5_pct_line:"Peste {p}% din grupul de comparație",
+    b5_norm_note:"Procentele compară scorul tău brut cu {n} de persoane care au răspuns online la aceleași 50 de afirmații în cadrul Open-Source Psychometrics Project (2016–2018). Sunt voluntari, nu un eșantion reprezentativ al populației.",
 };

@@ -881,4 +881,6 @@ window.TRANSLATIONS.en = {
     eq_r_m_hi:"You feel able to calm yourself and help others. Keep the habits that work, and notice when you are taking on other people's stress.",
     eq_r_m_mid:"You manage emotions well on some days and less well on others. Putting the feeling into words and taking a short pause both loosen its grip.",
     eq_r_m_lo:"By your own account, strong feelings are hard to steady. Slow breathing, a short walk or writing the thought down can take the edge off; if it often feels overwhelming, talking to a professional helps.",
+    b5_pct_line:"Higher than {p}% of the comparison group",
+    b5_norm_note:"Percentages compare your raw score with {n} people who answered the same 50 statements online at the Open-Source Psychometrics Project (2016–2018). They are volunteers, not a representative sample of the population.",
 };

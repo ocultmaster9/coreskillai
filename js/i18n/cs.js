@@ -872,4 +872,6 @@ window.TRANSLATIONS.cs = {
     eq_r_m_hi:"Cítíte, že se dokážete uklidnit a pomoci druhým. Držte se návyků, které fungují, a všímejte si, kdy na sebe berete cizí stres.",
     eq_r_m_mid:"Některé dny zvládáte emoce dobře, jiné méně. Pojmenovat pocit slovy a udělat krátkou pauzu oslabuje jeho sevření.",
     eq_r_m_lo:"Podle vlastního hodnocení se silné pocity těžko zklidňují. Pomalé dýchání, krátká procházka nebo zapsání myšlenky je mohou zmírnit; pokud vás často zahlcují, pomáhá rozhovor s odborníkem.",
+    b5_pct_line:"Výš než {p} % srovnávací skupiny",
+    b5_norm_note:"Procenta srovnávají váš hrubý skór s {n} lidmi, kteří online odpověděli na stejných 50 výroků v rámci Open-Source Psychometrics Project (2016–2018). Jsou to dobrovolníci, ne reprezentativní vzorek populace.",
 };

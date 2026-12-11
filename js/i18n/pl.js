@@ -872,4 +872,6 @@ window.TRANSLATIONS.pl = {
     eq_r_m_hi:"Czujesz, że potrafisz się uspokoić i pomóc innym. Trzymaj się nawyków, które działają, i zauważaj, kiedy przejmujesz cudzy stres.",
     eq_r_m_mid:"Niektórych dni dobrze radzisz sobie z emocjami, innych gorzej. Nazwanie uczucia słowami i krótka przerwa osłabiają jego siłę.",
     eq_r_m_lo:"Według twojej oceny silne uczucia trudno opanować. Powolny oddech, krótki spacer lub zapisanie myśli mogą pomóc; jeśli często cię to przytłacza, pomaga rozmowa ze specjalistą.",
+    b5_pct_line:"Wyżej niż {p}% grupy porównawczej",
+    b5_norm_note:"Procenty porównują twój wynik surowy z {n} osobami, które odpowiedziały online na te same 50 stwierdzeń w ramach Open-Source Psychometrics Project (2016–2018). To ochotnicy, a nie reprezentatywna próba populacji.",
 };

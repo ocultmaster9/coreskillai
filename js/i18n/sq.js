@@ -872,4 +872,6 @@ window.TRANSLATIONS.sq = {
     eq_r_m_hi:"Ndiheni të aftë të qetësoheni dhe të ndihmoni të tjerët. Mbani zakonet që funksionojnë dhe vini re kur merrni përsipër stresin e të tjerëve.",
     eq_r_m_mid:"Disa ditë i menaxhoni mirë emocionet, ditë të tjera më pak. Emërtimi i ndjenjës me fjalë dhe një pushim i shkurtër ia zbutin të dyja kapjen.",
     eq_r_m_lo:"Sipas vlerësimit tuaj, ndjenjat e forta qetësohen me vështirësi. Frymëmarrja e ngadaltë, një shëtitje e shkurtër ose shkrimi i mendimit mund t'i zbusin; nëse shpesh ju mbysin, ndihmon një bisedë me një profesionist.",
+    b5_pct_line:"Më lart se {p}% e grupit krahasues",
+    b5_norm_note:"Përqindjet krahasojnë rezultatin tuaj të papërpunuar me {n} njerëz që iu përgjigjën online të njëjtave 50 pohime në Open-Source Psychometrics Project (2016–2018). Janë vullnetarë, jo një kampion përfaqësues i popullsisë.",
 };

@@ -872,4 +872,6 @@ window.TRANSLATIONS.sk = {
     eq_r_m_hi:"Cítite, že sa dokážete upokojiť a pomôcť druhým. Držte sa návykov, ktoré fungujú, a všímajte si, kedy na seba beriete cudzí stres.",
     eq_r_m_mid:"Niektoré dni zvládate emócie dobre, iné menej. Pomenovať pocit slovami a urobiť krátku pauzu oslabuje jeho zovretie.",
     eq_r_m_lo:"Podľa vlastného hodnotenia sa silné pocity ťažko upokojujú. Pomalé dýchanie, krátka prechádzka alebo zapísanie myšlienky ich môžu zmierniť; ak vás často zahlcujú, pomáha rozhovor s odborníkom.",
+    b5_pct_line:"Vyššie ako {p} % porovnávacej skupiny",
+    b5_norm_note:"Percentá porovnávajú váš hrubý skór s {n} ľuďmi, ktorí online odpovedali na rovnakých 50 výrokov v rámci Open-Source Psychometrics Project (2016–2018). Sú to dobrovoľníci, nie reprezentatívna vzorka populácie.",
 };
