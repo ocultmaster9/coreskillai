@@ -93,7 +93,7 @@ window.TRANSLATIONS.hr = {
     why3_title:"Bez registracije",
     why4_desc:"Prilagođeno računalu i mobitelu. Testove riješi gdje god i kad god želiš.",
     why4_title:"Radi svugdje",
-    why_sub:"Svaki se test temelji na provjerenim znanstvenim istraživanjima, istima kojima se služe psiholozi i istraživači diljem svijeta.",
+    why_sub:"Svaki test temelji se na objavljenim istraživanjima, a svaka stranica navodi na čemu se temelji i što rezultat može, a što ne može reći.",
     why_title:"Zašto baš ovi testovi?",
     card_min:"min",
     card_take:"Riješi test",

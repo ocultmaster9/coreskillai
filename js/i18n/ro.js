@@ -93,7 +93,7 @@ window.TRANSLATIONS.ro = {
     why3_title:"Fără înregistrare",
     why4_desc:"Optimizat pentru computer și telefon. Dă testele oriunde și oricând.",
     why4_title:"Funcționează oriunde",
-    why_sub:"Fiecare test se bazează pe cercetare științifică validată, aceeași folosită de psihologi și cercetători din întreaga lume.",
+    why_sub:"Fiecare test se sprijină pe cercetări publicate, iar fiecare pagină spune pe ce se bazează și ce poate și ce nu poate să-ți spună rezultatul.",
     why_title:"De ce aceste teste?",
     card_min:"min",
     card_take:"Începe testul",

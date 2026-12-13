@@ -93,7 +93,7 @@ window.TRANSLATIONS.tl = {
     why3_title:"Walang pagpaparehistro",
     why4_desc:"Naka-optimize para sa desktop at mobile. Sagutan ang pagsusulit kahit saan, kahit kailan.",
     why4_title:"Gumagana Kahit Saan",
-    why_sub:"Ang bawat pagsusulit ay batay sa napatunayang pananaliksik na ginagamit ng mga sikologo at mananaliksik sa buong mundo.",
+    why_sub:"Bawat pagsusulit ay batay sa nailathalang pananaliksik, at sinasabi ng bawat pahina kung saan ito nakabatay at kung ano ang kaya at hindi kayang sabihin ng resulta.",
     why_title:"Bakit Ang Mga Pagsusulit na Ito?",
     card_min:"min",
     card_take:"Sagutan",

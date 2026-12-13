@@ -93,7 +93,7 @@ window.TRANSLATIONS.tr = {
     why3_title:"Kayıt gerekmez",
     why4_desc:"Bilgisayar ve telefon için uyarlandı. Testleri istediğin yerde ve zamanda çöz.",
     why4_title:"Her yerde çalışır",
-    why_sub:"Her test, dünyanın dört bir yanında psikologların ve araştırmacıların kullandığı doğrulanmış bilimsel araştırmalara dayanır.",
+    why_sub:"Her test yayımlanmış araştırmalara dayanır ve her sayfa neye dayandığını, sonucun size neyi söyleyip neyi söyleyemeyeceğini açıklar.",
     why_title:"Neden bu testler?",
     card_min:"dk",
     card_take:"Teste başla",

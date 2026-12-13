@@ -93,7 +93,7 @@ window.TRANSLATIONS.it = {
     why3_title:"Nessuna registrazione",
     why4_desc:"Ottimizzato per computer e cellulare. Fai i test dove e quando vuoi.",
     why4_title:"Funziona ovunque",
-    why_sub:"Ogni test si basa su ricerca scientifica validata, la stessa usata da psicologi e ricercatori in tutto il mondo.",
+    why_sub:"Ogni test si basa su ricerche pubblicate, e ogni pagina spiega su cosa si fonda e che cosa il risultato può e non può dirti.",
     why_title:"Perché questi test?",
     card_min:"min",
     card_take:"Fai il test",

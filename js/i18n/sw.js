@@ -93,7 +93,7 @@ window.TRANSLATIONS.sw = {
     why3_title:"Hakuna kujisajili",
     why4_desc:"Yameboreshwa kwa kompyuta na simu. Fanya majaribio yako popote, wakati wowote.",
     why4_title:"Yanafanya Kazi Kila Mahali",
-    why_sub:"Kila jaribio linategemea utafiti wa kisayansi uliothibitishwa unaotumiwa na wanasaikolojia na watafiti duniani kote.",
+    why_sub:"Kila jaribio limejengwa juu ya utafiti uliochapishwa, na kila ukurasa unaeleza msingi wake na kile ambacho matokeo yanaweza na hayawezi kukuambia.",
     why_title:"Kwa Nini Majaribio Haya?",
     card_min:"dak",
     card_take:"Fanya Jaribio",

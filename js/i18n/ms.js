@@ -93,7 +93,7 @@ window.TRANSLATIONS.ms = {
     why3_title:"Tanpa pendaftaran",
     why4_desc:"Dioptimumkan untuk komputer dan telefon. Ambil ujian anda di mana-mana, bila-bila masa.",
     why4_title:"Berfungsi Di Mana-mana",
-    why_sub:"Setiap ujian berasaskan penyelidikan saintifik yang disahkan dan digunakan oleh ahli psikologi serta penyelidik di seluruh dunia.",
+    why_sub:"Setiap ujian dibina berdasarkan penyelidikan yang diterbitkan, dan setiap halaman menerangkan asasnya serta perkara yang boleh dan tidak boleh diberitahu oleh keputusannya.",
     why_title:"Mengapa Ujian Ini?",
     card_min:"min",
     card_take:"Ambil Ujian",

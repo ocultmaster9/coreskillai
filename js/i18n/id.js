@@ -93,7 +93,7 @@ window.TRANSLATIONS.id = {
     why3_title:"Tanpa pendaftaran",
     why4_desc:"Dioptimalkan untuk komputer dan ponsel. Kerjakan tes kapan pun dan di mana pun.",
     why4_title:"Berjalan di mana saja",
-    why_sub:"Setiap tes berpijak pada riset ilmiah tervalidasi, yang sama seperti dipakai psikolog dan peneliti di seluruh dunia.",
+    why_sub:"Setiap tes dibangun di atas riset yang telah dipublikasikan, dan setiap halaman menjelaskan dasarnya serta apa yang bisa dan tidak bisa disampaikan hasilnya.",
     why_title:"Mengapa tes ini?",
     card_min:"mnt",
     card_take:"Ikuti tes",

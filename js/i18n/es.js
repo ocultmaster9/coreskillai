@@ -94,7 +94,7 @@ window.TRANSLATIONS.es = {
     why3_title:"Sin registro",
     why4_desc:"Optimizado para ordenador y móvil. Haz tus pruebas donde y cuando quieras.",
     why4_title:"Funciona en todas partes",
-    why_sub:"Cada prueba se basa en investigación científica validada, la misma que usan psicólogos e investigadores de todo el mundo.",
+    why_sub:"Cada prueba se basa en investigación publicada, y cada página explica en qué se apoya y qué puede y qué no puede decirte su resultado.",
     why_title:"¿Por qué estas pruebas?",
     card_min:"min",
     card_take:"Hacer el test",

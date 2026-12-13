@@ -126,7 +126,7 @@ def privacy_main():
     return ("""<div class="page">
   <section class="section section-sm" style="padding-top:60px;max-width:860px">
     <h1 style="font-size:2rem;font-weight:800;margin-bottom:12px">Privacy Policy</h1>
-    <p %(P)s>Last updated: 2 December 2026. This policy explains what coreskillai.com records, what the third-party services on the site do, and the choices you have.</p>
+    <p %(P)s>Last updated: 13 December 2026. This policy explains what coreskillai.com records, what the third-party services on the site do, and the choices you have.</p>
 
     """ + H % 'Who is responsible' + """
     <p %(P)s>CoreSkillAI is run by <strong>%(A)s</strong>, an individual based in Romania (European Union). There is no company behind the site. For any privacy question write to <a href="mailto:%(E)s">%(E)s</a>.</p>
@@ -135,6 +135,7 @@ def privacy_main():
     <p %(P)s><strong>What we collect:</strong> When you finish the IQ or Mental Rotation test we record how it went: which puzzle rules appeared, whether each was answered correctly, how long each took, your total score, your language and the date. We do not record your name, email, IP address, or any account or device identifier, and we set nothing that would let us recognise you if you came back.</p>
     <p %(P)s>All the other tests are scored entirely in your browser, and their answers and results are not sent to us. That includes every health-related questionnaire and check on the site: the anxiety (GAD-7), depression (PHQ-9) and adult ADHD (ASRS) questionnaires and the hearing, vision, astigmatism and colour vision tests. Nothing you answer in them leaves your device.</p>
     <p %(P)s>No account exists on this site, so we hold no profile, password or email list.</p>
+    <p %(P)s><strong>Hosting:</strong> The site is served by Cloudflare. Like any web host, Cloudflare necessarily receives your IP address and basic browser information in order to deliver each page and protect the site against abuse, and handles them under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">its own privacy policy</a>. Our test-recording code does not read or store them, and the stored test records contain none of them. Because those records cannot be linked to anyone, they are kept as anonymous statistics without a fixed deletion date.</p>
 
     """ + H % 'Why this data is collected' + """
     <p %(P)s><strong>Why:</strong> These two tests have no standardisation sample yet. Response data is the only way to measure how hard each puzzle actually is and how well it separates strong reasoning from weak, which is what turns a plausible-looking score into a meaningful one. It is not used for anything else and is never sold.</p>
@@ -151,8 +152,11 @@ def privacy_main():
     </ul>
     <p %(P)s>Advertising does not influence the tests, the scoring or the articles.</p>
 
+    """ + H % 'Consent in Europe' + """
+    <p %(P)s>Visitors in the European Economic Area, the United Kingdom and Switzerland see a consent message from Google's consent management platform, which is certified under the IAB Transparency and Consent Framework. Advertising and analytics storage start in a denied state for these visitors and are only switched on by the choice you make there. You can change that choice later through the privacy and cookie settings link that the message provides. If you refuse, ads may still be shown, but they are not personalised.</p>
+
     """ + H % 'Analytics' + """
-    <p %(P)s>We use Google Analytics to see which pages get visited. Google collects that on its own terms, which include approximate location and device type. We see totals only, not individual visitors. You can block it with Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Analytics opt-out browser add-on</a>.</p>
+    <p %(P)s>We use Google Analytics to see which pages get visited. Google collects that on its own terms, which include approximate location and device type. We see totals only, not individual visitors. In the European Economic Area, the United Kingdom and Switzerland, Analytics cookies are only set if you accept them; if you refuse, Google may still receive cookieless signals that are used only in aggregate. You can block it with Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Analytics opt-out browser add-on</a>.</p>
 
     """ + H % 'Your choices and rights' + """
     <p %(P)s><strong>Your data:</strong> Because the test records contain nothing that identifies you, we cannot locate, export or delete an individual person's entry — there is no link back to you. If you would rather nothing were collected, simply do not finish the test: nothing is sent until your result appears.</p>
@@ -288,6 +292,9 @@ def clean_translated_about():
         # first instruction-card inside the science list is the stale 40-question IQ description
         m = re.search(r'<div class="instruction-card" style="margin-bottom:14px">.*?</div>\n?', h, flags=re.S)
         if m and ('IQ' in m.group(0)[:200]): h = h[:m.start()] + h[m.end():]
+        # 2026-12-13: the last card left was headed 'Validated tests', which overstates
+        # what the site's own tests are. Drop it together with its now-empty grid.
+        h = re.sub(r'[ \t]*<div class="science-grid" style="margin-top:24px">\s*<div class="science-card"><span style="font-size:1.8rem">\U0001F9EA</span>.*?</div>\s*</div>\n', '', h, count=1, flags=re.S)
         if h != o: wr(p, h); n += 1
     return n
 

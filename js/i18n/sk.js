@@ -93,7 +93,7 @@ window.TRANSLATIONS.sk = {
     why3_title:"Bez registrácie",
     why4_desc:"Optimalizované pre počítač aj mobil. Testy si sprav kdekoľvek a kedykoľvek.",
     why4_title:"Funguje všade",
-    why_sub:"Každý test stojí na overenom vedeckom výskume, tom istom, ktorý používajú psychológovia a bádatelia po celom svete.",
+    why_sub:"Každý test vychádza z publikovaného výskumu a každá stránka uvádza, na čom je založený a čo výsledok môže a nemôže povedať.",
     why_title:"Prečo práve tieto testy?",
     card_min:"min",
     card_take:"Spustiť test",

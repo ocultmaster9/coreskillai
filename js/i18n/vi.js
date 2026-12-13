@@ -93,7 +93,7 @@ window.TRANSLATIONS.vi = {
     why3_title:"Không cần đăng ký",
     why4_desc:"Tối ưu cho máy tính và điện thoại. Làm bài mọi lúc, mọi nơi.",
     why4_title:"Dùng được mọi nơi",
-    why_sub:"Mỗi bài kiểm tra dựa trên nghiên cứu khoa học đã được kiểm chứng, được các nhà tâm lý học và nhà nghiên cứu trên toàn thế giới sử dụng.",
+    why_sub:"Mỗi bài kiểm tra đều dựa trên nghiên cứu đã công bố, và mỗi trang cho biết nó dựa trên gì cũng như kết quả có thể và không thể cho bạn biết điều gì.",
     why_title:"Vì sao chọn các bài kiểm tra này?",
     card_min:"phút",
     card_take:"Làm bài",

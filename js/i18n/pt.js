@@ -94,7 +94,7 @@ window.TRANSLATIONS.pt = {
     why3_title:"Sem registo",
     why4_desc:"Otimizado para computador e telemóvel. Faça os testes onde e quando quiser.",
     why4_title:"Funciona em qualquer lado",
-    why_sub:"Cada teste assenta em investigação científica validada, a mesma que psicólogos e investigadores usam em todo o mundo.",
+    why_sub:"Cada teste assenta em investigação publicada, e cada página explica em que se baseia e o que o resultado pode e não pode dizer-lhe.",
     why_title:"Porquê estes testes?",
     card_min:"min",
     card_take:"Fazer o teste",

@@ -94,7 +94,7 @@ window.TRANSLATIONS.fr = {
     why3_title:"Sans inscription",
     why4_desc:"Optimisé pour ordinateur et mobile. Faites vos tests où et quand vous voulez.",
     why4_title:"Fonctionne partout",
-    why_sub:"Chaque test repose sur des recherches scientifiques validées, celles qu'utilisent psychologues et chercheurs dans le monde entier.",
+    why_sub:"Chaque test s'appuie sur des recherches publiées, et chaque page indique sur quoi il repose et ce que son résultat peut et ne peut pas vous dire.",
     why_title:"Pourquoi ces tests ?",
     card_min:"min",
     card_take:"Faire le test",

@@ -93,7 +93,7 @@ window.TRANSLATIONS.pl = {
     why3_title:"Bez rejestracji",
     why4_desc:"Zoptymalizowane pod komputer i telefon. Rozwiązuj testy gdzie i kiedy chcesz.",
     why4_title:"Działa wszędzie",
-    why_sub:"Każdy test opiera się na zweryfikowanych badaniach naukowych, z których korzystają psychologowie i badacze na całym świecie.",
+    why_sub:"Każdy test opiera się na opublikowanych badaniach, a każda strona wyjaśnia, na czym się opiera i co wynik może, a czego nie może powiedzieć.",
     why_title:"Dlaczego akurat te testy?",
     card_min:"min",
     card_take:"Rozwiąż test",

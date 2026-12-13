@@ -93,7 +93,7 @@ window.TRANSLATIONS.hu = {
     why3_title:"Nincs regisztráció",
     why4_desc:"Számítógépre és mobilra optimalizálva. Bárhol és bármikor kitöltheted.",
     why4_title:"Mindenhol működik",
-    why_sub:"Minden teszt igazolt tudományos kutatáson alapul, ugyanazon, amelyet pszichológusok és kutatók használnak világszerte.",
+    why_sub:"Minden teszt publikált kutatásra épül, és minden oldal leírja, mire alapul, és mit tud és mit nem tud elárulni az eredménye.",
     why_title:"Miért éppen ezek a tesztek?",
     card_min:"perc",
     card_take:"Teszt indítása",

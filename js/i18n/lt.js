@@ -93,7 +93,7 @@ window.TRANSLATIONS.lt = {
     why3_title:"Registracijos nereikia",
     why4_desc:"Pritaikyta kompiuteriui ir telefonui. Testus atlik bet kur ir bet kada.",
     why4_title:"Veikia visur",
-    why_sub:"Kiekvienas testas remiasi patvirtintais moksliniais tyrimais, tais pačiais, kuriuos naudoja psichologai ir tyrėjai visame pasaulyje.",
+    why_sub:"Kiekvienas testas paremtas paskelbtais tyrimais, o kiekviename puslapyje nurodoma, kuo jis grindžiamas ir ką rezultatas gali ir ko negali pasakyti.",
     why_title:"Kodėl būtent šie testai?",
     card_min:"min.",
     card_take:"Atlikti testą",

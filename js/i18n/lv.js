@@ -93,7 +93,7 @@ window.TRANSLATIONS.lv = {
     why3_title:"Nav jāreģistrējas",
     why4_desc:"Pielāgots datoram un telefonam. Testus veic jebkur un jebkurā laikā.",
     why4_title:"Darbojas visur",
-    why_sub:"Katrs tests balstās pārbaudītos zinātniskos pētījumos, tajos pašos, ko izmanto psihologi un pētnieki visā pasaulē.",
+    why_sub:"Katrs tests balstās uz publicētiem pētījumiem, un katrā lapā ir norādīts, uz ko tas balstās un ko rezultāts var un ko nevar pateikt.",
     why_title:"Kāpēc tieši šie testi?",
     card_min:"min",
     card_take:"Veikt testu",

@@ -93,7 +93,7 @@ window.TRANSLATIONS.sv = {
     why3_title:"Ingen registrering",
     why4_desc:"Optimerat för dator och mobil. Gör dina tester var och när du vill.",
     why4_title:"Fungerar överallt",
-    why_sub:"Varje test bygger på validerad vetenskaplig forskning, densamma som psykologer och forskare använder världen över.",
+    why_sub:"Varje test bygger på publicerad forskning, och varje sida berättar vad det bygger på och vad resultatet kan och inte kan säga.",
     why_title:"Varför dessa tester?",
     card_min:"min",
     card_take:"Gör testet",

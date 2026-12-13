@@ -93,7 +93,7 @@ window.TRANSLATIONS.sl = {
     why3_title:"Brez registracije",
     why4_desc:"Prilagojeno računalniku in telefonu. Teste opravi kjer koli in kadar koli.",
     why4_title:"Deluje povsod",
-    why_sub:"Vsak test temelji na preverjenih znanstvenih raziskavah, istih, ki jih uporabljajo psihologi in raziskovalci po vsem svetu.",
+    why_sub:"Vsak test temelji na objavljenih raziskavah, vsaka stran pa pove, na čem temelji in kaj rezultat lahko in česa ne more povedati.",
     why_title:"Zakaj prav ti testi?",
     card_min:"min",
     card_take:"Opravi test",

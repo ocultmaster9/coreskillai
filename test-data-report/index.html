@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="/css/main.css?v=02f9f2d8">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5798786176755576" crossorigin="anonymous"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RKSK3LMNKN"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RKSK3LMNKN");</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RKSK3LMNKN"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IE","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","GB","CH"],wait_for_update:500});gtag("set","ads_data_redaction",true);gtag("js",new Date());gtag("config","G-RKSK3LMNKN");</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Our Own Test Data: Reliability and Item Difficulty for the IQ and Mental Rotation Tests", "description": "What 1,109 anonymous completed attempts show about how consistent our IQ and mental rotation tests are, which items work, which do not, and what we changed.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Eduard-Dragos Condria", "url": "https://coreskillai.com/about/"}, "publisher": {"@type": "Organization", "name": "CoreSkillAI", "url": "https://coreskillai.com/"}, "mainEntityOfPage": "https://coreskillai.com/test-data-report/", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://coreskillai.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://coreskillai.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Our Own Test Data: Reliability and Item Difficulty for the IQ and Mental Rotation Tests", "item": "https://coreskillai.com/test-data-report/"}]}]}</script>
 </head>
 <body>
@@ -117,6 +117,10 @@
 </tbody></table></div>
 <p>Two things stand out. Difficulty rises in the intended order, from 71% correct at position 1 to 18% at position 36, which supports the rule-count design. But from about position 29 onwards the success rate is close to chance and discrimination falls to 0.05–0.18. Those last positions are mostly being guessed, either because the puzzles are too hard or because time runs out. That lowers reliability, so we changed it. Since 11 December 2026 the test no longer uses rule combinations harder than the level where success was still about 30% and discrimination about 0.2 (a difficulty weight of 7 in our generator, positions up to about 25 in the table above). The last positions are now spread across that calibrated range instead. Each attempt records the difficulty of every item, so we can compare attempts before and after the change and will report the new figures here once enough have come in.</p>
 
+<h2>Correction, 13 December 2026: a defect in the IQ puzzles</h2>
+<p>While auditing the puzzle generator we found a defect that affects the IQ figures above. Some shapes look the same after turning: a circle at any angle, and a square, diamond or cross turned by 90 degrees. The generator compared answer options by their stored values instead of by how they are drawn, so in about one item in five one of the wrong options looked exactly like the correct answer. On those items a visitor who chose the right picture could still be scored wrong. Every IQ figure on this page was measured before the fix, so the reliability, the share correct and the discrimination values are probably lower than the corrected test will show. The pattern recognition test uses the same generator and had the same defect.</p>
+<p>Since 13 December 2026 every option is compared by its drawn appearance, a puzzle whose rule depends on a turn nobody can see is discarded, and no item can show two identical options. An automated check over 72,000 generated items finds no such case. Attempts are stored with their date, so figures from before and after the fix can be separated. Until new figures are published here, the IQ result keeps the measured reliability of 0.72 for its 95% interval.</p>
+
 <h2>Item difficulty and discrimination: mental rotation</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Position</th><th>Correct</th><th>Discrimination</th></tr></thead>
@@ -205,6 +209,6 @@
     <span data-i18n="footer_promise">Research-based • Free forever • No account required</span>
   </div>
 </footer>
-<script>window.EN_ONLY=true;</script><script src="/js/languages.js?v=d4146e62"></script><script src="/js/i18n/en.js?v=bb39c1fd"></script>
+<script>window.EN_ONLY=true;</script><script src="/js/languages.js?v=d4146e62"></script><script src="/js/i18n/en.js?v=e81a4c69"></script>
 <script src="/js/main.js?v=8b8894ed"></script>
 </body></html>

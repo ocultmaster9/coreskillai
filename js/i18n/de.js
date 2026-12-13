@@ -94,7 +94,7 @@ window.TRANSLATIONS.de = {
     why3_title:"Keine Anmeldung",
     why4_desc:"Für Desktop und Mobilgeräte optimiert. Mach deine Tests überall und jederzeit.",
     why4_title:"Überall nutzbar",
-    why_sub:"Jeder Test beruht auf validierter wissenschaftlicher Forschung, wie sie Psychologen und Forschende weltweit verwenden.",
+    why_sub:"Jeder Test beruht auf veröffentlichter Forschung, und jede Seite erklärt, worauf er sich stützt und was sein Ergebnis aussagen kann und was nicht.",
     why_title:"Warum diese Tests?",
     card_min:"Min.",
     card_take:"Test starten",

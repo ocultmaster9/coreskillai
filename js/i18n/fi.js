@@ -93,7 +93,7 @@ window.TRANSLATIONS.fi = {
     why3_title:"Ei rekisteröitymistä",
     why4_desc:"Optimoitu tietokoneelle ja puhelimelle. Tee testit missä ja milloin haluat.",
     why4_title:"Toimii kaikkialla",
-    why_sub:"Jokainen testi perustuu validoituun tieteelliseen tutkimukseen, samaan jota psykologit ja tutkijat käyttävät kaikkialla maailmassa.",
+    why_sub:"Jokainen testi perustuu julkaistuun tutkimukseen, ja jokainen sivu kertoo, mihin se perustuu ja mitä tulos voi ja ei voi kertoa.",
     why_title:"Miksi juuri nämä testit?",
     card_min:"min",
     card_take:"Tee testi",

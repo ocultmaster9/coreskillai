@@ -93,7 +93,7 @@ window.TRANSLATIONS.da = {
     why3_title:"Ingen tilmelding",
     why4_desc:"Optimeret til computer og mobil. Tag dine tests hvor og hvornår du vil.",
     why4_title:"Virker overalt",
-    why_sub:"Hver test bygger på valideret videnskabelig forskning, den samme som psykologer og forskere bruger verden over.",
+    why_sub:"Hver test bygger på offentliggjort forskning, og hver side fortæller, hvad den bygger på, og hvad resultatet kan og ikke kan fortælle dig.",
     why_title:"Hvorfor disse tests?",
     card_min:"min",
     card_take:"Tag testen",

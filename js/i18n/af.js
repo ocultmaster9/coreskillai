@@ -93,7 +93,7 @@ window.TRANSLATIONS.af = {
     why3_title:"Geen Registrasie Nodig",
     why4_desc:"Geoptimaliseer vir rekenaar en selfoon. Doen jou toetse enige plek, enige tyd.",
     why4_title:"Werk Oral",
-    why_sub:"Elke toets is gebaseer op bevestigde wetenskaplike navorsing wat deur sielkundiges en navorsers wêreldwyd gebruik word.",
+    why_sub:"Elke toets is op gepubliseerde navorsing gebou, en elke bladsy sê waarop dit gebaseer is en wat die uitslag wel en nie kan vertel nie.",
     why_title:"Hoekom Hierdie Toetse?",
     card_min:"min",
     card_take:"Doen Toets",

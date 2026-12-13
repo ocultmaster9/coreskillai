@@ -94,7 +94,7 @@ window.TRANSLATIONS.en = {
     why3_title:"No Sign-Up Needed",
     why4_desc:"Optimized for desktop and mobile. Take your tests anywhere, anytime.",
     why4_title:"Works Everywhere",
-    why_sub:"Each test is based on validated scientific research used by psychologists and researchers worldwide.",
+    why_sub:"Each test is built on published research, and each page says what it is based on and what its result can and cannot tell you.",
     why_title:"Why These Tests?",
     card_min:"min",
     card_take:"Take Test",

@@ -93,7 +93,7 @@ window.TRANSLATIONS.cs = {
     why3_title:"Bez registrace",
     why4_desc:"Optimalizováno pro počítač i mobil. Testy si udělej kdekoli a kdykoli.",
     why4_title:"Funguje všude",
-    why_sub:"Každý test stojí na ověřeném vědeckém výzkumu, tom samém, který používají psychologové a badatelé po celém světě.",
+    why_sub:"Každý test vychází z publikovaného výzkumu a každá stránka uvádí, na čem je založen a co výsledek může a nemůže říct.",
     why_title:"Proč právě tyto testy?",
     card_min:"min",
     card_take:"Spustit test",

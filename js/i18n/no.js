@@ -93,7 +93,7 @@ window.TRANSLATIONS.no = {
     why3_title:"Ingen registrering",
     why4_desc:"Optimalisert for datamaskin og mobil. Ta testene hvor og når du vil.",
     why4_title:"Virker overalt",
-    why_sub:"Hver test bygger på validert vitenskapelig forskning, den samme som psykologer og forskere bruker verden over.",
+    why_sub:"Hver test bygger på publisert forskning, og hver side forteller hva den bygger på og hva resultatet kan og ikke kan fortelle deg.",
     why_title:"Hvorfor disse testene?",
     card_min:"min",
     card_take:"Ta testen",

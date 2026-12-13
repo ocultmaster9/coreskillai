@@ -93,7 +93,7 @@ window.TRANSLATIONS.nl = {
     why3_title:"Geen registratie",
     why4_desc:"Geoptimaliseerd voor desktop en mobiel. Doe je tests waar en wanneer je wilt.",
     why4_title:"Werkt overal",
-    why_sub:"Elke test berust op gevalideerd wetenschappelijk onderzoek, hetzelfde dat psychologen en onderzoekers wereldwijd gebruiken.",
+    why_sub:"Elke test is gebouwd op gepubliceerd onderzoek, en elke pagina vertelt waarop hij gebaseerd is en wat de uitslag wel en niet kan zeggen.",
     why_title:"Waarom deze tests?",
     card_min:"min",
     card_take:"Doe de test",

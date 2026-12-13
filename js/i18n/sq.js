@@ -93,7 +93,7 @@ window.TRANSLATIONS.sq = {
     why3_title:"Pa regjistrim",
     why4_desc:"I optimizuar për kompjuter dhe celular. Bëni testet kudo, në çdo kohë.",
     why4_title:"Funksionon Kudo",
-    why_sub:"Çdo test bazohet në kërkime shkencore të vërtetuara që përdoren nga psikologë dhe studiues në mbarë botën.",
+    why_sub:"Çdo test mbështetet në kërkime të botuara, dhe çdo faqe tregon mbi çfarë bazohet dhe çfarë mund e çfarë nuk mund t'ju tregojë rezultati.",
     why_title:"Pse Këto Teste?",
     card_min:"min",
     card_take:"Bëje Testin",

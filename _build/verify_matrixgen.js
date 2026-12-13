@@ -56,6 +56,13 @@ for (let s = 1; s <= N_TESTS; s++) {
     if (it.cells.some(c => G.key(c) === ansKey)) {
       report(`seed ${s} item ${idx}: answer is a copy of a visible cell`);
     }
+    // Compare by what the eye sees, not by data: a circle at 0 and 90 degrees is
+    // two data values and one picture. Before 2026-12-13 about 20% of items had
+    // a distractor drawn identically to the answer and this check did not exist.
+    if (!G.vkey) { report('MatrixGen does not export vkey'); return; }
+    const vAns = G.vkey(it.choices[it.ans]);
+    if (new Set(it.choices.map(G.vkey)).size !== 6) report(`seed ${s} item ${idx}: two options render identically`);
+    if (it.cells.some(c => G.vkey(c) === vAns)) report(`seed ${s} item ${idx}: answer renders like a visible cell`);
     if (it.cells.length !== 8) report(`seed ${s} item ${idx}: ${it.cells.length} visible cells`);
 
     if (it.difficulty < prevDiff) report(`seed ${s} item ${idx}: difficulty ${it.difficulty} after ${prevDiff}`);

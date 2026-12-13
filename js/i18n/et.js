@@ -93,7 +93,7 @@ window.TRANSLATIONS.et = {
     why3_title:"Registreerimist pole vaja",
     why4_desc:"Kohandatud arvutile ja telefonile. Tee testid kus ja millal tahad.",
     why4_title:"Töötab kõikjal",
-    why_sub:"Iga test tugineb valideeritud teadusuuringutele, samadele, mida kasutavad psühholoogid ja teadlased üle maailma.",
+    why_sub:"Iga test tugineb avaldatud uuringutele ning iga leht ütleb, millel see põhineb ja mida tulemus saab ja ei saa sulle öelda.",
     why_title:"Miks just need testid?",
     card_min:"min",
     card_take:"Tee test",

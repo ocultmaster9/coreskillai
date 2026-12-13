@@ -197,9 +197,20 @@
     }
     const answer = cells[8];
 
+    // VISUAL IDENTITY (fixed 2026-12-13). A circle looks the same at every
+    // rotation, and a square, diamond or cross looks the same at 0 and 90 deg.
+    // Comparing cells by their data key let two cells that RENDER identically
+    // count as different, so about one item in five showed a distractor that
+    // looked exactly like the keyed answer, and a correct choice could be
+    // scored wrong. Every comparison below uses vkey(), what the eye sees, and
+    // a matrix whose rule depends on a rotation nobody can see is rejected.
+    for (let i = 0; i < 9; i++) for (let j = i + 1; j < 9; j++) {
+      if ((key(cells[i]) === key(cells[j])) !== (vkey(cells[i]) === vkey(cells[j]))) return null;
+    }
+
     // A matrix where the bottom-right cell is identical to another cell is
     // solvable by pattern-matching rather than reasoning. Reject it.
-    for (let i = 0; i < 8; i++) if (key(cells[i]) === key(answer)) return null;
+    for (let i = 0; i < 8; i++) if (vkey(cells[i]) === vkey(answer)) return null;
 
     const options = buildOptions(rng, cells, answer, varying, grids);
     if (!options) return null;
@@ -216,14 +227,24 @@
 
   function key(c) { return c.shape + '|' + c.count + '|' + c.fill + '|' + c.rot; }
 
+  // Rotational symmetry of each drawn shape, in degrees: rotating by this much
+  // gives the same picture. The hatch pattern is drawn at a fixed angle in
+  // page space, so it does not break the symmetry.
+  const SYMMETRY = { circle: 0, square: 90, diamond: 90, cross: 90, hexagon: 60, triangle: 120, star: 72 };
+  function vkey(c) {
+    const s = SYMMETRY[c.shape];
+    const r = s ? ((c.rot % s) + s) % s : 0;
+    return c.shape + '|' + c.count + '|' + c.fill + '|' + r;
+  }
+
   // Distractor types mirror the ones Raven's own items use. Each is wrong for a
   // specific, plausible reason - which is what makes the item discriminate.
   function buildOptions(rng, cells, answer, varying, grids) {
     const out = [answer];
-    const seen = { [key(answer)]: true };
+    const seen = { [vkey(answer)]: true };
     const add = cand => {
       if (!cand) return;
-      const k = key(cand);
+      const k = vkey(cand);
       if (seen[k]) return;
       seen[k] = true; out.push(cand);
     };
@@ -404,5 +425,5 @@
     return `<svg viewBox="0 0 100 100" width="${size}" height="${size}" aria-hidden="true">${hatch}${body}</svg>`;
   }
 
-  root.MatrixGen = { generateTest, generateItem, cellSvg, mulberry32, key };
+  root.MatrixGen = { generateTest, generateItem, cellSvg, mulberry32, key, vkey };
 })(typeof window !== 'undefined' ? window : globalThis);
