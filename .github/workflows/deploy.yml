@@ -628,6 +628,10 @@ jobs:
             if [ "$c" = 200 ] && [ "$j" = 200 ]; then echo OK; else echo "FAIL (page $c, js $j)"; fail=1; fi
           done
 
+          chk "internal README.md is not served"
+          c=$(curl -s -o /dev/null -w '%{http_code}' "$S/README.md")
+          [ "$c" = 404 ] && echo "OK ($c)" || { echo "FAIL ($c)"; fail=1; }
+
           chk "iq.js carries the double-click guard"
           curl -s "$S/js/tests/iq.js" | grep -q "answers\[current\]!==undefined" \
             && echo OK || { echo "FAIL - regression, pick() is re-entrant again"; fail=1; }

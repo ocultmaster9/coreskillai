@@ -52,6 +52,12 @@ export async function onRequest(context) {
   if (path === '/privacy-policy' || path === '/privacy-policy/') {
     return Response.redirect('https://www.coreskillai.com/privacy/', 301);
   }
+  // Internal files. Excluded from the deploy since 2026-12-13, but a copy from an
+  // earlier deployment kept being served at www, so answer 404 for them explicitly.
+  if (path === '/README.md' || path === '/.gitignore') {
+    return new Response('Not found', { status: 404, headers: {
+      'content-type': 'text/plain; charset=utf-8', 'x-robots-tag': 'noindex', 'cache-control': 'no-store' } });
+  }
   if (isGone(path)) {
     return new Response(GONE_HTML, { status: 410, headers: {
       'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex' } });
