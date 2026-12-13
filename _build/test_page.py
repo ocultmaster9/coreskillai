@@ -99,6 +99,10 @@ def en_page(slug, c, EN):
     h = re.sub(r'<section style="max-width:860px.*?</section>\n?', '', h, count=1, flags=re.S)
     if '/js/tests/%s.js' % t not in h or '%s_title' % p not in h:
         print('EN page template substitution failed'); sys.exit(1)
+    # 2026-12-13: no ad slot on the mental-health screeners - the result (and the PHQ-9
+    # crisis box) renders straight above it. The AdSense script stays for the preflight.
+    if slug in ('depression', 'anxiety'):
+        h = re.sub(r'\n?<div class="ad-wrap">.*?</ins>\s*<script>\(adsbygoogle=window\.adsbygoogle\|\|\[\]\)\.push\(\{\}\);</script>\s*</div>\s*</div>', '', h, flags=re.S)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     io.open(dst, 'w', encoding='utf-8', newline='\n').write(h)
 
