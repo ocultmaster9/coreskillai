@@ -633,7 +633,10 @@ jobs:
           [ "$c" = 404 ] && echo "OK ($c)" || { echo "FAIL ($c)"; fail=1; }
 
           chk "iq.js carries the double-click guard"
-          curl -s "$S/js/tests/iq.js" | grep -q "answers\[current\]!==undefined" \
+          # Download first, then grep. Piping curl into grep -q under pipefail fails at
+          # random: grep exits on the first match, curl gets SIGPIPE (exit 23) and the
+          # pipeline reports failure although the guard is there (runs #74 and #75).
+          curl -s -o /tmp/iq.js "$S/js/tests/iq.js"; grep -q "answers\[current\]!==undefined" /tmp/iq.js \
             && echo OK || { echo "FAIL - regression, pick() is re-entrant again"; fail=1; }
 
           chk "no doubled percent in served translations"
