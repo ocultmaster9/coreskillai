@@ -82,7 +82,7 @@ window.TRANSLATIONS.es = {
     rt_r_superior:"Superior",
     typ_chars:"Caracteres",
     tests_badge:"11 pruebas gratuitas disponibles",
-    home_sci_body:"Cada test de CoreSkillAI está adaptado de métodos usados en investigación publicada: el test de CI se basa en el razonamiento con matrices, el de memoria en la tarea de amplitud de dígitos, el de concentración en el efecto Stroop, el de personalidad en el modelo de los Cinco Grandes y el de visión en las cartas optométricas clínicas. Cada página explica la ciencia detrás de la tarea, cómo leer tu resultado y lo que no puede decirte. Todos los tests funcionan en tu navegador, gratis y de forma anónima, sin necesidad de cuenta.",
+    home_sci_body:"Cada test de CoreSkillAI está adaptado de métodos usados en investigación publicada: el test de CI se basa en el razonamiento con matrices, el de memoria en la tarea de amplitud de dígitos, el de concentración en el efecto Stroop, el de personalidad en el modelo de los Cinco Grandes y el de visión en las cartas optométricas clínicas. Cada página explica la ciencia detrás de la tarea, cómo leer tu resultado y lo que no puede decirte. Todos los tests son gratuitos y no necesitan cuenta. Los resultados se calculan en tu navegador; solo la prueba de CI y la de rotación mental envían además datos anónimos de las respuestas, como explica la política de privacidad.",
     home_sci_title:"¿Por qué medir tus capacidades cognitivas?",
     step4_desc:"Un clic para compartir tu resultado — supera a tus amigos.",
     step4_title:"Compártelo",

@@ -81,7 +81,7 @@ window.TRANSLATIONS.no = {
     rt_r_superior:"Overlegen",
     typ_chars:"Tegn",
     tests_badge:"11 gratis tester tilgjengelige",
-    home_sci_body:"Hver test på CoreSkillAI bygger på metoder fra publisert forskning: IQ-testen på matriseresonnering, hukommelsestesten på sifferspenn, konsentrasjonstesten på Stroop-effekten, personlighetstesten på femfaktormodellen og synstesten på kliniske synstavler. Hver testside forklarer vitenskapen bak oppgaven, hvordan du leser resultatet ditt og hva det ikke kan si. Alle testene kjører i nettleseren din, gratis og anonymt, uten konto.",
+    home_sci_body:"Hver test på CoreSkillAI bygger på metoder fra publisert forskning: IQ-testen på matriseresonnering, hukommelsestesten på sifferspenn, konsentrasjonstesten på Stroop-effekten, personlighetstesten på femfaktormodellen og synstesten på kliniske synstavler. Hver testside forklarer vitenskapen bak oppgaven, hvordan du leser resultatet ditt og hva det ikke kan si. Alle testene er gratis og krever ingen konto. Resultatene beregnes i nettleseren din; bare IQ-testen og testen av mental rotasjon sender også anonyme svardata, slik personvernerklæringen forklarer.",
     home_sci_title:"Hvorfor teste de kognitive evnene dine?",
     step4_desc:"Ett klikk for å dele resultatet — utfordre vennene dine.",
     step4_title:"Del",

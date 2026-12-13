@@ -81,7 +81,7 @@ window.TRANSLATIONS.lt = {
     rt_r_superior:"Puikus",
     typ_chars:"Simboliai",
     tests_badge:"11 nemokami testai",
-    home_sci_body:"Kiekvienas CoreSkillAI testas pritaikytas pagal paskelbtuose tyrimuose naudojamus metodus: IQ testas pagal matricų samprotavimą, atminties testas pagal skaitmenų sekos užduotį, dėmesio testas pagal Strupo efektą, asmenybės testas pagal Didžiojo penketo modelį, o regėjimo testas pagal klinikines regėjimo lenteles. Kiekvieno testo puslapis paaiškina užduoties mokslinį pagrindą, kaip skaityti rezultatą ir ko jis negali pasakyti. Visi testai veikia jūsų naršyklėje, nemokamai ir anonimiškai, be paskyros.",
+    home_sci_body:"Kiekvienas CoreSkillAI testas pritaikytas pagal paskelbtuose tyrimuose naudojamus metodus: IQ testas pagal matricų samprotavimą, atminties testas pagal skaitmenų sekos užduotį, dėmesio testas pagal Strupo efektą, asmenybės testas pagal Didžiojo penketo modelį, o regėjimo testas pagal klinikines regėjimo lenteles. Kiekvieno testo puslapis paaiškina užduoties mokslinį pagrindą, kaip skaityti rezultatą ir ko jis negali pasakyti. Visi testai nemokami ir nereikalauja paskyros. Rezultatai apskaičiuojami jūsų naršyklėje; tik IQ testas ir protinio sukimo testas taip pat siunčia anoniminius atsakymų duomenis, kaip paaiškinta privatumo politikoje.",
     home_sci_title:"Kodėl verta įvertinti savo pažintinius gebėjimus?",
     step4_desc:"Vienu paspaudimu pasidalyk rezultatu — mesk iššūkį draugams.",
     step4_title:"Pasidalyti",

@@ -81,7 +81,7 @@ window.TRANSLATIONS.sw = {
     rt_r_superior:"Bora",
     typ_chars:"Herufi",
     tests_badge:"Majaribio 11 Bila Malipo Yanapatikana",
-    home_sci_body:"Kila kipimo kwenye CoreSkillAI kimetokana na mbinu zinazotumiwa katika utafiti uliochapishwa: kipimo cha IQ kutoka kufikiri kwa matriki, kipimo cha kumbukumbu kutoka kazi ya kukumbuka tarakimu, kipimo cha umakini kutoka athari ya Stroop, kipimo cha haiba kutoka modeli ya Big Five, na kipimo cha macho kutoka chati za macho za kliniki. Kila ukurasa wa kipimo unaeleza sayansi iliyo nyuma ya kazi, jinsi ya kusoma alama yako na kile isichoweza kukuambia. Vipimo vyote vinafanya kazi kwenye kivinjari chako, bure na bila kujulikana, bila akaunti.",
+    home_sci_body:"Kila kipimo kwenye CoreSkillAI kimetokana na mbinu zinazotumiwa katika utafiti uliochapishwa: kipimo cha IQ kutoka kufikiri kwa matriki, kipimo cha kumbukumbu kutoka kazi ya kukumbuka tarakimu, kipimo cha umakini kutoka athari ya Stroop, kipimo cha haiba kutoka modeli ya Big Five, na kipimo cha macho kutoka chati za macho za kliniki. Kila ukurasa wa kipimo unaeleza sayansi iliyo nyuma ya kazi, jinsi ya kusoma alama yako na kile isichoweza kukuambia. Vipimo vyote ni bure na havihitaji akaunti. Alama hukokotolewa kwenye kivinjari chako; ni jaribio la IQ na jaribio la kuzungusha akilini pekee yanayotuma pia data ya majibu isiyo na utambulisho, kama sera ya faragha inavyoeleza.",
     home_sci_title:"Kwa Nini Upime Ujuzi Wako wa Kiakili?",
     step4_desc:"Mbofyo mmoja kushiriki alama zako — washinde marafiki zako.",
     step4_title:"Shiriki",

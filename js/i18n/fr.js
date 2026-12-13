@@ -82,7 +82,7 @@ window.TRANSLATIONS.fr = {
     rt_r_superior:"Supérieur",
     typ_chars:"Caractères",
     tests_badge:"11 tests gratuits disponibles",
-    home_sci_body:"Chaque test de CoreSkillAI est adapté de méthodes utilisées dans la recherche publiée : le test de QI s'appuie sur le raisonnement par matrices, le test de mémoire sur l'empan de chiffres, le test de concentration sur l'effet Stroop, le test de personnalité sur le modèle des Big Five et le test de vision sur les échelles d'acuité des cabinets. Chaque page explique la science derrière la tâche, comment lire votre score et ce qu'il ne peut pas vous dire. Tous les tests s'exécutent dans votre navigateur, gratuitement et anonymement, sans compte.",
+    home_sci_body:"Chaque test de CoreSkillAI est adapté de méthodes utilisées dans la recherche publiée : le test de QI s'appuie sur le raisonnement par matrices, le test de mémoire sur l'empan de chiffres, le test de concentration sur l'effet Stroop, le test de personnalité sur le modèle des Big Five et le test de vision sur les échelles d'acuité des cabinets. Chaque page explique la science derrière la tâche, comment lire votre score et ce qu'il ne peut pas vous dire. Tous les tests sont gratuits et sans compte. Les résultats sont calculés dans votre navigateur ; seuls le test de QI et le test de rotation mentale envoient aussi des données de réponse anonymes, comme l'explique la politique de confidentialité.",
     home_sci_title:"Pourquoi évaluer ses capacités cognitives ?",
     step4_desc:"Un clic pour partager votre score — défiez vos amis.",
     step4_title:"Partager",

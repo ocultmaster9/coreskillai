@@ -81,7 +81,7 @@ window.TRANSLATIONS.fi = {
     rt_r_superior:"Erinomainen",
     typ_chars:"Merkkiä",
     tests_badge:"11 maksutonta testiä",
-    home_sci_body:"Jokainen CoreSkillAI:n testi on mukautettu julkaistussa tutkimuksessa käytetyistä menetelmistä: ÄO-testi matriisipäättelystä, muistitesti numerosarjatehtävästä, keskittymistesti Stroop-ilmiöstä, persoonallisuustesti viiden suuren piirteen mallista ja näkötesti kliinisistä näöntarkkuustauluista. Jokainen testisivu kertoo tehtävän taustalla olevasta tieteestä, tuloksen lukemisesta ja siitä, mitä tulos ei voi kertoa. Kaikki testit toimivat selaimessasi, ilmaiseksi ja nimettömästi, ilman tiliä.",
+    home_sci_body:"Jokainen CoreSkillAI:n testi on mukautettu julkaistussa tutkimuksessa käytetyistä menetelmistä: ÄO-testi matriisipäättelystä, muistitesti numerosarjatehtävästä, keskittymistesti Stroop-ilmiöstä, persoonallisuustesti viiden suuren piirteen mallista ja näkötesti kliinisistä näöntarkkuustauluista. Jokainen testisivu kertoo tehtävän taustalla olevasta tieteestä, tuloksen lukemisesta ja siitä, mitä tulos ei voi kertoa. Kaikki testit ovat maksuttomia eivätkä vaadi tiliä. Tulokset lasketaan selaimessasi; vain ÄO-testi ja mentaalisen rotaation testi lähettävät lisäksi nimettömiä vastaustietoja, kuten tietosuojakäytäntö kertoo.",
     home_sci_title:"Miksi mitata omia kognitiivisia kykyjä?",
     step4_desc:"Yhdellä napsautuksella jaat tuloksesi — haasta ystäväsi.",
     step4_title:"Jaa",

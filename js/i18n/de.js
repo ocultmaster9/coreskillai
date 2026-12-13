@@ -82,7 +82,7 @@ window.TRANSLATIONS.de = {
     rt_r_superior:"Überdurchschnittlich",
     typ_chars:"Zeichen",
     tests_badge:"11 kostenlose Tests verfügbar",
-    home_sci_body:"Jeder Test auf CoreSkillAI ist an Methoden aus der publizierten Forschung angelehnt: der IQ-Test an Matrizenaufgaben, der Gedächtnistest an der Zahlenspanne, der Konzentrationstest am Stroop-Effekt, der Persönlichkeitstest am Big-Five-Modell und der Sehtest an klinischen Sehtafeln. Jede Testseite erklärt die Wissenschaft hinter der Aufgabe, wie du dein Ergebnis liest und was es nicht aussagen kann. Alle Tests laufen in deinem Browser, kostenlos und anonym, ohne Konto.",
+    home_sci_body:"Jeder Test auf CoreSkillAI ist an Methoden aus der publizierten Forschung angelehnt: der IQ-Test an Matrizenaufgaben, der Gedächtnistest an der Zahlenspanne, der Konzentrationstest am Stroop-Effekt, der Persönlichkeitstest am Big-Five-Modell und der Sehtest an klinischen Sehtafeln. Jede Testseite erklärt die Wissenschaft hinter der Aufgabe, wie du dein Ergebnis liest und was es nicht aussagen kann. Alle Tests sind kostenlos und brauchen kein Konto. Die Ergebnisse werden in deinem Browser berechnet; nur der IQ-Test und der Test zur mentalen Rotation senden zusätzlich anonyme Antwortdaten, wie die Datenschutzerklärung erklärt.",
     home_sci_title:"Warum die eigenen kognitiven Fähigkeiten testen?",
     step4_desc:"Ein Klick, um dein Ergebnis zu teilen — zeig es deinen Freunden.",
     step4_title:"Teilen",

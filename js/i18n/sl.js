@@ -81,7 +81,7 @@ window.TRANSLATIONS.sl = {
     rt_r_superior:"Vrhunsko",
     typ_chars:"Znaki",
     tests_badge:"11 brezplačnih testov",
-    home_sci_body:"Vsak test na CoreSkillAI je prirejen po metodah iz objavljenih raziskav: test IQ po matričnem sklepanju, test spomina po nalogi ponavljanja števk, test zbranosti po Stroopovem učinku, osebnostni test po modelu velikih pet in test vida po kliničnih tablicah za vid. Vsaka stran testa razloži znanost za nalogo, kako brati rezultat in česa vam ne more povedati. Vsi testi tečejo v vašem brskalniku, brezplačno in anonimno, brez računa.",
+    home_sci_body:"Vsak test na CoreSkillAI je prirejen po metodah iz objavljenih raziskav: test IQ po matričnem sklepanju, test spomina po nalogi ponavljanja števk, test zbranosti po Stroopovem učinku, osebnostni test po modelu velikih pet in test vida po kliničnih tablicah za vid. Vsaka stran testa razloži znanost za nalogo, kako brati rezultat in česa vam ne more povedati. Vsi testi so brezplačni in ne zahtevajo računa. Rezultati se izračunajo v vašem brskalniku; le test inteligentnosti in test mentalne rotacije pošiljata tudi anonimne podatke o odgovorih, kot pojasnjuje pravilnik o zasebnosti.",
     home_sci_title:"Zakaj meriti lastne spoznavne sposobnosti?",
     step4_desc:"En klik za delitev rezultata — izzovi prijatelje.",
     step4_title:"Deli",

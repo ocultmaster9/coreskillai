@@ -81,7 +81,7 @@ window.TRANSLATIONS.af = {
     rt_r_superior:"Superieur",
     typ_chars:"Karakters",
     tests_badge:"11 Gratis Toetse Beskikbaar",
-    home_sci_body:"Elke toets op CoreSkillAI is aangepas uit metodes wat in gepubliseerde navorsing gebruik word: die IK-toets uit matriksredenering, die geheuetoets uit die syferreekstaak, die fokustoets uit die Stroop-effek, die persoonlikheidstoets uit die Groot Vyf-model en die oogtoets uit kliniese oogkaarte. Elke toetsbladsy verduidelik die wetenskap agter die taak, hoe om jou telling te lees en wat dit jou nie kan vertel nie. Alle toetse loop in jou blaaier, gratis en anoniem, sonder 'n rekening.",
+    home_sci_body:"Elke toets op CoreSkillAI is aangepas uit metodes wat in gepubliseerde navorsing gebruik word: die IK-toets uit matriksredenering, die geheuetoets uit die syferreekstaak, die fokustoets uit die Stroop-effek, die persoonlikheidstoets uit die Groot Vyf-model en die oogtoets uit kliniese oogkaarte. Elke toetsbladsy verduidelik die wetenskap agter die taak, hoe om jou telling te lees en wat dit jou nie kan vertel nie. Alle toetse is gratis en vra geen rekening nie. Tellings word in jou blaaier bereken; net die IK-toets en die toets vir geestelike rotasie stuur ook anonieme antwoorddata, soos die privaatheidsbeleid verduidelik.",
     home_sci_title:"Hoekom Jou Kognitiewe Vaardighede Toets?",
     step4_desc:"Een klik om jou telling te deel — klop jou vriende.",
     step4_title:"Deel Dit",

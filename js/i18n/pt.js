@@ -82,7 +82,7 @@ window.TRANSLATIONS.pt = {
     rt_r_superior:"Superior",
     typ_chars:"Caracteres",
     tests_badge:"11 testes gratuitos disponíveis",
-    home_sci_body:"Cada teste do CoreSkillAI é adaptado de métodos usados em pesquisa publicada: o teste de QI baseia-se no raciocínio com matrizes, o de memória na tarefa de span de dígitos, o de concentração no efeito Stroop, o de personalidade no modelo dos Cinco Grandes e o de visão nas tabelas optométricas clínicas. Cada página explica a ciência por trás da tarefa, como ler seu resultado e o que ele não pode dizer. Todos os testes rodam no seu navegador, de graça e de forma anônima, sem conta.",
+    home_sci_body:"Cada teste do CoreSkillAI é adaptado de métodos usados em pesquisa publicada: o teste de QI baseia-se no raciocínio com matrizes, o de memória na tarefa de span de dígitos, o de concentração no efeito Stroop, o de personalidade no modelo dos Cinco Grandes e o de visão nas tabelas optométricas clínicas. Cada página explica a ciência por trás da tarefa, como ler seu resultado e o que ele não pode dizer. Todos os testes são gratuitos e não precisam de conta. Os resultados são calculados no seu navegador; só o teste de QI e o de rotação mental também enviam dados anônimos das respostas, como explica a política de privacidade.",
     home_sci_title:"Porquê avaliar as suas capacidades cognitivas?",
     step4_desc:"Um clique para partilhar o seu resultado — desafie os seus amigos.",
     step4_title:"Partilhar",

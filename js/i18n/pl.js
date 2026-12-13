@@ -81,7 +81,7 @@ window.TRANSLATIONS.pl = {
     rt_r_superior:"Znakomity",
     typ_chars:"Znaki",
     tests_badge:"11 darmowych testów",
-    home_sci_body:"Każdy test na CoreSkillAI jest oparty na metodach stosowanych w opublikowanych badaniach: test IQ na rozumowaniu matrycowym, test pamięci na zadaniu powtarzania cyfr, test koncentracji na efekcie Stroopa, test osobowości na modelu Wielkiej Piątki, a test wzroku na klinicznych tablicach okulistycznych. Każda strona testu wyjaśnia naukę stojącą za zadaniem, jak odczytać wynik i czego on nie powie. Wszystkie testy działają w przeglądarce, za darmo i anonimowo, bez zakładania konta.",
+    home_sci_body:"Każdy test na CoreSkillAI jest oparty na metodach stosowanych w opublikowanych badaniach: test IQ na rozumowaniu matrycowym, test pamięci na zadaniu powtarzania cyfr, test koncentracji na efekcie Stroopa, test osobowości na modelu Wielkiej Piątki, a test wzroku na klinicznych tablicach okulistycznych. Każda strona testu wyjaśnia naukę stojącą za zadaniem, jak odczytać wynik i czego on nie powie. Wszystkie testy są bezpłatne i nie wymagają konta. Wyniki są obliczane w przeglądarce; tylko test IQ i test rotacji umysłowej wysyłają też anonimowe dane o odpowiedziach, jak wyjaśnia polityka prywatności.",
     home_sci_title:"Po co badać własne zdolności poznawcze?",
     step4_desc:"Jedno kliknięcie, by pokazać wynik — rzuć wyzwanie znajomym.",
     step4_title:"Udostępnij",

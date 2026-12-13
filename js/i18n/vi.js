@@ -81,7 +81,7 @@ window.TRANSLATIONS.vi = {
     rt_r_superior:"Ưu tú",
     typ_chars:"Ký tự",
     tests_badge:"11 bài kiểm tra miễn phí",
-    home_sci_body:"Mỗi bài kiểm tra trên CoreSkillAI được điều chỉnh từ các phương pháp dùng trong nghiên cứu đã công bố: bài IQ dựa trên suy luận ma trận, bài trí nhớ dựa trên nhiệm vụ nhớ dãy số, bài tập trung dựa trên hiệu ứng Stroop, bài tính cách dựa trên mô hình Năm yếu tố lớn và bài thị lực dựa trên bảng thị lực lâm sàng. Mỗi trang giải thích cơ sở khoa học của nhiệm vụ, cách đọc điểm của bạn và những gì nó không thể cho bạn biết. Mọi bài kiểm tra chạy trong trình duyệt của bạn, miễn phí và ẩn danh, không cần tài khoản.",
+    home_sci_body:"Mỗi bài kiểm tra trên CoreSkillAI được điều chỉnh từ các phương pháp dùng trong nghiên cứu đã công bố: bài IQ dựa trên suy luận ma trận, bài trí nhớ dựa trên nhiệm vụ nhớ dãy số, bài tập trung dựa trên hiệu ứng Stroop, bài tính cách dựa trên mô hình Năm yếu tố lớn và bài thị lực dựa trên bảng thị lực lâm sàng. Mỗi trang giải thích cơ sở khoa học của nhiệm vụ, cách đọc điểm của bạn và những gì nó không thể cho bạn biết. Mọi bài kiểm tra đều miễn phí và không cần tài khoản. Điểm được tính trong trình duyệt của bạn; chỉ bài kiểm tra IQ và bài kiểm tra xoay hình trong đầu gửi thêm dữ liệu câu trả lời ẩn danh, như chính sách quyền riêng tư giải thích.",
     home_sci_title:"Vì sao nên kiểm tra năng lực nhận thức?",
     step4_desc:"Chỉ một cú nhấp để chia sẻ điểm số — thi tài với bạn bè.",
     step4_title:"Chia sẻ",

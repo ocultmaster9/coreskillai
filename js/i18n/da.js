@@ -81,7 +81,7 @@ window.TRANSLATIONS.da = {
     rt_r_superior:"Overlegen",
     typ_chars:"Tegn",
     tests_badge:"11 gratis tests tilgængelige",
-    home_sci_body:"Hver test på CoreSkillAI bygger på metoder fra publiceret forskning: IQ-testen på matrixræsonnement, hukommelsestesten på cifferspændet, koncentrationstesten på Stroop-effekten, personlighedstesten på femfaktormodellen og synstesten på kliniske synstavler. Hver testside forklarer videnskaben bag opgaven, hvordan du læser dit resultat, og hvad det ikke kan fortælle dig. Alle test kører i din browser, gratis og anonymt, uden konto.",
+    home_sci_body:"Hver test på CoreSkillAI bygger på metoder fra publiceret forskning: IQ-testen på matrixræsonnement, hukommelsestesten på cifferspændet, koncentrationstesten på Stroop-effekten, personlighedstesten på femfaktormodellen og synstesten på kliniske synstavler. Hver testside forklarer videnskaben bag opgaven, hvordan du læser dit resultat, og hvad det ikke kan fortælle dig. Alle test er gratis og kræver ingen konto. Resultaterne beregnes i din browser; kun IQ-testen og testen af mental rotation sender også anonyme svardata, som privatlivspolitikken forklarer.",
     home_sci_title:"Hvorfor teste dine kognitive evner?",
     step4_desc:"Ét klik for at dele dit resultat — udfordr dine venner.",
     step4_title:"Del",

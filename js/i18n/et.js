@@ -81,7 +81,7 @@ window.TRANSLATIONS.et = {
     rt_r_superior:"Väga hea",
     typ_chars:"Tähemärki",
     tests_badge:"11 tasuta testi",
-    home_sci_body:"Iga CoreSkillAI test on kohandatud avaldatud uuringutes kasutatud meetoditest: IQ-test maatriksarutlusest, mälutest numbrijada ülesandest, keskendumistest Stroopi efektist, isiksusetest viie suure isiksuseomaduse mudelist ja nägemistest kliinilistest nägemistabelitest. Iga testi leht selgitab ülesande taga olevat teadust, kuidas tulemust lugeda ja mida see öelda ei saa. Kõik testid töötavad sinu brauseris, tasuta ja anonüümselt, ilma kontota.",
+    home_sci_body:"Iga CoreSkillAI test on kohandatud avaldatud uuringutes kasutatud meetoditest: IQ-test maatriksarutlusest, mälutest numbrijada ülesandest, keskendumistest Stroopi efektist, isiksusetest viie suure isiksuseomaduse mudelist ja nägemistest kliinilistest nägemistabelitest. Iga testi leht selgitab ülesande taga olevat teadust, kuidas tulemust lugeda ja mida see öelda ei saa. Kõik testid on tasuta ja ei vaja kontot. Tulemused arvutatakse sinu brauseris; ainult IQ-test ja vaimse pööramise test saadavad lisaks anonüümseid vastuseandmeid, nagu privaatsuspoliitika selgitab.",
     home_sci_title:"Miks oma tunnetusvõimeid mõõta?",
     step4_desc:"Ühe klõpsuga jagad oma tulemust — kutsu sõbrad võistlema.",
     step4_title:"Jaga",

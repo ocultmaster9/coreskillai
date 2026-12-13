@@ -81,7 +81,7 @@ window.TRANSLATIONS.tl = {
     rt_r_superior:"Nakahihigit",
     typ_chars:"Mga karakter",
     tests_badge:"11 Libreng Pagsusulit na Available",
-    home_sci_body:"Bawat test sa CoreSkillAI ay hango sa mga pamamaraang ginagamit sa nailathalang pananaliksik: ang IQ test ay mula sa matrix reasoning, ang memory test sa digit span, ang focus test sa Stroop effect, ang personality test sa modelong Big Five, at ang eye test sa mga clinical eye chart. Ipinapaliwanag ng bawat pahina ng test ang agham sa likod ng gawain, paano basahin ang iyong resulta, at kung ano ang hindi nito masasabi. Tumatakbo ang lahat ng test sa iyong browser, libre at anonimo, nang walang account.",
+    home_sci_body:"Bawat test sa CoreSkillAI ay hango sa mga pamamaraang ginagamit sa nailathalang pananaliksik: ang IQ test ay mula sa matrix reasoning, ang memory test sa digit span, ang focus test sa Stroop effect, ang personality test sa modelong Big Five, at ang eye test sa mga clinical eye chart. Ipinapaliwanag ng bawat pahina ng test ang agham sa likod ng gawain, paano basahin ang iyong resulta, at kung ano ang hindi nito masasabi. Libre ang lahat ng test at walang kailangang account. Kinakalkula ang mga iskor sa iyong browser; ang IQ test at ang mental rotation test lamang ang nagpapadala rin ng anonimong datos ng sagot, gaya ng ipinaliliwanag ng patakaran sa privacy.",
     home_sci_title:"Bakit Dapat Subukin ang Iyong Kakayahang Kognitibo?",
     step4_desc:"Isang klik para ibahagi ang iyong iskor — talunin ang iyong mga kaibigan.",
     step4_title:"Ibahagi",

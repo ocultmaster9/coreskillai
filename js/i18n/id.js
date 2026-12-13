@@ -81,7 +81,7 @@ window.TRANSLATIONS.id = {
     rt_r_superior:"Unggul",
     typ_chars:"Karakter",
     tests_badge:"11 tes gratis tersedia",
-    home_sci_body:"Setiap tes di CoreSkillAI diadaptasi dari metode yang dipakai dalam riset yang dipublikasikan: tes IQ dari penalaran matriks, tes memori dari tugas rentang angka, tes fokus dari efek Stroop, tes kepribadian dari model Lima Besar, dan tes mata dari bagan mata klinis. Setiap halaman tes menjelaskan ilmu di balik tugasnya, cara membaca skor Anda, dan apa yang tidak bisa diungkapkannya. Semua tes berjalan di browser Anda, gratis dan anonim, tanpa akun.",
+    home_sci_body:"Setiap tes di CoreSkillAI diadaptasi dari metode yang dipakai dalam riset yang dipublikasikan: tes IQ dari penalaran matriks, tes memori dari tugas rentang angka, tes fokus dari efek Stroop, tes kepribadian dari model Lima Besar, dan tes mata dari bagan mata klinis. Setiap halaman tes menjelaskan ilmu di balik tugasnya, cara membaca skor Anda, dan apa yang tidak bisa diungkapkannya. Semua tes gratis dan tidak memerlukan akun. Skor dihitung di browser Anda; hanya tes IQ dan tes rotasi mental yang juga mengirim data jawaban anonim, seperti dijelaskan dalam kebijakan privasi.",
     home_sci_title:"Mengapa menguji kemampuan kognitif Anda?",
     step4_desc:"Satu klik untuk membagikan skor Anda — tantang teman-teman Anda.",
     step4_title:"Bagikan",

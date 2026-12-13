@@ -81,7 +81,7 @@ window.TRANSLATIONS.tr = {
     rt_r_superior:"Üstün",
     typ_chars:"Karakter",
     tests_badge:"11 ücretsiz test mevcut",
-    home_sci_body:"CoreSkillAI'daki her test yayımlanmış araştırmalarda kullanılan yöntemlerden uyarlanmıştır: IQ testi matris akıl yürütmeye, hafıza testi sayı dizisi görevine, odaklanma testi Stroop etkisine, kişilik testi Beş Faktör modeline, görme testi ise klinik göz tablolarına dayanır. Her test sayfası görevin arkasındaki bilimi, puanınızı nasıl okuyacağınızı ve size neyi söyleyemeyeceğini açıklar. Tüm testler tarayıcınızda, ücretsiz ve anonim olarak, hesap gerektirmeden çalışır.",
+    home_sci_body:"CoreSkillAI'daki her test yayımlanmış araştırmalarda kullanılan yöntemlerden uyarlanmıştır: IQ testi matris akıl yürütmeye, hafıza testi sayı dizisi görevine, odaklanma testi Stroop etkisine, kişilik testi Beş Faktör modeline, görme testi ise klinik göz tablolarına dayanır. Her test sayfası görevin arkasındaki bilimi, puanınızı nasıl okuyacağınızı ve size neyi söyleyemeyeceğini açıklar. Tüm testler ücretsizdir ve hesap gerektirmez. Puanlar tarayıcınızda hesaplanır; gizlilik politikasında açıklandığı gibi yalnızca IQ testi ve zihinsel döndürme testi anonim yanıt verileri de gönderir.",
     home_sci_title:"Bilişsel becerilerini ölçmek neden önemli?",
     step4_desc:"Tek tıkla sonucunu paylaş — arkadaşlarına meydan oku.",
     step4_title:"Paylaş",

@@ -81,7 +81,7 @@ window.TRANSLATIONS.ms = {
     rt_r_superior:"Unggul",
     typ_chars:"Aksara",
     tests_badge:"11 Ujian Percuma Tersedia",
-    home_sci_body:"Setiap ujian di CoreSkillAI disesuaikan daripada kaedah yang digunakan dalam penyelidikan yang diterbitkan: ujian IQ daripada penaakulan matriks, ujian memori daripada tugasan rentang digit, ujian fokus daripada kesan Stroop, ujian personaliti daripada model Lima Besar dan ujian mata daripada carta mata klinikal. Setiap halaman ujian menerangkan sains di sebalik tugasan, cara membaca skor anda dan perkara yang tidak dapat diberitahunya. Semua ujian berjalan dalam pelayar anda, percuma dan tanpa nama, tanpa akaun.",
+    home_sci_body:"Setiap ujian di CoreSkillAI disesuaikan daripada kaedah yang digunakan dalam penyelidikan yang diterbitkan: ujian IQ daripada penaakulan matriks, ujian memori daripada tugasan rentang digit, ujian fokus daripada kesan Stroop, ujian personaliti daripada model Lima Besar dan ujian mata daripada carta mata klinikal. Setiap halaman ujian menerangkan sains di sebalik tugasan, cara membaca skor anda dan perkara yang tidak dapat diberitahunya. Semua ujian adalah percuma dan tidak memerlukan akaun. Skor dikira dalam pelayar anda; hanya ujian IQ dan ujian putaran mental yang turut menghantar data jawapan tanpa nama, seperti yang diterangkan dalam dasar privasi.",
     home_sci_title:"Mengapa Perlu Menguji Kemahiran Kognitif Anda?",
     step4_desc:"Satu klik untuk berkongsi skor anda — kalahkan rakan-rakan anda.",
     step4_title:"Kongsikan",

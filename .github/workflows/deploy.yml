@@ -47,7 +47,8 @@ jobs:
             --exclude '.git' --exclude '.github' --exclude '_stage' \
             --exclude '_build' \
             --exclude '*.py' --exclude '*.pyc' --exclude '__pycache__' \
-            --exclude '*.bak' --exclude 'node_modules' --exclude '.wrangler'
+            --exclude '*.bak' --exclude 'node_modules' --exclude '.wrangler' \
+            --exclude 'README.md' --exclude '.gitignore'
           echo "  staged $(find _stage -type f | wc -l) files"
           # Build scripts land in the site root while a market is being
           # translated and rsync would happily publish them. Nothing that

@@ -1,8 +1,11 @@
 # coreskillai.com
 
-Nine free cognitive tests (IQ, reaction time, working memory, pattern recognition,
-colour vision, Big Five, emotional IQ, focus, typing) plus mental rotation, in 43
-markets. Static site on Cloudflare Pages.
+Twenty free tests in four groups (mind and reasoning, speed and skills, personality
+and career, senses and health) plus an English-only adult ADHD screener, in 43
+markets. Static site on Cloudflare Pages. The authoritative list is `PAGES` in
+`_build/tools.py`; the public description is on /methodology/.
+
+This file is internal: the deploy workflow excludes it from the published site.
 
 ## Deploying
 

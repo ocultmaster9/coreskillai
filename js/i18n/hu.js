@@ -81,7 +81,7 @@ window.TRANSLATIONS.hu = {
     rt_r_superior:"Kimagasló",
     typ_chars:"Karakterek",
     tests_badge:"11 ingyenes teszt elérhető",
-    home_sci_body:"A CoreSkillAI minden tesztje publikált kutatásokban használt módszerekre épül: az IQ-teszt a mátrixos gondolkodásra, a memóriateszt a számterjedelem-feladatra, a koncentrációs teszt a Stroop-hatásra, a személyiségteszt a Big Five modellre, a látásteszt pedig a klinikai látásvizsgáló táblákra. Minden tesztoldal elmagyarázza a feladat mögötti tudományt, hogyan olvasd az eredményed, és mit nem árulhat el. Minden teszt a böngésződben fut, ingyen és névtelenül, fiók nélkül.",
+    home_sci_body:"A CoreSkillAI minden tesztje publikált kutatásokban használt módszerekre épül: az IQ-teszt a mátrixos gondolkodásra, a memóriateszt a számterjedelem-feladatra, a koncentrációs teszt a Stroop-hatásra, a személyiségteszt a Big Five modellre, a látásteszt pedig a klinikai látásvizsgáló táblákra. Minden tesztoldal elmagyarázza a feladat mögötti tudományt, hogyan olvasd az eredményed, és mit nem árulhat el. Minden teszt ingyenes, és nem kell hozzá fiók. Az eredmények a böngésződben készülnek; csak az IQ-teszt és a mentális forgatás tesztje küld névtelen válaszadatokat is, ahogy az adatvédelmi tájékoztató leírja.",
     home_sci_title:"Miért érdemes felmérni a kognitív képességeidet?",
     step4_desc:"Egy kattintás, és megoszthatod az eredményed — hívd ki a barátaidat.",
     step4_title:"Megosztás",

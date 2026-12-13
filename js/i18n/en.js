@@ -82,7 +82,7 @@ window.TRANSLATIONS.en = {
     rt_r_superior:"Superior",
     typ_chars:"Characters",
     tests_badge:"11 Free Tests Available",
-    home_sci_body:"Every test on CoreSkillAI is adapted from methods used in published research: the IQ test draws on matrix reasoning, the memory test on the digit span task, the focus test on the Stroop effect, the personality test on the Big Five model and the vision test on clinical eye charts. Each test page explains the science behind the task, how to read your score and what it cannot tell you. All tests run in your browser, free and anonymous, with no account required.",
+    home_sci_body:"Every test on CoreSkillAI is adapted from methods used in published research: the IQ test draws on matrix reasoning, the memory test on the digit span task, the focus test on the Stroop effect, the personality test on the Big Five model and the vision test on clinical eye charts. Each test page explains the science behind the task, how to read your score and what it cannot tell you. All tests are free and need no account. Scores are calculated in your browser; only the IQ and mental rotation tests also send anonymous answer data, as the privacy policy explains.",
     home_sci_title:"Why Test Your Cognitive Skills?",
     step4_desc:"One click to share your score — beat your friends.",
     step4_title:"Share It",

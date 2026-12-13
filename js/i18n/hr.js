@@ -81,7 +81,7 @@ window.TRANSLATIONS.hr = {
     rt_r_superior:"Nadmoćno",
     typ_chars:"Znakovi",
     tests_badge:"11 besplatnih testova",
-    home_sci_body:"Svaki test na CoreSkillAI-ju prilagođen je metodama iz objavljenih istraživanja: test inteligencije temelji se na matričnom zaključivanju, test pamćenja na zadatku ponavljanja brojeva, test koncentracije na Stroopovu efektu, test osobnosti na modelu Velikih pet, a test vida na kliničkim tablicama za vid. Svaka stranica testa objašnjava znanost iza zadatka, kako čitati rezultat i što vam on ne može reći. Svi testovi rade u vašem pregledniku, besplatno i anonimno, bez računa.",
+    home_sci_body:"Svaki test na CoreSkillAI-ju prilagođen je metodama iz objavljenih istraživanja: test inteligencije temelji se na matričnom zaključivanju, test pamćenja na zadatku ponavljanja brojeva, test koncentracije na Stroopovu efektu, test osobnosti na modelu Velikih pet, a test vida na kliničkim tablicama za vid. Svaka stranica testa objašnjava znanost iza zadatka, kako čitati rezultat i što vam on ne može reći. Svi testovi su besplatni i ne trebaju račun. Rezultati se izračunavaju u vašem pregledniku; samo test inteligencije i test mentalne rotacije šalju i anonimne podatke o odgovorima, kako objašnjavaju pravila o privatnosti.",
     home_sci_title:"Zašto mjeriti vlastite spoznajne sposobnosti?",
     step4_desc:"Jednim klikom podijeli rezultat — izazovi prijatelje.",
     step4_title:"Podijeli",

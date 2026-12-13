@@ -81,7 +81,7 @@ window.TRANSLATIONS.cs = {
     rt_r_superior:"Vynikající",
     typ_chars:"Znaky",
     tests_badge:"11 testů zdarma",
-    home_sci_body:"Každý test na CoreSkillAI vychází z metod používaných v publikovaném výzkumu: test IQ z maticového uvažování, test paměti z úlohy opakování číslic, test soustředění ze Stroopova efektu, test osobnosti z modelu Velké pětky a test zraku z klinických optotypových tabulí. Každá stránka testu vysvětluje vědu za úlohou, jak číst výsledek a co vám říct nemůže. Všechny testy běží ve vašem prohlížeči, zdarma a anonymně, bez účtu.",
+    home_sci_body:"Každý test na CoreSkillAI vychází z metod používaných v publikovaném výzkumu: test IQ z maticového uvažování, test paměti z úlohy opakování číslic, test soustředění ze Stroopova efektu, test osobnosti z modelu Velké pětky a test zraku z klinických optotypových tabulí. Každá stránka testu vysvětluje vědu za úlohou, jak číst výsledek a co vám říct nemůže. Všechny testy jsou zdarma a bez účtu. Výsledky se počítají ve vašem prohlížeči; jen test IQ a test mentální rotace navíc odesílají anonymní data o odpovědích, jak vysvětlují zásady ochrany soukromí.",
     home_sci_title:"Proč měřit vlastní poznávací schopnosti?",
     step4_desc:"Jedním kliknutím sdílíš výsledek — vyzvi kamarády.",
     step4_title:"Sdílet",

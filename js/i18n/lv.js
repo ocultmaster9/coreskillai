@@ -81,7 +81,7 @@ window.TRANSLATIONS.lv = {
     rt_r_superior:"Lielisks",
     typ_chars:"Rakstzīmes",
     tests_badge:"11 bezmaksas testi",
-    home_sci_body:"Katrs CoreSkillAI tests ir pielāgots no publicētos pētījumos izmantotām metodēm: IQ tests no matricu spriešanas, atmiņas tests no ciparu virknes uzdevuma, koncentrēšanās tests no Strūpa efekta, personības tests no Lielā piecinieka modeļa un redzes tests no klīniskajām redzes tabulām. Katra testa lapa izskaidro uzdevuma zinātnisko pamatu, kā lasīt rezultātu un ko tas nevar pateikt. Visi testi darbojas tavā pārlūkā, bez maksas un anonīmi, bez konta.",
+    home_sci_body:"Katrs CoreSkillAI tests ir pielāgots no publicētos pētījumos izmantotām metodēm: IQ tests no matricu spriešanas, atmiņas tests no ciparu virknes uzdevuma, koncentrēšanās tests no Strūpa efekta, personības tests no Lielā piecinieka modeļa un redzes tests no klīniskajām redzes tabulām. Katra testa lapa izskaidro uzdevuma zinātnisko pamatu, kā lasīt rezultātu un ko tas nevar pateikt. Visi testi ir bez maksas un bez konta. Rezultāti tiek aprēķināti tavā pārlūkā; tikai IQ tests un mentālās rotācijas tests nosūta arī anonīmus atbilžu datus, kā skaidrots privātuma politikā.",
     home_sci_title:"Kāpēc mērīt savas izziņas spējas?",
     step4_desc:"Ar vienu klikšķi padalies ar rezultātu — izaicini draugus.",
     step4_title:"Dalīties",

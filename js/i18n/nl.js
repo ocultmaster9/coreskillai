@@ -81,7 +81,7 @@ window.TRANSLATIONS.nl = {
     rt_r_superior:"Superieur",
     typ_chars:"Tekens",
     tests_badge:"11 gratis tests beschikbaar",
-    home_sci_body:"Elke test op CoreSkillAI is afgeleid van methoden uit gepubliceerd onderzoek: de IQ-test van matrixredeneren, de geheugentest van de cijferreeks-taak, de concentratietest van het Stroop-effect, de persoonlijkheidstest van het Big Five-model en de ogentest van klinische oogkaarten. Elke testpagina legt de wetenschap achter de taak uit, hoe je je score leest en wat die je niet kan vertellen. Alle tests draaien in je browser, gratis en anoniem, zonder account.",
+    home_sci_body:"Elke test op CoreSkillAI is afgeleid van methoden uit gepubliceerd onderzoek: de IQ-test van matrixredeneren, de geheugentest van de cijferreeks-taak, de concentratietest van het Stroop-effect, de persoonlijkheidstest van het Big Five-model en de ogentest van klinische oogkaarten. Elke testpagina legt de wetenschap achter de taak uit, hoe je je score leest en wat die je niet kan vertellen. Alle tests zijn gratis en hebben geen account nodig. De scores worden in je browser berekend; alleen de IQ-test en de test voor mentale rotatie sturen ook anonieme antwoordgegevens, zoals het privacybeleid uitlegt.",
     home_sci_title:"Waarom je cognitieve vaardigheden testen?",
     step4_desc:"Eén klik om je score te delen — daag je vrienden uit.",
     step4_title:"Delen",

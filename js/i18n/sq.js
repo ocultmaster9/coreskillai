@@ -81,7 +81,7 @@ window.TRANSLATIONS.sq = {
     rt_r_superior:"Superior",
     typ_chars:"Karaktere",
     tests_badge:"11 Teste Falas në Dispozicion",
-    home_sci_body:"Çdo test në CoreSkillAI është përshtatur nga metoda të përdorura në kërkime të botuara: testi IQ nga arsyetimi me matrica, testi i kujtesës nga detyra e vargut të shifrave, testi i përqendrimit nga efekti Stroop, testi i personalitetit nga modeli i Pesë të Mëdhenjve dhe testi i syve nga tabelat klinike të shikimit. Çdo faqe testi shpjegon shkencën pas detyrës, si ta lexoni rezultatin dhe çfarë nuk mund t'ju tregojë. Të gjitha testet funksionojnë në shfletuesin tuaj, falas dhe në mënyrë anonime, pa llogari.",
+    home_sci_body:"Çdo test në CoreSkillAI është përshtatur nga metoda të përdorura në kërkime të botuara: testi IQ nga arsyetimi me matrica, testi i kujtesës nga detyra e vargut të shifrave, testi i përqendrimit nga efekti Stroop, testi i personalitetit nga modeli i Pesë të Mëdhenjve dhe testi i syve nga tabelat klinike të shikimit. Çdo faqe testi shpjegon shkencën pas detyrës, si ta lexoni rezultatin dhe çfarë nuk mund t'ju tregojë. Të gjitha testet janë falas dhe nuk kërkojnë llogari. Rezultatet llogariten në shfletuesin tuaj; vetëm testi i IQ-së dhe testi i rrotullimit mendor dërgojnë edhe të dhëna anonime të përgjigjeve, siç shpjegon politika e privatësisë.",
     home_sci_title:"Pse t'i Testoni Aftësitë Tuaja Njohëse?",
     step4_desc:"Një klikim për të ndarë rezultatin tuaj — mundni miqtë tuaj.",
     step4_title:"Ndajeni",

@@ -81,7 +81,7 @@ window.TRANSLATIONS.ro = {
     rt_r_superior:"Superior",
     typ_chars:"Caractere",
     tests_badge:"11 teste gratuite disponibile",
-    home_sci_body:"Fiecare test de pe CoreSkillAI este adaptat după metode folosite în cercetarea publicată: testul IQ se bazează pe raționamentul cu matrice, testul de memorie pe sarcina de memorare a cifrelor, testul de concentrare pe efectul Stroop, testul de personalitate pe modelul Big Five, iar testul de vedere pe tabelele optometrice din cabinete. Fiecare pagină explică știința din spatele sarcinii, cum îți citești scorul și ce nu îți poate spune. Toate testele rulează în browser, gratuit și anonim, fără cont.",
+    home_sci_body:"Fiecare test de pe CoreSkillAI este adaptat după metode folosite în cercetarea publicată: testul IQ se bazează pe raționamentul cu matrice, testul de memorie pe sarcina de memorare a cifrelor, testul de concentrare pe efectul Stroop, testul de personalitate pe modelul Big Five, iar testul de vedere pe tabelele optometrice din cabinete. Fiecare pagină explică știința din spatele sarcinii, cum îți citești scorul și ce nu îți poate spune. Toate testele sunt gratuite și nu cer cont. Scorurile se calculează în browser; doar testul de inteligență și cel de rotație mentală trimit și date anonime despre răspunsuri, așa cum explică politica de confidențialitate.",
     home_sci_title:"De ce să-ți măsori abilitățile cognitive?",
     step4_desc:"Un clic ca să-ți împărtășești rezultatul — provoacă-ți prietenii.",
     step4_title:"Distribuie",
