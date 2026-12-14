@@ -1,0 +1,4574 @@
+{
+"https://coreskillai.com/": {
+"d": "2026-12-13",
+"h": "83f7b07d2f972efe"
+},
+"https://coreskillai.com/about/": {
+"d": null,
+"h": "e96b45bec385b758"
+},
+"https://coreskillai.com/adult-adhd-test/": {
+"d": null,
+"h": "e042e4a131ceceda"
+},
+"https://coreskillai.com/af/": {
+"d": "2026-12-13",
+"h": "bebd77702ca976d2"
+},
+"https://coreskillai.com/af/about/": {
+"d": "2026-12-13",
+"h": "753e250b11f02a08"
+},
+"https://coreskillai.com/af/contact/": {
+"d": null,
+"h": "4ae08cb2fb26adc4"
+},
+"https://coreskillai.com/af/privacy/": {
+"d": "2026-12-14",
+"h": "1f9f462f81e23162"
+},
+"https://coreskillai.com/af/terms/": {
+"d": "2026-12-13",
+"h": "d8dd9fdbb680d7c9"
+},
+"https://coreskillai.com/af/tests/": {
+"d": null,
+"h": "50c38ec97eed2f15"
+},
+"https://coreskillai.com/af/tests/anxiety/": {
+"d": null,
+"h": "c9ebd90beedad398"
+},
+"https://coreskillai.com/af/tests/astigmatism/": {
+"d": null,
+"h": "8fd60da685fe5e39"
+},
+"https://coreskillai.com/af/tests/attachment-style/": {
+"d": null,
+"h": "5e44f723c328a261"
+},
+"https://coreskillai.com/af/tests/big-five/": {
+"d": null,
+"h": "369ad1fe2f8421a4"
+},
+"https://coreskillai.com/af/tests/career/": {
+"d": null,
+"h": "a6a88efe6d32652a"
+},
+"https://coreskillai.com/af/tests/color-vision/": {
+"d": null,
+"h": "33dcaa57bba8857a"
+},
+"https://coreskillai.com/af/tests/cps/": {
+"d": null,
+"h": "a746c3274dc59d6e"
+},
+"https://coreskillai.com/af/tests/depression/": {
+"d": null,
+"h": "c0b055e3af1dfd36"
+},
+"https://coreskillai.com/af/tests/eq/": {
+"d": null,
+"h": "9995139e00bea638"
+},
+"https://coreskillai.com/af/tests/focus/": {
+"d": null,
+"h": "215df683c96895cc"
+},
+"https://coreskillai.com/af/tests/hearing/": {
+"d": null,
+"h": "9bedbd886a577bdb"
+},
+"https://coreskillai.com/af/tests/iq/": {
+"d": null,
+"h": "1f3fa289272d51cb"
+},
+"https://coreskillai.com/af/tests/love-language/": {
+"d": null,
+"h": "74f26f5cecb78dca"
+},
+"https://coreskillai.com/af/tests/memory/": {
+"d": null,
+"h": "17011685cf71e47a"
+},
+"https://coreskillai.com/af/tests/pattern/": {
+"d": null,
+"h": "2bced9a315f6fe31"
+},
+"https://coreskillai.com/af/tests/personality-type/": {
+"d": null,
+"h": "77371713a42685cd"
+},
+"https://coreskillai.com/af/tests/reaction-time/": {
+"d": null,
+"h": "c619ec08feca9241"
+},
+"https://coreskillai.com/af/tests/rotation/": {
+"d": null,
+"h": "61b2ef47d931636a"
+},
+"https://coreskillai.com/af/tests/typing/": {
+"d": null,
+"h": "041d2a014c69a36c"
+},
+"https://coreskillai.com/af/tests/vision/": {
+"d": null,
+"h": "dfd5a4fa6e5f15f4"
+},
+"https://coreskillai.com/ar/": {
+"d": "2026-12-13",
+"h": "f72d34f1fca471ce"
+},
+"https://coreskillai.com/ar/about/": {
+"d": "2026-12-13",
+"h": "13917d9a23405be6"
+},
+"https://coreskillai.com/ar/contact/": {
+"d": null,
+"h": "fe8a9195c327519a"
+},
+"https://coreskillai.com/ar/privacy/": {
+"d": "2026-12-14",
+"h": "8828f37c2bfb860a"
+},
+"https://coreskillai.com/ar/terms/": {
+"d": "2026-12-13",
+"h": "18c1fd710b620d8f"
+},
+"https://coreskillai.com/ar/tests/": {
+"d": null,
+"h": "4240d086cfbc08cf"
+},
+"https://coreskillai.com/ar/tests/anxiety/": {
+"d": null,
+"h": "89dd6a620c9a940f"
+},
+"https://coreskillai.com/ar/tests/astigmatism/": {
+"d": null,
+"h": "5629c166278e6470"
+},
+"https://coreskillai.com/ar/tests/attachment-style/": {
+"d": null,
+"h": "0c112bfce3656c70"
+},
+"https://coreskillai.com/ar/tests/big-five/": {
+"d": null,
+"h": "05d9271a9b273d33"
+},
+"https://coreskillai.com/ar/tests/career/": {
+"d": null,
+"h": "670c9fb1c717ed63"
+},
+"https://coreskillai.com/ar/tests/color-vision/": {
+"d": null,
+"h": "532a9af48d9317c1"
+},
+"https://coreskillai.com/ar/tests/cps/": {
+"d": null,
+"h": "2f45da64d09c1e77"
+},
+"https://coreskillai.com/ar/tests/depression/": {
+"d": null,
+"h": "295758cc1051a1d4"
+},
+"https://coreskillai.com/ar/tests/eq/": {
+"d": null,
+"h": "6d402b342fd6dc71"
+},
+"https://coreskillai.com/ar/tests/focus/": {
+"d": null,
+"h": "8d8669c0d29a4193"
+},
+"https://coreskillai.com/ar/tests/hearing/": {
+"d": null,
+"h": "b4a1018e47a4ccf3"
+},
+"https://coreskillai.com/ar/tests/iq/": {
+"d": null,
+"h": "3f8289f7c437cde8"
+},
+"https://coreskillai.com/ar/tests/love-language/": {
+"d": null,
+"h": "601b5e90b0a39791"
+},
+"https://coreskillai.com/ar/tests/memory/": {
+"d": null,
+"h": "10ae395496f1950d"
+},
+"https://coreskillai.com/ar/tests/pattern/": {
+"d": null,
+"h": "55be44840d90b271"
+},
+"https://coreskillai.com/ar/tests/personality-type/": {
+"d": null,
+"h": "86c74c31e439a6b0"
+},
+"https://coreskillai.com/ar/tests/reaction-time/": {
+"d": null,
+"h": "6be43c824cb672d1"
+},
+"https://coreskillai.com/ar/tests/rotation/": {
+"d": null,
+"h": "be16ea0e21da1e04"
+},
+"https://coreskillai.com/ar/tests/typing/": {
+"d": null,
+"h": "d6e185011937b951"
+},
+"https://coreskillai.com/ar/tests/vision/": {
+"d": null,
+"h": "9d3378faa9e68565"
+},
+"https://coreskillai.com/average-typing-speed/": {
+"d": null,
+"h": "7ae891e202fdd0ba"
+},
+"https://coreskillai.com/bg/": {
+"d": "2026-12-13",
+"h": "98fba49fb78e1029"
+},
+"https://coreskillai.com/bg/about/": {
+"d": "2026-12-13",
+"h": "121d50ffee6a8253"
+},
+"https://coreskillai.com/bg/contact/": {
+"d": null,
+"h": "d0539532d378dc89"
+},
+"https://coreskillai.com/bg/privacy/": {
+"d": "2026-12-14",
+"h": "37dafdf5a30dadae"
+},
+"https://coreskillai.com/bg/terms/": {
+"d": "2026-12-13",
+"h": "6161aaef04588667"
+},
+"https://coreskillai.com/bg/tests/": {
+"d": null,
+"h": "867cba03fc0dda80"
+},
+"https://coreskillai.com/bg/tests/anxiety/": {
+"d": null,
+"h": "4367ba8028deb374"
+},
+"https://coreskillai.com/bg/tests/astigmatism/": {
+"d": null,
+"h": "c0d89b935aaa1513"
+},
+"https://coreskillai.com/bg/tests/attachment-style/": {
+"d": null,
+"h": "8b35bf7828722759"
+},
+"https://coreskillai.com/bg/tests/big-five/": {
+"d": null,
+"h": "c9b309d03cebfa6e"
+},
+"https://coreskillai.com/bg/tests/career/": {
+"d": null,
+"h": "57dda5d39352c470"
+},
+"https://coreskillai.com/bg/tests/color-vision/": {
+"d": null,
+"h": "aa9382f0348eb6c7"
+},
+"https://coreskillai.com/bg/tests/cps/": {
+"d": null,
+"h": "cf6611843b437e46"
+},
+"https://coreskillai.com/bg/tests/depression/": {
+"d": null,
+"h": "677ce201982fc1d7"
+},
+"https://coreskillai.com/bg/tests/eq/": {
+"d": null,
+"h": "e43d8a14623fd5b7"
+},
+"https://coreskillai.com/bg/tests/focus/": {
+"d": null,
+"h": "ce9b1d0b1feb462b"
+},
+"https://coreskillai.com/bg/tests/hearing/": {
+"d": null,
+"h": "96d9463800b1a9c9"
+},
+"https://coreskillai.com/bg/tests/iq/": {
+"d": null,
+"h": "31924ff72a617582"
+},
+"https://coreskillai.com/bg/tests/love-language/": {
+"d": null,
+"h": "21c10007d188b6c4"
+},
+"https://coreskillai.com/bg/tests/memory/": {
+"d": null,
+"h": "376331620939b1c3"
+},
+"https://coreskillai.com/bg/tests/pattern/": {
+"d": null,
+"h": "cc0dd24b7a93df68"
+},
+"https://coreskillai.com/bg/tests/personality-type/": {
+"d": null,
+"h": "57998d066e82d602"
+},
+"https://coreskillai.com/bg/tests/reaction-time/": {
+"d": null,
+"h": "24e6eb7497123977"
+},
+"https://coreskillai.com/bg/tests/rotation/": {
+"d": null,
+"h": "7db9a303f101a7c3"
+},
+"https://coreskillai.com/bg/tests/typing/": {
+"d": null,
+"h": "f1797bc9cbb76115"
+},
+"https://coreskillai.com/bg/tests/vision/": {
+"d": null,
+"h": "fc7c190f264985d6"
+},
+"https://coreskillai.com/big-five-score-meaning/": {
+"d": null,
+"h": "7e0b20bd88e677c9"
+},
+"https://coreskillai.com/blog/": {
+"d": null,
+"h": "f8b803e352db0f34"
+},
+"https://coreskillai.com/blog/are-online-iq-tests-accurate/": {
+"d": null,
+"h": "f82eeb35619913a9"
+},
+"https://coreskillai.com/blog/big-five-personality-traits-explained/": {
+"d": null,
+"h": "cfbfbe3831dc484f"
+},
+"https://coreskillai.com/blog/colour-blindness-types-and-tests/": {
+"d": null,
+"h": "3862d74d0b0033ba"
+},
+"https://coreskillai.com/blog/does-brain-training-work/": {
+"d": null,
+"h": "61be1d175c5646fa"
+},
+"https://coreskillai.com/blog/eq-vs-iq/": {
+"d": null,
+"h": "d395385243e27f5a"
+},
+"https://coreskillai.com/blog/fluid-vs-crystallized-intelligence/": {
+"d": null,
+"h": "018bc0259cad94b9"
+},
+"https://coreskillai.com/blog/flynn-effect-explained/": {
+"d": null,
+"h": "adab8f8c8a3252e5"
+},
+"https://coreskillai.com/blog/how-to-improve-reaction-time/": {
+"d": null,
+"h": "0c2015fb1c6b6bf9"
+},
+"https://coreskillai.com/blog/how-to-improve-working-memory/": {
+"d": null,
+"h": "d2cc127df2835a45"
+},
+"https://coreskillai.com/blog/how-to-type-faster/": {
+"d": null,
+"h": "90eda4e79a5a3432"
+},
+"https://coreskillai.com/blog/mental-rotation-ability/": {
+"d": null,
+"h": "082e781b784fd71a"
+},
+"https://coreskillai.com/blog/sleep-and-cognitive-performance/": {
+"d": null,
+"h": "2bfc7bae1d9c3b39"
+},
+"https://coreskillai.com/blog/stroop-effect-explained/": {
+"d": null,
+"h": "e0d305edba275aca"
+},
+"https://coreskillai.com/blog/what-is-a-good-iq-score/": {
+"d": null,
+"h": "076faa035d5b6b2a"
+},
+"https://coreskillai.com/contact/": {
+"d": null,
+"h": "c063d7bcd194388f"
+},
+"https://coreskillai.com/cs/": {
+"d": "2026-12-13",
+"h": "a01054388e1a387b"
+},
+"https://coreskillai.com/cs/about/": {
+"d": "2026-12-13",
+"h": "acfde36593ebe164"
+},
+"https://coreskillai.com/cs/contact/": {
+"d": null,
+"h": "6cd88f365f96cb51"
+},
+"https://coreskillai.com/cs/privacy/": {
+"d": "2026-12-14",
+"h": "3e99304ca14313d2"
+},
+"https://coreskillai.com/cs/terms/": {
+"d": "2026-12-13",
+"h": "79cf94971a8211b6"
+},
+"https://coreskillai.com/cs/tests/": {
+"d": null,
+"h": "6fa6e417d2377812"
+},
+"https://coreskillai.com/cs/tests/anxiety/": {
+"d": null,
+"h": "0ad8b1e7dc50891b"
+},
+"https://coreskillai.com/cs/tests/astigmatism/": {
+"d": null,
+"h": "a3df7660b9267e56"
+},
+"https://coreskillai.com/cs/tests/attachment-style/": {
+"d": null,
+"h": "96fc388d967faa63"
+},
+"https://coreskillai.com/cs/tests/big-five/": {
+"d": null,
+"h": "24b92f1ff2b846f5"
+},
+"https://coreskillai.com/cs/tests/career/": {
+"d": null,
+"h": "ebbdccf55cfadc87"
+},
+"https://coreskillai.com/cs/tests/color-vision/": {
+"d": null,
+"h": "27b3e51ef9622e2f"
+},
+"https://coreskillai.com/cs/tests/cps/": {
+"d": null,
+"h": "c8b70ccb498e9e16"
+},
+"https://coreskillai.com/cs/tests/depression/": {
+"d": null,
+"h": "96b02a72e9b02b0b"
+},
+"https://coreskillai.com/cs/tests/eq/": {
+"d": null,
+"h": "a7f764a59275ef0c"
+},
+"https://coreskillai.com/cs/tests/focus/": {
+"d": null,
+"h": "5b874ed01eb33372"
+},
+"https://coreskillai.com/cs/tests/hearing/": {
+"d": null,
+"h": "970310dc3192262c"
+},
+"https://coreskillai.com/cs/tests/iq/": {
+"d": null,
+"h": "19197d1115d05a0a"
+},
+"https://coreskillai.com/cs/tests/love-language/": {
+"d": null,
+"h": "3e744faa35042db7"
+},
+"https://coreskillai.com/cs/tests/memory/": {
+"d": null,
+"h": "08ffb39b6de8dc75"
+},
+"https://coreskillai.com/cs/tests/pattern/": {
+"d": null,
+"h": "0aad9ac0287c2cb7"
+},
+"https://coreskillai.com/cs/tests/personality-type/": {
+"d": null,
+"h": "9e8ef16e6360e368"
+},
+"https://coreskillai.com/cs/tests/reaction-time/": {
+"d": null,
+"h": "b03905044d706191"
+},
+"https://coreskillai.com/cs/tests/rotation/": {
+"d": null,
+"h": "ed92ed1ad01a4b22"
+},
+"https://coreskillai.com/cs/tests/typing/": {
+"d": null,
+"h": "ac3dc3c74ef7e39b"
+},
+"https://coreskillai.com/cs/tests/vision/": {
+"d": null,
+"h": "9def9cd53524f982"
+},
+"https://coreskillai.com/da/": {
+"d": "2026-12-13",
+"h": "2b973b180d94860e"
+},
+"https://coreskillai.com/da/about/": {
+"d": "2026-12-13",
+"h": "e558da6d734a3893"
+},
+"https://coreskillai.com/da/contact/": {
+"d": null,
+"h": "60dd8e15fb93ac3c"
+},
+"https://coreskillai.com/da/privacy/": {
+"d": "2026-12-14",
+"h": "ec7b85de17db1d89"
+},
+"https://coreskillai.com/da/terms/": {
+"d": "2026-12-13",
+"h": "234e8c7828f67243"
+},
+"https://coreskillai.com/da/tests/": {
+"d": null,
+"h": "1d00442646e3a0bc"
+},
+"https://coreskillai.com/da/tests/anxiety/": {
+"d": null,
+"h": "3d2dce31b51b35e0"
+},
+"https://coreskillai.com/da/tests/astigmatism/": {
+"d": null,
+"h": "2b449d11e8de4ae1"
+},
+"https://coreskillai.com/da/tests/attachment-style/": {
+"d": null,
+"h": "e34dbc88d4118fa5"
+},
+"https://coreskillai.com/da/tests/big-five/": {
+"d": null,
+"h": "88818c9ac3bbead2"
+},
+"https://coreskillai.com/da/tests/career/": {
+"d": null,
+"h": "c81cf8b27a4e12ba"
+},
+"https://coreskillai.com/da/tests/color-vision/": {
+"d": null,
+"h": "559cf210c78d4590"
+},
+"https://coreskillai.com/da/tests/cps/": {
+"d": null,
+"h": "eb8b392fbf23f258"
+},
+"https://coreskillai.com/da/tests/depression/": {
+"d": null,
+"h": "17f078bd83cc4201"
+},
+"https://coreskillai.com/da/tests/eq/": {
+"d": null,
+"h": "1406061ef7a67f7f"
+},
+"https://coreskillai.com/da/tests/focus/": {
+"d": null,
+"h": "3191f8db10d40026"
+},
+"https://coreskillai.com/da/tests/hearing/": {
+"d": null,
+"h": "1f75f86bf670c156"
+},
+"https://coreskillai.com/da/tests/iq/": {
+"d": null,
+"h": "df754a93f8500236"
+},
+"https://coreskillai.com/da/tests/love-language/": {
+"d": null,
+"h": "fde78554a51da121"
+},
+"https://coreskillai.com/da/tests/memory/": {
+"d": null,
+"h": "cacf113e708bf84c"
+},
+"https://coreskillai.com/da/tests/pattern/": {
+"d": null,
+"h": "0aa355aecefe45b3"
+},
+"https://coreskillai.com/da/tests/personality-type/": {
+"d": null,
+"h": "13f0b0a54a0b6fc5"
+},
+"https://coreskillai.com/da/tests/reaction-time/": {
+"d": null,
+"h": "e7c554d411392d88"
+},
+"https://coreskillai.com/da/tests/rotation/": {
+"d": null,
+"h": "3268d11fe5da6b5d"
+},
+"https://coreskillai.com/da/tests/typing/": {
+"d": null,
+"h": "78a02f28aa62bdc6"
+},
+"https://coreskillai.com/da/tests/vision/": {
+"d": null,
+"h": "d324654ff43fb4a7"
+},
+"https://coreskillai.com/de/": {
+"d": "2026-12-13",
+"h": "85bd188e8d191ea1"
+},
+"https://coreskillai.com/de/about/": {
+"d": "2026-12-13",
+"h": "906bf3892938113c"
+},
+"https://coreskillai.com/de/contact/": {
+"d": null,
+"h": "425d9b28d4a2cda4"
+},
+"https://coreskillai.com/de/privacy/": {
+"d": "2026-12-14",
+"h": "95947df5c54189ca"
+},
+"https://coreskillai.com/de/terms/": {
+"d": "2026-12-13",
+"h": "4c8fa548f2f3a2a6"
+},
+"https://coreskillai.com/de/tests/": {
+"d": null,
+"h": "e0102be4d6433495"
+},
+"https://coreskillai.com/de/tests/anxiety/": {
+"d": null,
+"h": "165e4f8f132f9408"
+},
+"https://coreskillai.com/de/tests/astigmatism/": {
+"d": null,
+"h": "fae057232d570598"
+},
+"https://coreskillai.com/de/tests/attachment-style/": {
+"d": null,
+"h": "9e1d4bee70bf677d"
+},
+"https://coreskillai.com/de/tests/big-five/": {
+"d": null,
+"h": "3593b0d95029fb1b"
+},
+"https://coreskillai.com/de/tests/career/": {
+"d": null,
+"h": "a45c9969081d1b74"
+},
+"https://coreskillai.com/de/tests/color-vision/": {
+"d": null,
+"h": "641b63a2263f2433"
+},
+"https://coreskillai.com/de/tests/cps/": {
+"d": null,
+"h": "cd1594de66e94ce6"
+},
+"https://coreskillai.com/de/tests/depression/": {
+"d": null,
+"h": "2afc4395c3f509f2"
+},
+"https://coreskillai.com/de/tests/eq/": {
+"d": null,
+"h": "e34428c955b17a63"
+},
+"https://coreskillai.com/de/tests/focus/": {
+"d": null,
+"h": "0fc393bd139619d5"
+},
+"https://coreskillai.com/de/tests/hearing/": {
+"d": null,
+"h": "723d73933c2f4410"
+},
+"https://coreskillai.com/de/tests/iq/": {
+"d": null,
+"h": "c3243ca7e972f353"
+},
+"https://coreskillai.com/de/tests/love-language/": {
+"d": null,
+"h": "32a61cc70c43a032"
+},
+"https://coreskillai.com/de/tests/memory/": {
+"d": null,
+"h": "d143b7be04368b31"
+},
+"https://coreskillai.com/de/tests/pattern/": {
+"d": null,
+"h": "4993c7ba41a8e463"
+},
+"https://coreskillai.com/de/tests/personality-type/": {
+"d": null,
+"h": "58766d6f030b0d55"
+},
+"https://coreskillai.com/de/tests/reaction-time/": {
+"d": null,
+"h": "83a7376c46949126"
+},
+"https://coreskillai.com/de/tests/rotation/": {
+"d": null,
+"h": "2ee0f027669c5f36"
+},
+"https://coreskillai.com/de/tests/typing/": {
+"d": null,
+"h": "15ab8f5a7baaeb6f"
+},
+"https://coreskillai.com/de/tests/vision/": {
+"d": null,
+"h": "9840eba858db0141"
+},
+"https://coreskillai.com/digit-span-norms/": {
+"d": null,
+"h": "44bc14a727db4246"
+},
+"https://coreskillai.com/el/": {
+"d": "2026-12-13",
+"h": "184910af24f1a515"
+},
+"https://coreskillai.com/el/about/": {
+"d": "2026-12-13",
+"h": "d64b8e8f9f3cab45"
+},
+"https://coreskillai.com/el/contact/": {
+"d": null,
+"h": "43a9923b158946d3"
+},
+"https://coreskillai.com/el/privacy/": {
+"d": "2026-12-14",
+"h": "6ebb72d1a58e739e"
+},
+"https://coreskillai.com/el/terms/": {
+"d": "2026-12-13",
+"h": "5e66ae076c5311fc"
+},
+"https://coreskillai.com/el/tests/": {
+"d": null,
+"h": "dbb409c82447b0a3"
+},
+"https://coreskillai.com/el/tests/anxiety/": {
+"d": null,
+"h": "1c26334c86275cdb"
+},
+"https://coreskillai.com/el/tests/astigmatism/": {
+"d": null,
+"h": "8ac2e5094fa81e60"
+},
+"https://coreskillai.com/el/tests/attachment-style/": {
+"d": null,
+"h": "5560d83c03317465"
+},
+"https://coreskillai.com/el/tests/big-five/": {
+"d": null,
+"h": "f182c64790bdf20f"
+},
+"https://coreskillai.com/el/tests/career/": {
+"d": null,
+"h": "fa8a9f6c8d11c558"
+},
+"https://coreskillai.com/el/tests/color-vision/": {
+"d": null,
+"h": "29eb4840ee99b062"
+},
+"https://coreskillai.com/el/tests/cps/": {
+"d": null,
+"h": "9efa51124e9f08ef"
+},
+"https://coreskillai.com/el/tests/depression/": {
+"d": null,
+"h": "8d689dcaf343aa38"
+},
+"https://coreskillai.com/el/tests/eq/": {
+"d": null,
+"h": "f3d73a6d85371c42"
+},
+"https://coreskillai.com/el/tests/focus/": {
+"d": null,
+"h": "57125f6821a2e4ca"
+},
+"https://coreskillai.com/el/tests/hearing/": {
+"d": null,
+"h": "5521bd8fa0dd57aa"
+},
+"https://coreskillai.com/el/tests/iq/": {
+"d": null,
+"h": "397a657ca4a50fa6"
+},
+"https://coreskillai.com/el/tests/love-language/": {
+"d": null,
+"h": "6822a039977baf0c"
+},
+"https://coreskillai.com/el/tests/memory/": {
+"d": null,
+"h": "30df8578275680fa"
+},
+"https://coreskillai.com/el/tests/pattern/": {
+"d": null,
+"h": "9337d1dce447edc5"
+},
+"https://coreskillai.com/el/tests/personality-type/": {
+"d": null,
+"h": "dabd7f3eb94d851d"
+},
+"https://coreskillai.com/el/tests/reaction-time/": {
+"d": null,
+"h": "397fc50fbd178a1a"
+},
+"https://coreskillai.com/el/tests/rotation/": {
+"d": null,
+"h": "c881c2f3c791efff"
+},
+"https://coreskillai.com/el/tests/typing/": {
+"d": null,
+"h": "ea8ab15d65d181eb"
+},
+"https://coreskillai.com/el/tests/vision/": {
+"d": null,
+"h": "fc1ddf33c1dd9d5e"
+},
+"https://coreskillai.com/emotional-intelligence-score-meaning/": {
+"d": null,
+"h": "c216a014a15f263b"
+},
+"https://coreskillai.com/es/": {
+"d": "2026-12-13",
+"h": "d53eeb0cc80734c3"
+},
+"https://coreskillai.com/es/about/": {
+"d": "2026-12-13",
+"h": "c119e603fe5fcb76"
+},
+"https://coreskillai.com/es/contact/": {
+"d": null,
+"h": "b39899c0b7b4d575"
+},
+"https://coreskillai.com/es/privacy/": {
+"d": "2026-12-14",
+"h": "55746eeb75d50042"
+},
+"https://coreskillai.com/es/terms/": {
+"d": "2026-12-13",
+"h": "96e585e714dd22e3"
+},
+"https://coreskillai.com/es/tests/": {
+"d": null,
+"h": "122d6eed612439e6"
+},
+"https://coreskillai.com/es/tests/anxiety/": {
+"d": null,
+"h": "0b8adff819503c32"
+},
+"https://coreskillai.com/es/tests/astigmatism/": {
+"d": null,
+"h": "eaf0e1278fa13074"
+},
+"https://coreskillai.com/es/tests/attachment-style/": {
+"d": null,
+"h": "78cdfa5aab353daf"
+},
+"https://coreskillai.com/es/tests/big-five/": {
+"d": null,
+"h": "5df18e84d8a426ec"
+},
+"https://coreskillai.com/es/tests/career/": {
+"d": null,
+"h": "e39212036a45795e"
+},
+"https://coreskillai.com/es/tests/color-vision/": {
+"d": null,
+"h": "3e24624a9845b451"
+},
+"https://coreskillai.com/es/tests/cps/": {
+"d": null,
+"h": "51ebfaaa00c4cc2f"
+},
+"https://coreskillai.com/es/tests/depression/": {
+"d": null,
+"h": "969cd18fa12af8d3"
+},
+"https://coreskillai.com/es/tests/eq/": {
+"d": null,
+"h": "2959be7a2fb172a9"
+},
+"https://coreskillai.com/es/tests/focus/": {
+"d": null,
+"h": "1755f545d0265207"
+},
+"https://coreskillai.com/es/tests/hearing/": {
+"d": null,
+"h": "5e7acaf9c7f7e46f"
+},
+"https://coreskillai.com/es/tests/iq/": {
+"d": null,
+"h": "2fb085e44c3ec195"
+},
+"https://coreskillai.com/es/tests/love-language/": {
+"d": null,
+"h": "4ee01c4491cf1df2"
+},
+"https://coreskillai.com/es/tests/memory/": {
+"d": null,
+"h": "8ac83679677e1983"
+},
+"https://coreskillai.com/es/tests/pattern/": {
+"d": null,
+"h": "d424cacc7ce48ba3"
+},
+"https://coreskillai.com/es/tests/personality-type/": {
+"d": null,
+"h": "fcf9533cc4c4361f"
+},
+"https://coreskillai.com/es/tests/reaction-time/": {
+"d": null,
+"h": "69d1e9e2f5d5ee4b"
+},
+"https://coreskillai.com/es/tests/rotation/": {
+"d": null,
+"h": "1a88118616d14449"
+},
+"https://coreskillai.com/es/tests/typing/": {
+"d": null,
+"h": "126b9c2bcf660eb3"
+},
+"https://coreskillai.com/es/tests/vision/": {
+"d": null,
+"h": "2fa4783bc63ffdb5"
+},
+"https://coreskillai.com/et/": {
+"d": "2026-12-13",
+"h": "7f890f6156c34c51"
+},
+"https://coreskillai.com/et/about/": {
+"d": "2026-12-13",
+"h": "813a9ece5ebdaa53"
+},
+"https://coreskillai.com/et/contact/": {
+"d": null,
+"h": "cbff758ae1ef8b2e"
+},
+"https://coreskillai.com/et/privacy/": {
+"d": "2026-12-14",
+"h": "8f52b3631b803bda"
+},
+"https://coreskillai.com/et/terms/": {
+"d": "2026-12-13",
+"h": "89e5f4447c86f876"
+},
+"https://coreskillai.com/et/tests/": {
+"d": null,
+"h": "cdf500ecc042c373"
+},
+"https://coreskillai.com/et/tests/anxiety/": {
+"d": null,
+"h": "8ce8326c0df4cfc7"
+},
+"https://coreskillai.com/et/tests/astigmatism/": {
+"d": null,
+"h": "db0ff39be0c60a2d"
+},
+"https://coreskillai.com/et/tests/attachment-style/": {
+"d": null,
+"h": "4c532d6eb9cb245e"
+},
+"https://coreskillai.com/et/tests/big-five/": {
+"d": null,
+"h": "421ee519fc0968ca"
+},
+"https://coreskillai.com/et/tests/career/": {
+"d": null,
+"h": "e3a270ea0ad6f1a7"
+},
+"https://coreskillai.com/et/tests/color-vision/": {
+"d": null,
+"h": "e6a1604df302b6d2"
+},
+"https://coreskillai.com/et/tests/cps/": {
+"d": null,
+"h": "25d93a3b9d51c802"
+},
+"https://coreskillai.com/et/tests/depression/": {
+"d": null,
+"h": "7e7e4fa674c46767"
+},
+"https://coreskillai.com/et/tests/eq/": {
+"d": null,
+"h": "7db99b0ea27e7c2b"
+},
+"https://coreskillai.com/et/tests/focus/": {
+"d": null,
+"h": "0a90baa672fc0c6b"
+},
+"https://coreskillai.com/et/tests/hearing/": {
+"d": null,
+"h": "6674a23d21901a27"
+},
+"https://coreskillai.com/et/tests/iq/": {
+"d": null,
+"h": "fd0dba0e9257d629"
+},
+"https://coreskillai.com/et/tests/love-language/": {
+"d": null,
+"h": "af72bda41e8c8265"
+},
+"https://coreskillai.com/et/tests/memory/": {
+"d": null,
+"h": "1ac50982f31e8a08"
+},
+"https://coreskillai.com/et/tests/pattern/": {
+"d": null,
+"h": "32bc3db95c36cba9"
+},
+"https://coreskillai.com/et/tests/personality-type/": {
+"d": null,
+"h": "ccea713a8162e6b9"
+},
+"https://coreskillai.com/et/tests/reaction-time/": {
+"d": null,
+"h": "fb308b5cd62e2e04"
+},
+"https://coreskillai.com/et/tests/rotation/": {
+"d": null,
+"h": "802295ef91e2a581"
+},
+"https://coreskillai.com/et/tests/typing/": {
+"d": null,
+"h": "8d3ada882bd11ab1"
+},
+"https://coreskillai.com/et/tests/vision/": {
+"d": null,
+"h": "3113cbd682255e57"
+},
+"https://coreskillai.com/fa/": {
+"d": "2026-12-13",
+"h": "9fcedf78cef1556b"
+},
+"https://coreskillai.com/fa/about/": {
+"d": "2026-12-13",
+"h": "0d94467778ac81e4"
+},
+"https://coreskillai.com/fa/contact/": {
+"d": null,
+"h": "6cdd666d2633cd5e"
+},
+"https://coreskillai.com/fa/privacy/": {
+"d": "2026-12-14",
+"h": "6726936484ee686f"
+},
+"https://coreskillai.com/fa/terms/": {
+"d": "2026-12-13",
+"h": "824e9bf6219a0a2c"
+},
+"https://coreskillai.com/fa/tests/": {
+"d": null,
+"h": "c3702ada3b2ecf31"
+},
+"https://coreskillai.com/fa/tests/anxiety/": {
+"d": null,
+"h": "7ab324c63ad71443"
+},
+"https://coreskillai.com/fa/tests/astigmatism/": {
+"d": null,
+"h": "cafdb73ac1ef7726"
+},
+"https://coreskillai.com/fa/tests/attachment-style/": {
+"d": null,
+"h": "821daae8c2c4538d"
+},
+"https://coreskillai.com/fa/tests/big-five/": {
+"d": null,
+"h": "2155e3cc5313c3a9"
+},
+"https://coreskillai.com/fa/tests/career/": {
+"d": null,
+"h": "07f6e973bc2b90cf"
+},
+"https://coreskillai.com/fa/tests/color-vision/": {
+"d": null,
+"h": "c31b23d0b1d54ab6"
+},
+"https://coreskillai.com/fa/tests/cps/": {
+"d": null,
+"h": "1c03e78583a23d1a"
+},
+"https://coreskillai.com/fa/tests/depression/": {
+"d": null,
+"h": "defcf30f4ca8f3a9"
+},
+"https://coreskillai.com/fa/tests/eq/": {
+"d": null,
+"h": "97ac4211f4efe34d"
+},
+"https://coreskillai.com/fa/tests/focus/": {
+"d": null,
+"h": "7516fa891c82ca6c"
+},
+"https://coreskillai.com/fa/tests/hearing/": {
+"d": null,
+"h": "2470421c85786251"
+},
+"https://coreskillai.com/fa/tests/iq/": {
+"d": null,
+"h": "48f66249e71edb63"
+},
+"https://coreskillai.com/fa/tests/love-language/": {
+"d": null,
+"h": "e5931725de14bfab"
+},
+"https://coreskillai.com/fa/tests/memory/": {
+"d": null,
+"h": "c78fea288116e043"
+},
+"https://coreskillai.com/fa/tests/pattern/": {
+"d": null,
+"h": "3b6cb151bebab759"
+},
+"https://coreskillai.com/fa/tests/personality-type/": {
+"d": null,
+"h": "c0e35c8e21232ee4"
+},
+"https://coreskillai.com/fa/tests/reaction-time/": {
+"d": null,
+"h": "f938efcf27a9c317"
+},
+"https://coreskillai.com/fa/tests/rotation/": {
+"d": null,
+"h": "178a3e5902a4744c"
+},
+"https://coreskillai.com/fa/tests/typing/": {
+"d": null,
+"h": "04a93409089713fb"
+},
+"https://coreskillai.com/fa/tests/vision/": {
+"d": null,
+"h": "a72642abc6419a13"
+},
+"https://coreskillai.com/fi/": {
+"d": "2026-12-13",
+"h": "9b4b4bb12db56cd5"
+},
+"https://coreskillai.com/fi/about/": {
+"d": "2026-12-13",
+"h": "bcd6d8da0a401408"
+},
+"https://coreskillai.com/fi/contact/": {
+"d": null,
+"h": "b06681fa42ac3eb6"
+},
+"https://coreskillai.com/fi/privacy/": {
+"d": "2026-12-14",
+"h": "f66aa06ac246cfa8"
+},
+"https://coreskillai.com/fi/terms/": {
+"d": "2026-12-13",
+"h": "ae97704030459bcd"
+},
+"https://coreskillai.com/fi/tests/": {
+"d": null,
+"h": "8f08e35997ba1a46"
+},
+"https://coreskillai.com/fi/tests/anxiety/": {
+"d": null,
+"h": "229fea17809796c3"
+},
+"https://coreskillai.com/fi/tests/astigmatism/": {
+"d": null,
+"h": "381004208255b9de"
+},
+"https://coreskillai.com/fi/tests/attachment-style/": {
+"d": null,
+"h": "b322d96c427e4121"
+},
+"https://coreskillai.com/fi/tests/big-five/": {
+"d": null,
+"h": "ae7cb64386b8ab9a"
+},
+"https://coreskillai.com/fi/tests/career/": {
+"d": null,
+"h": "d20e1db796680a0b"
+},
+"https://coreskillai.com/fi/tests/color-vision/": {
+"d": null,
+"h": "42114d1546cb5c8f"
+},
+"https://coreskillai.com/fi/tests/cps/": {
+"d": null,
+"h": "2aeeb998a1f0a471"
+},
+"https://coreskillai.com/fi/tests/depression/": {
+"d": null,
+"h": "35b984941d75e620"
+},
+"https://coreskillai.com/fi/tests/eq/": {
+"d": null,
+"h": "7f5743b55776b5d2"
+},
+"https://coreskillai.com/fi/tests/focus/": {
+"d": null,
+"h": "243dff2b2d17fe24"
+},
+"https://coreskillai.com/fi/tests/hearing/": {
+"d": null,
+"h": "9b5552803e486cdd"
+},
+"https://coreskillai.com/fi/tests/iq/": {
+"d": null,
+"h": "b48829813c45be68"
+},
+"https://coreskillai.com/fi/tests/love-language/": {
+"d": null,
+"h": "ffefdfd5c8f250aa"
+},
+"https://coreskillai.com/fi/tests/memory/": {
+"d": null,
+"h": "30b3f350c71d86ce"
+},
+"https://coreskillai.com/fi/tests/pattern/": {
+"d": null,
+"h": "c0b0f9610aa62182"
+},
+"https://coreskillai.com/fi/tests/personality-type/": {
+"d": null,
+"h": "4d3cb030a651ef06"
+},
+"https://coreskillai.com/fi/tests/reaction-time/": {
+"d": null,
+"h": "7914be26b41052d9"
+},
+"https://coreskillai.com/fi/tests/rotation/": {
+"d": null,
+"h": "2759e18db8958123"
+},
+"https://coreskillai.com/fi/tests/typing/": {
+"d": null,
+"h": "f78ce35920a83c9a"
+},
+"https://coreskillai.com/fi/tests/vision/": {
+"d": null,
+"h": "8dc90184d50c582b"
+},
+"https://coreskillai.com/fr/": {
+"d": "2026-12-13",
+"h": "a452bfe6e033a3b4"
+},
+"https://coreskillai.com/fr/about/": {
+"d": "2026-12-13",
+"h": "8f6e463dd29d73b9"
+},
+"https://coreskillai.com/fr/contact/": {
+"d": null,
+"h": "587ef72b50483889"
+},
+"https://coreskillai.com/fr/privacy/": {
+"d": "2026-12-14",
+"h": "cffd76b5d61500a2"
+},
+"https://coreskillai.com/fr/terms/": {
+"d": "2026-12-13",
+"h": "e471ce9ef0f5c1f2"
+},
+"https://coreskillai.com/fr/tests/": {
+"d": null,
+"h": "7e77f4ef61be4905"
+},
+"https://coreskillai.com/fr/tests/anxiety/": {
+"d": null,
+"h": "af39598b5c88e340"
+},
+"https://coreskillai.com/fr/tests/astigmatism/": {
+"d": null,
+"h": "c1be757bef2cb634"
+},
+"https://coreskillai.com/fr/tests/attachment-style/": {
+"d": null,
+"h": "9770c58227256caf"
+},
+"https://coreskillai.com/fr/tests/big-five/": {
+"d": null,
+"h": "2c09219bab396533"
+},
+"https://coreskillai.com/fr/tests/career/": {
+"d": null,
+"h": "5263f0281216f432"
+},
+"https://coreskillai.com/fr/tests/color-vision/": {
+"d": null,
+"h": "6add85a7e6ea6d9d"
+},
+"https://coreskillai.com/fr/tests/cps/": {
+"d": null,
+"h": "251c9cc0964ea5e1"
+},
+"https://coreskillai.com/fr/tests/depression/": {
+"d": null,
+"h": "3770a5ec962e2075"
+},
+"https://coreskillai.com/fr/tests/eq/": {
+"d": null,
+"h": "05514a76642472a0"
+},
+"https://coreskillai.com/fr/tests/focus/": {
+"d": null,
+"h": "02a4a6abbe2e9fac"
+},
+"https://coreskillai.com/fr/tests/hearing/": {
+"d": null,
+"h": "832fb165e81c8615"
+},
+"https://coreskillai.com/fr/tests/iq/": {
+"d": null,
+"h": "2da6f505484d2050"
+},
+"https://coreskillai.com/fr/tests/love-language/": {
+"d": null,
+"h": "f434f7378eeaa597"
+},
+"https://coreskillai.com/fr/tests/memory/": {
+"d": null,
+"h": "d9be4651a4febbda"
+},
+"https://coreskillai.com/fr/tests/pattern/": {
+"d": null,
+"h": "1553ecc0ef6fe928"
+},
+"https://coreskillai.com/fr/tests/personality-type/": {
+"d": null,
+"h": "ebbfc2beeb1bd950"
+},
+"https://coreskillai.com/fr/tests/reaction-time/": {
+"d": null,
+"h": "408af69bf2d4c4cf"
+},
+"https://coreskillai.com/fr/tests/rotation/": {
+"d": null,
+"h": "4582f1d963af8aab"
+},
+"https://coreskillai.com/fr/tests/typing/": {
+"d": null,
+"h": "6333126a3edfd3b4"
+},
+"https://coreskillai.com/fr/tests/vision/": {
+"d": null,
+"h": "7e998a9eba815f1a"
+},
+"https://coreskillai.com/he/": {
+"d": "2026-12-13",
+"h": "5322f119368a8282"
+},
+"https://coreskillai.com/he/about/": {
+"d": "2026-12-13",
+"h": "2ee9c2b0661d6d57"
+},
+"https://coreskillai.com/he/contact/": {
+"d": null,
+"h": "5b2a8a7bed13d5b6"
+},
+"https://coreskillai.com/he/privacy/": {
+"d": "2026-12-14",
+"h": "46a96dbd1c60db7a"
+},
+"https://coreskillai.com/he/terms/": {
+"d": "2026-12-13",
+"h": "5ec172ad3e502cb9"
+},
+"https://coreskillai.com/he/tests/": {
+"d": null,
+"h": "03ba6513de8b972e"
+},
+"https://coreskillai.com/he/tests/anxiety/": {
+"d": null,
+"h": "745c7934db8672a1"
+},
+"https://coreskillai.com/he/tests/astigmatism/": {
+"d": null,
+"h": "2c26fd5eb49b0ce4"
+},
+"https://coreskillai.com/he/tests/attachment-style/": {
+"d": null,
+"h": "b6a94b30b135dee9"
+},
+"https://coreskillai.com/he/tests/big-five/": {
+"d": null,
+"h": "8288bf0d075392fd"
+},
+"https://coreskillai.com/he/tests/career/": {
+"d": null,
+"h": "117c3a44d9f44b10"
+},
+"https://coreskillai.com/he/tests/color-vision/": {
+"d": null,
+"h": "6bedd3a611f1052f"
+},
+"https://coreskillai.com/he/tests/cps/": {
+"d": null,
+"h": "579375c55b487640"
+},
+"https://coreskillai.com/he/tests/depression/": {
+"d": null,
+"h": "7a41003e8d238f33"
+},
+"https://coreskillai.com/he/tests/eq/": {
+"d": null,
+"h": "98e7fc9cfaaeea31"
+},
+"https://coreskillai.com/he/tests/focus/": {
+"d": null,
+"h": "3bf9e2b12fc6dcde"
+},
+"https://coreskillai.com/he/tests/hearing/": {
+"d": null,
+"h": "cbaacbaf9cfbdcb0"
+},
+"https://coreskillai.com/he/tests/iq/": {
+"d": null,
+"h": "d2334d83f95a9d72"
+},
+"https://coreskillai.com/he/tests/love-language/": {
+"d": null,
+"h": "9f147b0e0a1a33d2"
+},
+"https://coreskillai.com/he/tests/memory/": {
+"d": null,
+"h": "98feaf62bc37e9f5"
+},
+"https://coreskillai.com/he/tests/pattern/": {
+"d": null,
+"h": "908a98f19b2fc0fc"
+},
+"https://coreskillai.com/he/tests/personality-type/": {
+"d": null,
+"h": "134b28ec9f0c2742"
+},
+"https://coreskillai.com/he/tests/reaction-time/": {
+"d": null,
+"h": "1d6a1cb068a5355b"
+},
+"https://coreskillai.com/he/tests/rotation/": {
+"d": null,
+"h": "4cef15a80d6249da"
+},
+"https://coreskillai.com/he/tests/typing/": {
+"d": null,
+"h": "8221f2139c8f18c0"
+},
+"https://coreskillai.com/he/tests/vision/": {
+"d": null,
+"h": "bc093cca296dc54b"
+},
+"https://coreskillai.com/hi/": {
+"d": "2026-12-13",
+"h": "a2d44f47744cb664"
+},
+"https://coreskillai.com/hi/about/": {
+"d": "2026-12-13",
+"h": "37a5beb5ac0ba09d"
+},
+"https://coreskillai.com/hi/contact/": {
+"d": null,
+"h": "ef8e4b8048a3ceb2"
+},
+"https://coreskillai.com/hi/privacy/": {
+"d": "2026-12-14",
+"h": "7da43744913b3cd5"
+},
+"https://coreskillai.com/hi/terms/": {
+"d": "2026-12-13",
+"h": "53dceed801b4580c"
+},
+"https://coreskillai.com/hi/tests/": {
+"d": null,
+"h": "a16e85695dc5219f"
+},
+"https://coreskillai.com/hi/tests/anxiety/": {
+"d": null,
+"h": "8dad14f49f5d022d"
+},
+"https://coreskillai.com/hi/tests/astigmatism/": {
+"d": null,
+"h": "8df65d896b11ac22"
+},
+"https://coreskillai.com/hi/tests/attachment-style/": {
+"d": null,
+"h": "78406dccfcc5fd22"
+},
+"https://coreskillai.com/hi/tests/big-five/": {
+"d": null,
+"h": "62c2ce23cc4eda41"
+},
+"https://coreskillai.com/hi/tests/career/": {
+"d": null,
+"h": "4bf36345a39f8f33"
+},
+"https://coreskillai.com/hi/tests/color-vision/": {
+"d": null,
+"h": "20e365fa938336aa"
+},
+"https://coreskillai.com/hi/tests/cps/": {
+"d": null,
+"h": "b40663495cb5d202"
+},
+"https://coreskillai.com/hi/tests/depression/": {
+"d": null,
+"h": "9f824762b5573c34"
+},
+"https://coreskillai.com/hi/tests/eq/": {
+"d": null,
+"h": "83d823c970d06f80"
+},
+"https://coreskillai.com/hi/tests/focus/": {
+"d": null,
+"h": "0ec412eb17f438ef"
+},
+"https://coreskillai.com/hi/tests/hearing/": {
+"d": null,
+"h": "7bfad85de956d6a7"
+},
+"https://coreskillai.com/hi/tests/iq/": {
+"d": null,
+"h": "4f4c5874b66286fc"
+},
+"https://coreskillai.com/hi/tests/love-language/": {
+"d": null,
+"h": "8d93c92d788a16cd"
+},
+"https://coreskillai.com/hi/tests/memory/": {
+"d": null,
+"h": "c7c0c7f0759e2988"
+},
+"https://coreskillai.com/hi/tests/pattern/": {
+"d": null,
+"h": "52c1131acb2ae74d"
+},
+"https://coreskillai.com/hi/tests/personality-type/": {
+"d": null,
+"h": "aecc04b6835817b8"
+},
+"https://coreskillai.com/hi/tests/reaction-time/": {
+"d": null,
+"h": "5237417dc2fe7616"
+},
+"https://coreskillai.com/hi/tests/rotation/": {
+"d": null,
+"h": "885c1fbcce1d4b59"
+},
+"https://coreskillai.com/hi/tests/typing/": {
+"d": null,
+"h": "3e88ae5a37233ad1"
+},
+"https://coreskillai.com/hi/tests/vision/": {
+"d": null,
+"h": "9292bf92e3645bf0"
+},
+"https://coreskillai.com/hr/": {
+"d": "2026-12-13",
+"h": "6dab6bf33d8ff698"
+},
+"https://coreskillai.com/hr/about/": {
+"d": "2026-12-13",
+"h": "a4cee3d857737324"
+},
+"https://coreskillai.com/hr/contact/": {
+"d": null,
+"h": "5d17795197313d57"
+},
+"https://coreskillai.com/hr/privacy/": {
+"d": "2026-12-14",
+"h": "82174c2dcc187b33"
+},
+"https://coreskillai.com/hr/terms/": {
+"d": "2026-12-13",
+"h": "094911dc4e0f7163"
+},
+"https://coreskillai.com/hr/tests/": {
+"d": null,
+"h": "a7785d36b144f182"
+},
+"https://coreskillai.com/hr/tests/anxiety/": {
+"d": null,
+"h": "3c86a0a12fa1e8d3"
+},
+"https://coreskillai.com/hr/tests/astigmatism/": {
+"d": null,
+"h": "d19e3477fe9f6474"
+},
+"https://coreskillai.com/hr/tests/attachment-style/": {
+"d": null,
+"h": "2a3603b80f2a5633"
+},
+"https://coreskillai.com/hr/tests/big-five/": {
+"d": null,
+"h": "211a96876b33d037"
+},
+"https://coreskillai.com/hr/tests/career/": {
+"d": null,
+"h": "c627825f72d9df74"
+},
+"https://coreskillai.com/hr/tests/color-vision/": {
+"d": null,
+"h": "c0fc64b34eaabb6a"
+},
+"https://coreskillai.com/hr/tests/cps/": {
+"d": null,
+"h": "b97fe331ae92534d"
+},
+"https://coreskillai.com/hr/tests/depression/": {
+"d": null,
+"h": "fd1d4afa918cfc7b"
+},
+"https://coreskillai.com/hr/tests/eq/": {
+"d": null,
+"h": "b745a227f3ff20e0"
+},
+"https://coreskillai.com/hr/tests/focus/": {
+"d": null,
+"h": "729ffa77431af369"
+},
+"https://coreskillai.com/hr/tests/hearing/": {
+"d": null,
+"h": "5148ae3610154124"
+},
+"https://coreskillai.com/hr/tests/iq/": {
+"d": null,
+"h": "fc5e9f40b0e007cb"
+},
+"https://coreskillai.com/hr/tests/love-language/": {
+"d": null,
+"h": "556c0ddf1c417807"
+},
+"https://coreskillai.com/hr/tests/memory/": {
+"d": null,
+"h": "dfcef0f99b2d24d1"
+},
+"https://coreskillai.com/hr/tests/pattern/": {
+"d": null,
+"h": "aa6ddc1ade8d8c2e"
+},
+"https://coreskillai.com/hr/tests/personality-type/": {
+"d": null,
+"h": "65eacfe511dfd1b3"
+},
+"https://coreskillai.com/hr/tests/reaction-time/": {
+"d": null,
+"h": "ce3599067c61aa3e"
+},
+"https://coreskillai.com/hr/tests/rotation/": {
+"d": null,
+"h": "0313be34cea95398"
+},
+"https://coreskillai.com/hr/tests/typing/": {
+"d": null,
+"h": "702ac8bb7b862014"
+},
+"https://coreskillai.com/hr/tests/vision/": {
+"d": null,
+"h": "2fe031f9e1152e0b"
+},
+"https://coreskillai.com/hu/": {
+"d": "2026-12-13",
+"h": "a0fe185b61c7e61a"
+},
+"https://coreskillai.com/hu/about/": {
+"d": "2026-12-13",
+"h": "7dbe60f18342cc68"
+},
+"https://coreskillai.com/hu/contact/": {
+"d": null,
+"h": "fbcbefa7387bc274"
+},
+"https://coreskillai.com/hu/privacy/": {
+"d": "2026-12-14",
+"h": "40ee108cb41eb3db"
+},
+"https://coreskillai.com/hu/terms/": {
+"d": "2026-12-13",
+"h": "3c691a20fb667cee"
+},
+"https://coreskillai.com/hu/tests/": {
+"d": null,
+"h": "63f5bd8a389c6587"
+},
+"https://coreskillai.com/hu/tests/anxiety/": {
+"d": null,
+"h": "0bf7edbb483a32ea"
+},
+"https://coreskillai.com/hu/tests/astigmatism/": {
+"d": null,
+"h": "6b08b55a22809689"
+},
+"https://coreskillai.com/hu/tests/attachment-style/": {
+"d": null,
+"h": "2f50c5c9b498c94a"
+},
+"https://coreskillai.com/hu/tests/big-five/": {
+"d": null,
+"h": "ba95903ee65e7460"
+},
+"https://coreskillai.com/hu/tests/career/": {
+"d": null,
+"h": "d5e4f4b9bd231b67"
+},
+"https://coreskillai.com/hu/tests/color-vision/": {
+"d": null,
+"h": "897896fcbf8bb8ab"
+},
+"https://coreskillai.com/hu/tests/cps/": {
+"d": null,
+"h": "23972b8636394a7e"
+},
+"https://coreskillai.com/hu/tests/depression/": {
+"d": null,
+"h": "6e1129c77638f6e4"
+},
+"https://coreskillai.com/hu/tests/eq/": {
+"d": null,
+"h": "1354e6924397411c"
+},
+"https://coreskillai.com/hu/tests/focus/": {
+"d": null,
+"h": "dc21f341142a5174"
+},
+"https://coreskillai.com/hu/tests/hearing/": {
+"d": null,
+"h": "31d8715c146c8020"
+},
+"https://coreskillai.com/hu/tests/iq/": {
+"d": null,
+"h": "8cd0b02fec4f7a54"
+},
+"https://coreskillai.com/hu/tests/love-language/": {
+"d": null,
+"h": "4f22e032c52a5506"
+},
+"https://coreskillai.com/hu/tests/memory/": {
+"d": null,
+"h": "187987bdaa1f2df4"
+},
+"https://coreskillai.com/hu/tests/pattern/": {
+"d": null,
+"h": "23e58724afb44a1d"
+},
+"https://coreskillai.com/hu/tests/personality-type/": {
+"d": null,
+"h": "41da115af3516afc"
+},
+"https://coreskillai.com/hu/tests/reaction-time/": {
+"d": null,
+"h": "ea1696ddc1821aab"
+},
+"https://coreskillai.com/hu/tests/rotation/": {
+"d": null,
+"h": "8392c52e4b8b95c1"
+},
+"https://coreskillai.com/hu/tests/typing/": {
+"d": null,
+"h": "301b6e3c6c486b1f"
+},
+"https://coreskillai.com/hu/tests/vision/": {
+"d": null,
+"h": "dd61576b07a07ae6"
+},
+"https://coreskillai.com/id/": {
+"d": "2026-12-13",
+"h": "05aebfafb9fd3c67"
+},
+"https://coreskillai.com/id/about/": {
+"d": "2026-12-13",
+"h": "c49f3d61cd65e370"
+},
+"https://coreskillai.com/id/contact/": {
+"d": null,
+"h": "1cd08e529f9b6aad"
+},
+"https://coreskillai.com/id/privacy/": {
+"d": "2026-12-14",
+"h": "cf88a04559510419"
+},
+"https://coreskillai.com/id/terms/": {
+"d": "2026-12-13",
+"h": "0d91d6aa8fe8173f"
+},
+"https://coreskillai.com/id/tests/": {
+"d": null,
+"h": "9d9ab4cab6ab9e08"
+},
+"https://coreskillai.com/id/tests/anxiety/": {
+"d": null,
+"h": "1d6efd5571df5c47"
+},
+"https://coreskillai.com/id/tests/astigmatism/": {
+"d": null,
+"h": "e085e11ee9d84f86"
+},
+"https://coreskillai.com/id/tests/attachment-style/": {
+"d": null,
+"h": "730c1ab5785d1529"
+},
+"https://coreskillai.com/id/tests/big-five/": {
+"d": null,
+"h": "652b3f70ca5e0b70"
+},
+"https://coreskillai.com/id/tests/career/": {
+"d": null,
+"h": "ef1f8dc75857cea2"
+},
+"https://coreskillai.com/id/tests/color-vision/": {
+"d": null,
+"h": "fcb4acf331275db0"
+},
+"https://coreskillai.com/id/tests/cps/": {
+"d": null,
+"h": "392dfa2626af5fd4"
+},
+"https://coreskillai.com/id/tests/depression/": {
+"d": null,
+"h": "b1c1b2e896b44823"
+},
+"https://coreskillai.com/id/tests/eq/": {
+"d": null,
+"h": "3d4c18039361f314"
+},
+"https://coreskillai.com/id/tests/focus/": {
+"d": null,
+"h": "b71ac51d94da9a10"
+},
+"https://coreskillai.com/id/tests/hearing/": {
+"d": null,
+"h": "ff7eebe0b2d19428"
+},
+"https://coreskillai.com/id/tests/iq/": {
+"d": null,
+"h": "b02f27175c01fec6"
+},
+"https://coreskillai.com/id/tests/love-language/": {
+"d": null,
+"h": "6cc3ffc93e1aa4f2"
+},
+"https://coreskillai.com/id/tests/memory/": {
+"d": null,
+"h": "0a34c6b84a2def1e"
+},
+"https://coreskillai.com/id/tests/pattern/": {
+"d": null,
+"h": "c7ee7bda3bb934d5"
+},
+"https://coreskillai.com/id/tests/personality-type/": {
+"d": null,
+"h": "7fdc38a469ec4b5c"
+},
+"https://coreskillai.com/id/tests/reaction-time/": {
+"d": null,
+"h": "9c03f7bbc5d9b23d"
+},
+"https://coreskillai.com/id/tests/rotation/": {
+"d": null,
+"h": "2b78d0d9344f4a8c"
+},
+"https://coreskillai.com/id/tests/typing/": {
+"d": null,
+"h": "f0a1734f131bf299"
+},
+"https://coreskillai.com/id/tests/vision/": {
+"d": null,
+"h": "13f5b9a9d11a3f31"
+},
+"https://coreskillai.com/iq-score-chart/": {
+"d": null,
+"h": "0a0a2340edf05215"
+},
+"https://coreskillai.com/iq-test-for-kids/": {
+"d": null,
+"h": "24986357d27ee7ca"
+},
+"https://coreskillai.com/it/": {
+"d": "2026-12-13",
+"h": "5037cd54507ea613"
+},
+"https://coreskillai.com/it/about/": {
+"d": "2026-12-13",
+"h": "ddfd4163671e34f5"
+},
+"https://coreskillai.com/it/contact/": {
+"d": null,
+"h": "02699760ac15fcdb"
+},
+"https://coreskillai.com/it/privacy/": {
+"d": "2026-12-14",
+"h": "1c257f53b8c00823"
+},
+"https://coreskillai.com/it/terms/": {
+"d": "2026-12-13",
+"h": "c07a57d5512e0517"
+},
+"https://coreskillai.com/it/tests/": {
+"d": null,
+"h": "c4e4b1be9ff00cf6"
+},
+"https://coreskillai.com/it/tests/anxiety/": {
+"d": null,
+"h": "4d926c8211882f6a"
+},
+"https://coreskillai.com/it/tests/astigmatism/": {
+"d": null,
+"h": "44ef04f498c8c5f9"
+},
+"https://coreskillai.com/it/tests/attachment-style/": {
+"d": null,
+"h": "3e815823406341c6"
+},
+"https://coreskillai.com/it/tests/big-five/": {
+"d": null,
+"h": "86ca6e81e006f972"
+},
+"https://coreskillai.com/it/tests/career/": {
+"d": null,
+"h": "3ba0501cf9b92c0b"
+},
+"https://coreskillai.com/it/tests/color-vision/": {
+"d": null,
+"h": "e97ecd3388643889"
+},
+"https://coreskillai.com/it/tests/cps/": {
+"d": null,
+"h": "e9894b26de657d44"
+},
+"https://coreskillai.com/it/tests/depression/": {
+"d": null,
+"h": "8dc3804a23206657"
+},
+"https://coreskillai.com/it/tests/eq/": {
+"d": null,
+"h": "9f2d524e787a5b2c"
+},
+"https://coreskillai.com/it/tests/focus/": {
+"d": null,
+"h": "02e821c50732c4a2"
+},
+"https://coreskillai.com/it/tests/hearing/": {
+"d": null,
+"h": "444decab7de1bbe5"
+},
+"https://coreskillai.com/it/tests/iq/": {
+"d": null,
+"h": "deb1a1d5d6b24dde"
+},
+"https://coreskillai.com/it/tests/love-language/": {
+"d": null,
+"h": "5371aedbd9b4b655"
+},
+"https://coreskillai.com/it/tests/memory/": {
+"d": null,
+"h": "f5b88a6a8338545b"
+},
+"https://coreskillai.com/it/tests/pattern/": {
+"d": null,
+"h": "9b318bebfbe92d62"
+},
+"https://coreskillai.com/it/tests/personality-type/": {
+"d": null,
+"h": "f58fc0a57c7631a9"
+},
+"https://coreskillai.com/it/tests/reaction-time/": {
+"d": null,
+"h": "04caaa48e054e1c6"
+},
+"https://coreskillai.com/it/tests/rotation/": {
+"d": null,
+"h": "1b8651005e139eed"
+},
+"https://coreskillai.com/it/tests/typing/": {
+"d": null,
+"h": "51485bf1b879e890"
+},
+"https://coreskillai.com/it/tests/vision/": {
+"d": null,
+"h": "6317e3a2a320b7a1"
+},
+"https://coreskillai.com/ja/": {
+"d": "2026-12-13",
+"h": "6617b02c376fe637"
+},
+"https://coreskillai.com/ja/about/": {
+"d": "2026-12-13",
+"h": "1d8d5f74df5cffa3"
+},
+"https://coreskillai.com/ja/contact/": {
+"d": null,
+"h": "7ea68e918480d929"
+},
+"https://coreskillai.com/ja/privacy/": {
+"d": "2026-12-14",
+"h": "1db14e93b70275f5"
+},
+"https://coreskillai.com/ja/terms/": {
+"d": "2026-12-13",
+"h": "4fbdc49e4f38cf25"
+},
+"https://coreskillai.com/ja/tests/": {
+"d": null,
+"h": "3a4962fb8b92ac52"
+},
+"https://coreskillai.com/ja/tests/anxiety/": {
+"d": null,
+"h": "eb322c61d0238fb9"
+},
+"https://coreskillai.com/ja/tests/astigmatism/": {
+"d": null,
+"h": "5454b83fe769bf72"
+},
+"https://coreskillai.com/ja/tests/attachment-style/": {
+"d": null,
+"h": "e12693904a292dab"
+},
+"https://coreskillai.com/ja/tests/big-five/": {
+"d": null,
+"h": "498860869426fa34"
+},
+"https://coreskillai.com/ja/tests/career/": {
+"d": null,
+"h": "a4b71774948c43d7"
+},
+"https://coreskillai.com/ja/tests/color-vision/": {
+"d": null,
+"h": "2a4ac4fd50d9ebb0"
+},
+"https://coreskillai.com/ja/tests/cps/": {
+"d": null,
+"h": "9b7507286512359b"
+},
+"https://coreskillai.com/ja/tests/depression/": {
+"d": null,
+"h": "f06db00cb0829baa"
+},
+"https://coreskillai.com/ja/tests/eq/": {
+"d": null,
+"h": "6f3a6685d46c4d2c"
+},
+"https://coreskillai.com/ja/tests/focus/": {
+"d": null,
+"h": "cfcd60e56c307afd"
+},
+"https://coreskillai.com/ja/tests/hearing/": {
+"d": null,
+"h": "e6b0564950e300e7"
+},
+"https://coreskillai.com/ja/tests/iq/": {
+"d": null,
+"h": "bc841c93f90a586c"
+},
+"https://coreskillai.com/ja/tests/love-language/": {
+"d": null,
+"h": "09537b57b2e3c6d7"
+},
+"https://coreskillai.com/ja/tests/memory/": {
+"d": null,
+"h": "30a25ebe5f3da4bd"
+},
+"https://coreskillai.com/ja/tests/pattern/": {
+"d": null,
+"h": "210af45075167cf5"
+},
+"https://coreskillai.com/ja/tests/personality-type/": {
+"d": null,
+"h": "4648781c8b3bb211"
+},
+"https://coreskillai.com/ja/tests/reaction-time/": {
+"d": null,
+"h": "7a2758379893b82c"
+},
+"https://coreskillai.com/ja/tests/rotation/": {
+"d": null,
+"h": "8a88f1a4b94bd8f8"
+},
+"https://coreskillai.com/ja/tests/typing/": {
+"d": null,
+"h": "fd2ef3ba44b1f8ef"
+},
+"https://coreskillai.com/ja/tests/vision/": {
+"d": null,
+"h": "be65190f928ce350"
+},
+"https://coreskillai.com/ko/": {
+"d": "2026-12-13",
+"h": "44a44870893075ec"
+},
+"https://coreskillai.com/ko/about/": {
+"d": "2026-12-13",
+"h": "6791d52874f53ab3"
+},
+"https://coreskillai.com/ko/contact/": {
+"d": null,
+"h": "86cc2143ad6042b3"
+},
+"https://coreskillai.com/ko/privacy/": {
+"d": "2026-12-14",
+"h": "6d156fc773ae714b"
+},
+"https://coreskillai.com/ko/terms/": {
+"d": "2026-12-13",
+"h": "2725a6dc1219bbca"
+},
+"https://coreskillai.com/ko/tests/": {
+"d": null,
+"h": "11983f820127cc75"
+},
+"https://coreskillai.com/ko/tests/anxiety/": {
+"d": null,
+"h": "7bdaab2db033d10d"
+},
+"https://coreskillai.com/ko/tests/astigmatism/": {
+"d": null,
+"h": "b5d61495aa36b8f2"
+},
+"https://coreskillai.com/ko/tests/attachment-style/": {
+"d": null,
+"h": "416dd5bc551628cd"
+},
+"https://coreskillai.com/ko/tests/big-five/": {
+"d": null,
+"h": "05cbaa0274780eb1"
+},
+"https://coreskillai.com/ko/tests/career/": {
+"d": null,
+"h": "383ab74fd9e1c2f0"
+},
+"https://coreskillai.com/ko/tests/color-vision/": {
+"d": null,
+"h": "718e1d4b0f1ed24b"
+},
+"https://coreskillai.com/ko/tests/cps/": {
+"d": null,
+"h": "a4cc9d4a3e01390a"
+},
+"https://coreskillai.com/ko/tests/depression/": {
+"d": null,
+"h": "bbf9182f524f8173"
+},
+"https://coreskillai.com/ko/tests/eq/": {
+"d": null,
+"h": "ea2251590a8588ce"
+},
+"https://coreskillai.com/ko/tests/focus/": {
+"d": null,
+"h": "7cb3a87c9f6de1a8"
+},
+"https://coreskillai.com/ko/tests/hearing/": {
+"d": null,
+"h": "295a601d17cc38b6"
+},
+"https://coreskillai.com/ko/tests/iq/": {
+"d": null,
+"h": "84b3663e42fcb2ce"
+},
+"https://coreskillai.com/ko/tests/love-language/": {
+"d": null,
+"h": "104f02f4d9c2248f"
+},
+"https://coreskillai.com/ko/tests/memory/": {
+"d": null,
+"h": "3a99d673cf00d4e4"
+},
+"https://coreskillai.com/ko/tests/pattern/": {
+"d": null,
+"h": "950a9a72b1a56358"
+},
+"https://coreskillai.com/ko/tests/personality-type/": {
+"d": null,
+"h": "d157cba3ba1b0582"
+},
+"https://coreskillai.com/ko/tests/reaction-time/": {
+"d": null,
+"h": "ba25d2aa315b6198"
+},
+"https://coreskillai.com/ko/tests/rotation/": {
+"d": null,
+"h": "b0b0c5b4b387aa92"
+},
+"https://coreskillai.com/ko/tests/typing/": {
+"d": null,
+"h": "90f928a4e4bbcdd2"
+},
+"https://coreskillai.com/ko/tests/vision/": {
+"d": null,
+"h": "9a6d8620a60b3b01"
+},
+"https://coreskillai.com/lt/": {
+"d": "2026-12-13",
+"h": "55a9c35ed8771256"
+},
+"https://coreskillai.com/lt/about/": {
+"d": "2026-12-13",
+"h": "04e25eb100e69c02"
+},
+"https://coreskillai.com/lt/contact/": {
+"d": null,
+"h": "c622f124f8fd538f"
+},
+"https://coreskillai.com/lt/privacy/": {
+"d": "2026-12-14",
+"h": "e200f1e1f286e3c8"
+},
+"https://coreskillai.com/lt/terms/": {
+"d": "2026-12-13",
+"h": "de446c0cf735221f"
+},
+"https://coreskillai.com/lt/tests/": {
+"d": null,
+"h": "9b5bf07881593f35"
+},
+"https://coreskillai.com/lt/tests/anxiety/": {
+"d": null,
+"h": "84b8c6e7da9fc98f"
+},
+"https://coreskillai.com/lt/tests/astigmatism/": {
+"d": null,
+"h": "030f6cf7d379c9cd"
+},
+"https://coreskillai.com/lt/tests/attachment-style/": {
+"d": null,
+"h": "dd33f25f0b3f64e3"
+},
+"https://coreskillai.com/lt/tests/big-five/": {
+"d": null,
+"h": "f89158d7e2b72358"
+},
+"https://coreskillai.com/lt/tests/career/": {
+"d": null,
+"h": "ff2637029dc9be10"
+},
+"https://coreskillai.com/lt/tests/color-vision/": {
+"d": null,
+"h": "cb26b30b54bb48f0"
+},
+"https://coreskillai.com/lt/tests/cps/": {
+"d": null,
+"h": "6567e5570b603d80"
+},
+"https://coreskillai.com/lt/tests/depression/": {
+"d": null,
+"h": "26ba504530937b22"
+},
+"https://coreskillai.com/lt/tests/eq/": {
+"d": null,
+"h": "d9c3a27209636156"
+},
+"https://coreskillai.com/lt/tests/focus/": {
+"d": null,
+"h": "fd2fa81cbde36de4"
+},
+"https://coreskillai.com/lt/tests/hearing/": {
+"d": null,
+"h": "66394334fe606e11"
+},
+"https://coreskillai.com/lt/tests/iq/": {
+"d": null,
+"h": "91d2fc760a7f16f7"
+},
+"https://coreskillai.com/lt/tests/love-language/": {
+"d": null,
+"h": "cc658664c1081f77"
+},
+"https://coreskillai.com/lt/tests/memory/": {
+"d": null,
+"h": "30cac1c2ce099eac"
+},
+"https://coreskillai.com/lt/tests/pattern/": {
+"d": null,
+"h": "d7ae79a9c81a52d8"
+},
+"https://coreskillai.com/lt/tests/personality-type/": {
+"d": null,
+"h": "f9062778f9751fde"
+},
+"https://coreskillai.com/lt/tests/reaction-time/": {
+"d": null,
+"h": "6532f01df5bbb62a"
+},
+"https://coreskillai.com/lt/tests/rotation/": {
+"d": null,
+"h": "e5ccb70a36d0c376"
+},
+"https://coreskillai.com/lt/tests/typing/": {
+"d": null,
+"h": "334b87765e1cb99d"
+},
+"https://coreskillai.com/lt/tests/vision/": {
+"d": null,
+"h": "c7d7bdcd3f6fe73f"
+},
+"https://coreskillai.com/lv/": {
+"d": "2026-12-13",
+"h": "971e9d4205d430fc"
+},
+"https://coreskillai.com/lv/about/": {
+"d": "2026-12-13",
+"h": "afa66f560b9587a0"
+},
+"https://coreskillai.com/lv/contact/": {
+"d": null,
+"h": "348c882c0b87948c"
+},
+"https://coreskillai.com/lv/privacy/": {
+"d": "2026-12-14",
+"h": "a381c2f359fe02ca"
+},
+"https://coreskillai.com/lv/terms/": {
+"d": "2026-12-13",
+"h": "b9b7f6d7eaebdf75"
+},
+"https://coreskillai.com/lv/tests/": {
+"d": null,
+"h": "4d11d3af5be27f8e"
+},
+"https://coreskillai.com/lv/tests/anxiety/": {
+"d": null,
+"h": "192b6436c24f8a35"
+},
+"https://coreskillai.com/lv/tests/astigmatism/": {
+"d": null,
+"h": "71e793e4e0d3f7ed"
+},
+"https://coreskillai.com/lv/tests/attachment-style/": {
+"d": null,
+"h": "d0f8475f0c39c132"
+},
+"https://coreskillai.com/lv/tests/big-five/": {
+"d": null,
+"h": "6e3ae35aabe6181d"
+},
+"https://coreskillai.com/lv/tests/career/": {
+"d": null,
+"h": "bd4ce2c48a0d74af"
+},
+"https://coreskillai.com/lv/tests/color-vision/": {
+"d": null,
+"h": "ab26d57989b00ebc"
+},
+"https://coreskillai.com/lv/tests/cps/": {
+"d": null,
+"h": "6eb48fcacf2ecc28"
+},
+"https://coreskillai.com/lv/tests/depression/": {
+"d": null,
+"h": "ed2c2a5f35d4d4df"
+},
+"https://coreskillai.com/lv/tests/eq/": {
+"d": null,
+"h": "a91fec3f6fe80b4c"
+},
+"https://coreskillai.com/lv/tests/focus/": {
+"d": null,
+"h": "12146058ae385fc0"
+},
+"https://coreskillai.com/lv/tests/hearing/": {
+"d": null,
+"h": "3c570c2389629cdb"
+},
+"https://coreskillai.com/lv/tests/iq/": {
+"d": null,
+"h": "3afbe81d19cd81f2"
+},
+"https://coreskillai.com/lv/tests/love-language/": {
+"d": null,
+"h": "c74efdc5dd1f51f6"
+},
+"https://coreskillai.com/lv/tests/memory/": {
+"d": null,
+"h": "4e924d1b6b185025"
+},
+"https://coreskillai.com/lv/tests/pattern/": {
+"d": null,
+"h": "e34d903bbae1cafb"
+},
+"https://coreskillai.com/lv/tests/personality-type/": {
+"d": null,
+"h": "c5b91d47df8c2b0e"
+},
+"https://coreskillai.com/lv/tests/reaction-time/": {
+"d": null,
+"h": "b70caf0edae1b09d"
+},
+"https://coreskillai.com/lv/tests/rotation/": {
+"d": null,
+"h": "014e8b724d22aa7e"
+},
+"https://coreskillai.com/lv/tests/typing/": {
+"d": null,
+"h": "4afcfe8554c2cba8"
+},
+"https://coreskillai.com/lv/tests/vision/": {
+"d": null,
+"h": "2c68384273f73e4f"
+},
+"https://coreskillai.com/methodology/": {
+"d": "2026-12-13",
+"h": "cf9aa26793e7c75c"
+},
+"https://coreskillai.com/mk/": {
+"d": "2026-12-13",
+"h": "5f0888a8e17d762a"
+},
+"https://coreskillai.com/mk/about/": {
+"d": "2026-12-13",
+"h": "630eafa1a2ea3936"
+},
+"https://coreskillai.com/mk/contact/": {
+"d": null,
+"h": "65d916a73d2a6a83"
+},
+"https://coreskillai.com/mk/privacy/": {
+"d": "2026-12-14",
+"h": "861f8d22db11ad47"
+},
+"https://coreskillai.com/mk/terms/": {
+"d": "2026-12-13",
+"h": "590f503071425268"
+},
+"https://coreskillai.com/mk/tests/": {
+"d": null,
+"h": "d10cd767540fa2d3"
+},
+"https://coreskillai.com/mk/tests/anxiety/": {
+"d": null,
+"h": "e663e86706b7f83c"
+},
+"https://coreskillai.com/mk/tests/astigmatism/": {
+"d": null,
+"h": "c87defb77ed5b44f"
+},
+"https://coreskillai.com/mk/tests/attachment-style/": {
+"d": null,
+"h": "6a35e9c3aad18414"
+},
+"https://coreskillai.com/mk/tests/big-five/": {
+"d": null,
+"h": "0918ab52a9b5142c"
+},
+"https://coreskillai.com/mk/tests/career/": {
+"d": null,
+"h": "5da667e8f20a20c2"
+},
+"https://coreskillai.com/mk/tests/color-vision/": {
+"d": null,
+"h": "bbd13691c25ce03a"
+},
+"https://coreskillai.com/mk/tests/cps/": {
+"d": null,
+"h": "3b3ea083a9e0504a"
+},
+"https://coreskillai.com/mk/tests/depression/": {
+"d": null,
+"h": "7253c8f7c30f37a6"
+},
+"https://coreskillai.com/mk/tests/eq/": {
+"d": null,
+"h": "0e90388ee933f868"
+},
+"https://coreskillai.com/mk/tests/focus/": {
+"d": null,
+"h": "201b132b1671637b"
+},
+"https://coreskillai.com/mk/tests/hearing/": {
+"d": null,
+"h": "525d8cce2b5a54c8"
+},
+"https://coreskillai.com/mk/tests/iq/": {
+"d": null,
+"h": "13401c775af4450b"
+},
+"https://coreskillai.com/mk/tests/love-language/": {
+"d": null,
+"h": "ffc0071c7488a66b"
+},
+"https://coreskillai.com/mk/tests/memory/": {
+"d": null,
+"h": "cedf2c7462bbe5a2"
+},
+"https://coreskillai.com/mk/tests/pattern/": {
+"d": null,
+"h": "19bbbb20414e40c7"
+},
+"https://coreskillai.com/mk/tests/personality-type/": {
+"d": null,
+"h": "aef57f6ce53c2396"
+},
+"https://coreskillai.com/mk/tests/reaction-time/": {
+"d": null,
+"h": "324fcf475df9d000"
+},
+"https://coreskillai.com/mk/tests/rotation/": {
+"d": null,
+"h": "2c6bc66bcf402f27"
+},
+"https://coreskillai.com/mk/tests/typing/": {
+"d": null,
+"h": "56e01a922659c2ce"
+},
+"https://coreskillai.com/mk/tests/vision/": {
+"d": null,
+"h": "201dcec92127154f"
+},
+"https://coreskillai.com/ms/": {
+"d": "2026-12-13",
+"h": "d07a37c846f962b9"
+},
+"https://coreskillai.com/ms/about/": {
+"d": "2026-12-13",
+"h": "603ce114fd4144d5"
+},
+"https://coreskillai.com/ms/contact/": {
+"d": null,
+"h": "555c9f8979f546b8"
+},
+"https://coreskillai.com/ms/privacy/": {
+"d": "2026-12-14",
+"h": "b053d1dd8977255d"
+},
+"https://coreskillai.com/ms/terms/": {
+"d": "2026-12-13",
+"h": "8d1437cc7028ecc8"
+},
+"https://coreskillai.com/ms/tests/": {
+"d": null,
+"h": "d0b6a66f19117a19"
+},
+"https://coreskillai.com/ms/tests/anxiety/": {
+"d": null,
+"h": "58b0149ee6b914d3"
+},
+"https://coreskillai.com/ms/tests/astigmatism/": {
+"d": null,
+"h": "96bf5792a695e51b"
+},
+"https://coreskillai.com/ms/tests/attachment-style/": {
+"d": null,
+"h": "5bb0f716244ced16"
+},
+"https://coreskillai.com/ms/tests/big-five/": {
+"d": null,
+"h": "94afa25ef3188556"
+},
+"https://coreskillai.com/ms/tests/career/": {
+"d": null,
+"h": "9bc996b5b41d57ed"
+},
+"https://coreskillai.com/ms/tests/color-vision/": {
+"d": null,
+"h": "db0a39442b84abf0"
+},
+"https://coreskillai.com/ms/tests/cps/": {
+"d": null,
+"h": "cb9058faea723044"
+},
+"https://coreskillai.com/ms/tests/depression/": {
+"d": null,
+"h": "c54d6b8da15c0303"
+},
+"https://coreskillai.com/ms/tests/eq/": {
+"d": null,
+"h": "aa77a3aba098df8b"
+},
+"https://coreskillai.com/ms/tests/focus/": {
+"d": null,
+"h": "d45909c09a02ca4c"
+},
+"https://coreskillai.com/ms/tests/hearing/": {
+"d": null,
+"h": "29888280edfa41e6"
+},
+"https://coreskillai.com/ms/tests/iq/": {
+"d": null,
+"h": "2a1ad1c88f5217b8"
+},
+"https://coreskillai.com/ms/tests/love-language/": {
+"d": null,
+"h": "4a882fdc96859d8b"
+},
+"https://coreskillai.com/ms/tests/memory/": {
+"d": null,
+"h": "1ff9538cf9967ea9"
+},
+"https://coreskillai.com/ms/tests/pattern/": {
+"d": null,
+"h": "c7cec344f6a6d9eb"
+},
+"https://coreskillai.com/ms/tests/personality-type/": {
+"d": null,
+"h": "51bb34da6956eca1"
+},
+"https://coreskillai.com/ms/tests/reaction-time/": {
+"d": null,
+"h": "4658888bf2d776a5"
+},
+"https://coreskillai.com/ms/tests/rotation/": {
+"d": null,
+"h": "4f4e658b1ca9a47a"
+},
+"https://coreskillai.com/ms/tests/typing/": {
+"d": null,
+"h": "452529ea0aa56934"
+},
+"https://coreskillai.com/ms/tests/vision/": {
+"d": null,
+"h": "867475ab55f31b84"
+},
+"https://coreskillai.com/nl/": {
+"d": "2026-12-13",
+"h": "3fa8101bb6153d01"
+},
+"https://coreskillai.com/nl/about/": {
+"d": "2026-12-13",
+"h": "48e363f85d49430d"
+},
+"https://coreskillai.com/nl/contact/": {
+"d": null,
+"h": "a83767561e780a8d"
+},
+"https://coreskillai.com/nl/privacy/": {
+"d": "2026-12-14",
+"h": "aedd9229d7ba1c41"
+},
+"https://coreskillai.com/nl/terms/": {
+"d": "2026-12-13",
+"h": "d03b3e8c6827d007"
+},
+"https://coreskillai.com/nl/tests/": {
+"d": null,
+"h": "f3b17e273e254491"
+},
+"https://coreskillai.com/nl/tests/anxiety/": {
+"d": null,
+"h": "fe284000202531a7"
+},
+"https://coreskillai.com/nl/tests/astigmatism/": {
+"d": null,
+"h": "f49f888a3bc11d8b"
+},
+"https://coreskillai.com/nl/tests/attachment-style/": {
+"d": null,
+"h": "2d3bf8f64b3b176f"
+},
+"https://coreskillai.com/nl/tests/big-five/": {
+"d": null,
+"h": "badcc63d0811601e"
+},
+"https://coreskillai.com/nl/tests/career/": {
+"d": null,
+"h": "6e316d44cb5d3610"
+},
+"https://coreskillai.com/nl/tests/color-vision/": {
+"d": null,
+"h": "a28af7f3767f2407"
+},
+"https://coreskillai.com/nl/tests/cps/": {
+"d": null,
+"h": "ec389aeec05f69cb"
+},
+"https://coreskillai.com/nl/tests/depression/": {
+"d": null,
+"h": "85f779ca3a268f07"
+},
+"https://coreskillai.com/nl/tests/eq/": {
+"d": null,
+"h": "f318cbdd7945685a"
+},
+"https://coreskillai.com/nl/tests/focus/": {
+"d": null,
+"h": "a5affd2a4676da53"
+},
+"https://coreskillai.com/nl/tests/hearing/": {
+"d": null,
+"h": "a3e05b2e63fa8030"
+},
+"https://coreskillai.com/nl/tests/iq/": {
+"d": null,
+"h": "872c80371a8a4ecf"
+},
+"https://coreskillai.com/nl/tests/love-language/": {
+"d": null,
+"h": "51b232256fb6ddc1"
+},
+"https://coreskillai.com/nl/tests/memory/": {
+"d": null,
+"h": "f1fb039a4ae443e3"
+},
+"https://coreskillai.com/nl/tests/pattern/": {
+"d": null,
+"h": "f46454d83fbb1e7a"
+},
+"https://coreskillai.com/nl/tests/personality-type/": {
+"d": null,
+"h": "626f2f020bfaa9ed"
+},
+"https://coreskillai.com/nl/tests/reaction-time/": {
+"d": null,
+"h": "bc809de9b788071c"
+},
+"https://coreskillai.com/nl/tests/rotation/": {
+"d": null,
+"h": "36e1b6da4bd2902c"
+},
+"https://coreskillai.com/nl/tests/typing/": {
+"d": null,
+"h": "f6ba59667be84d25"
+},
+"https://coreskillai.com/nl/tests/vision/": {
+"d": null,
+"h": "27b88363827c5eba"
+},
+"https://coreskillai.com/no/": {
+"d": "2026-12-13",
+"h": "3859b5a4ee0c63c6"
+},
+"https://coreskillai.com/no/about/": {
+"d": "2026-12-13",
+"h": "a2ef39babc52a4cf"
+},
+"https://coreskillai.com/no/contact/": {
+"d": null,
+"h": "25cfb0f01721dca5"
+},
+"https://coreskillai.com/no/privacy/": {
+"d": "2026-12-14",
+"h": "d4d1c56b52885c6a"
+},
+"https://coreskillai.com/no/terms/": {
+"d": "2026-12-13",
+"h": "b703fa9845df734d"
+},
+"https://coreskillai.com/no/tests/": {
+"d": null,
+"h": "6bd1bc6c54719ccf"
+},
+"https://coreskillai.com/no/tests/anxiety/": {
+"d": null,
+"h": "503813a9985b4d86"
+},
+"https://coreskillai.com/no/tests/astigmatism/": {
+"d": null,
+"h": "36d5cd642ff9dfb1"
+},
+"https://coreskillai.com/no/tests/attachment-style/": {
+"d": null,
+"h": "449d92b345b56f04"
+},
+"https://coreskillai.com/no/tests/big-five/": {
+"d": null,
+"h": "902ad068a037dec0"
+},
+"https://coreskillai.com/no/tests/career/": {
+"d": null,
+"h": "1fd56c5fe6eb0cb7"
+},
+"https://coreskillai.com/no/tests/color-vision/": {
+"d": null,
+"h": "8fa812baaab741de"
+},
+"https://coreskillai.com/no/tests/cps/": {
+"d": null,
+"h": "663597e1ac72cb7d"
+},
+"https://coreskillai.com/no/tests/depression/": {
+"d": null,
+"h": "12052a4ff85af5fa"
+},
+"https://coreskillai.com/no/tests/eq/": {
+"d": null,
+"h": "670481a85621649d"
+},
+"https://coreskillai.com/no/tests/focus/": {
+"d": null,
+"h": "94151e934288b6de"
+},
+"https://coreskillai.com/no/tests/hearing/": {
+"d": null,
+"h": "df9acf3b319e344a"
+},
+"https://coreskillai.com/no/tests/iq/": {
+"d": null,
+"h": "d71777a8230d4774"
+},
+"https://coreskillai.com/no/tests/love-language/": {
+"d": null,
+"h": "a6ee2d7aba9c48e6"
+},
+"https://coreskillai.com/no/tests/memory/": {
+"d": null,
+"h": "f0bbc6c649307536"
+},
+"https://coreskillai.com/no/tests/pattern/": {
+"d": null,
+"h": "49663a8748d1f8ab"
+},
+"https://coreskillai.com/no/tests/personality-type/": {
+"d": null,
+"h": "33b98eeff4ab06a0"
+},
+"https://coreskillai.com/no/tests/reaction-time/": {
+"d": null,
+"h": "bc807cd386f3a9fe"
+},
+"https://coreskillai.com/no/tests/rotation/": {
+"d": null,
+"h": "fa2870a5dab3e0e3"
+},
+"https://coreskillai.com/no/tests/typing/": {
+"d": null,
+"h": "e68a5a1df5a0fa21"
+},
+"https://coreskillai.com/no/tests/vision/": {
+"d": null,
+"h": "bfc419d028aea6fa"
+},
+"https://coreskillai.com/pl/": {
+"d": "2026-12-13",
+"h": "6ee6fef538dba341"
+},
+"https://coreskillai.com/pl/about/": {
+"d": "2026-12-13",
+"h": "1da25bbda828a771"
+},
+"https://coreskillai.com/pl/contact/": {
+"d": null,
+"h": "f7e268b341ccb99d"
+},
+"https://coreskillai.com/pl/privacy/": {
+"d": "2026-12-14",
+"h": "21c01e4c9a6d88f5"
+},
+"https://coreskillai.com/pl/terms/": {
+"d": "2026-12-13",
+"h": "b007f7c589a414cc"
+},
+"https://coreskillai.com/pl/tests/": {
+"d": null,
+"h": "7f263b8a18b7e90e"
+},
+"https://coreskillai.com/pl/tests/anxiety/": {
+"d": null,
+"h": "3389fa2c9709589e"
+},
+"https://coreskillai.com/pl/tests/astigmatism/": {
+"d": null,
+"h": "f6842e6c4a371fd4"
+},
+"https://coreskillai.com/pl/tests/attachment-style/": {
+"d": null,
+"h": "0b55991b2396ef45"
+},
+"https://coreskillai.com/pl/tests/big-five/": {
+"d": null,
+"h": "69613090bd58f7e7"
+},
+"https://coreskillai.com/pl/tests/career/": {
+"d": null,
+"h": "74fa8e910e0f2ff0"
+},
+"https://coreskillai.com/pl/tests/color-vision/": {
+"d": null,
+"h": "bb786b0343cda884"
+},
+"https://coreskillai.com/pl/tests/cps/": {
+"d": null,
+"h": "ce61e7a7a02f3181"
+},
+"https://coreskillai.com/pl/tests/depression/": {
+"d": null,
+"h": "94d9de17776f12f8"
+},
+"https://coreskillai.com/pl/tests/eq/": {
+"d": null,
+"h": "40f60a86c6d8b550"
+},
+"https://coreskillai.com/pl/tests/focus/": {
+"d": null,
+"h": "1a71fbacbac42041"
+},
+"https://coreskillai.com/pl/tests/hearing/": {
+"d": null,
+"h": "27d1cd4c71b33877"
+},
+"https://coreskillai.com/pl/tests/iq/": {
+"d": null,
+"h": "56471cea629d6eb9"
+},
+"https://coreskillai.com/pl/tests/love-language/": {
+"d": null,
+"h": "55d63f5d7364dd7b"
+},
+"https://coreskillai.com/pl/tests/memory/": {
+"d": null,
+"h": "125bf418ff003427"
+},
+"https://coreskillai.com/pl/tests/pattern/": {
+"d": null,
+"h": "eafea322f929c3ad"
+},
+"https://coreskillai.com/pl/tests/personality-type/": {
+"d": null,
+"h": "4c642ce823747713"
+},
+"https://coreskillai.com/pl/tests/reaction-time/": {
+"d": null,
+"h": "ab6f8b9e425ba0f9"
+},
+"https://coreskillai.com/pl/tests/rotation/": {
+"d": null,
+"h": "b6ab0e638088061f"
+},
+"https://coreskillai.com/pl/tests/typing/": {
+"d": null,
+"h": "30d8565ca3425efa"
+},
+"https://coreskillai.com/pl/tests/vision/": {
+"d": null,
+"h": "64fc0591c380456c"
+},
+"https://coreskillai.com/privacy/": {
+"d": "2026-12-13",
+"h": "5ae1028616537935"
+},
+"https://coreskillai.com/pt/": {
+"d": "2026-12-13",
+"h": "c95c245fa0a299d1"
+},
+"https://coreskillai.com/pt/about/": {
+"d": "2026-12-13",
+"h": "ea15570e5f692adf"
+},
+"https://coreskillai.com/pt/contact/": {
+"d": null,
+"h": "98508281dfdd4c4a"
+},
+"https://coreskillai.com/pt/privacy/": {
+"d": "2026-12-14",
+"h": "424fe1faf74557a3"
+},
+"https://coreskillai.com/pt/terms/": {
+"d": "2026-12-13",
+"h": "9b959c55ac19cea1"
+},
+"https://coreskillai.com/pt/tests/": {
+"d": null,
+"h": "f62d2df4873a1b75"
+},
+"https://coreskillai.com/pt/tests/anxiety/": {
+"d": null,
+"h": "c10fe70b0d55aea5"
+},
+"https://coreskillai.com/pt/tests/astigmatism/": {
+"d": null,
+"h": "a01f40158c95ccd4"
+},
+"https://coreskillai.com/pt/tests/attachment-style/": {
+"d": null,
+"h": "1e10ae0e3e54654a"
+},
+"https://coreskillai.com/pt/tests/big-five/": {
+"d": null,
+"h": "4db65e633f636d0d"
+},
+"https://coreskillai.com/pt/tests/career/": {
+"d": null,
+"h": "d323655d053a628d"
+},
+"https://coreskillai.com/pt/tests/color-vision/": {
+"d": null,
+"h": "cacf762490e1408c"
+},
+"https://coreskillai.com/pt/tests/cps/": {
+"d": null,
+"h": "84e63e4f052d49b9"
+},
+"https://coreskillai.com/pt/tests/depression/": {
+"d": null,
+"h": "e5950f10cd5fc102"
+},
+"https://coreskillai.com/pt/tests/eq/": {
+"d": null,
+"h": "1ffdee8d17f9952a"
+},
+"https://coreskillai.com/pt/tests/focus/": {
+"d": null,
+"h": "4faa4a67aa2ef13b"
+},
+"https://coreskillai.com/pt/tests/hearing/": {
+"d": null,
+"h": "caafe4938e1963b1"
+},
+"https://coreskillai.com/pt/tests/iq/": {
+"d": null,
+"h": "42a147008c8db34d"
+},
+"https://coreskillai.com/pt/tests/love-language/": {
+"d": null,
+"h": "b8fb599286a74370"
+},
+"https://coreskillai.com/pt/tests/memory/": {
+"d": null,
+"h": "0502f68a1db7b197"
+},
+"https://coreskillai.com/pt/tests/pattern/": {
+"d": null,
+"h": "ef3c5abefa6ef5f0"
+},
+"https://coreskillai.com/pt/tests/personality-type/": {
+"d": null,
+"h": "1511188f2f021310"
+},
+"https://coreskillai.com/pt/tests/reaction-time/": {
+"d": null,
+"h": "d9dee83533340b19"
+},
+"https://coreskillai.com/pt/tests/rotation/": {
+"d": null,
+"h": "4011437137244bbc"
+},
+"https://coreskillai.com/pt/tests/typing/": {
+"d": null,
+"h": "053f6c762cd9c484"
+},
+"https://coreskillai.com/pt/tests/vision/": {
+"d": null,
+"h": "9f2c8a16c06854b3"
+},
+"https://coreskillai.com/reaction-time-by-age/": {
+"d": null,
+"h": "bb05e14358b776ee"
+},
+"https://coreskillai.com/ro/": {
+"d": "2026-12-13",
+"h": "f041ead25fd2a6a8"
+},
+"https://coreskillai.com/ro/about/": {
+"d": "2026-12-13",
+"h": "840057cd0a1d24f7"
+},
+"https://coreskillai.com/ro/contact/": {
+"d": null,
+"h": "c5b202d6da44c761"
+},
+"https://coreskillai.com/ro/privacy/": {
+"d": "2026-12-14",
+"h": "f997c25b5a158f35"
+},
+"https://coreskillai.com/ro/terms/": {
+"d": "2026-12-13",
+"h": "f4414b759d66c0d7"
+},
+"https://coreskillai.com/ro/tests/": {
+"d": null,
+"h": "8197e9f94fb31a73"
+},
+"https://coreskillai.com/ro/tests/anxiety/": {
+"d": null,
+"h": "ee0c02ff882d08e7"
+},
+"https://coreskillai.com/ro/tests/astigmatism/": {
+"d": null,
+"h": "c627201d1c86a3f2"
+},
+"https://coreskillai.com/ro/tests/attachment-style/": {
+"d": null,
+"h": "51e198ac45394dd7"
+},
+"https://coreskillai.com/ro/tests/big-five/": {
+"d": null,
+"h": "4705315c0ffb5263"
+},
+"https://coreskillai.com/ro/tests/career/": {
+"d": null,
+"h": "60c8f27d29653499"
+},
+"https://coreskillai.com/ro/tests/color-vision/": {
+"d": null,
+"h": "e3fa089932a431dd"
+},
+"https://coreskillai.com/ro/tests/cps/": {
+"d": null,
+"h": "a7a3fea2b5ada107"
+},
+"https://coreskillai.com/ro/tests/depression/": {
+"d": null,
+"h": "fffd86dff29892ce"
+},
+"https://coreskillai.com/ro/tests/eq/": {
+"d": null,
+"h": "b1ca8ec2a40987e5"
+},
+"https://coreskillai.com/ro/tests/focus/": {
+"d": null,
+"h": "eb49bb3c6089bd92"
+},
+"https://coreskillai.com/ro/tests/hearing/": {
+"d": null,
+"h": "5d058a8333a6173f"
+},
+"https://coreskillai.com/ro/tests/iq/": {
+"d": null,
+"h": "6e11134093563631"
+},
+"https://coreskillai.com/ro/tests/love-language/": {
+"d": null,
+"h": "cd9fc1d24d32426d"
+},
+"https://coreskillai.com/ro/tests/memory/": {
+"d": null,
+"h": "577254d0e8dde120"
+},
+"https://coreskillai.com/ro/tests/pattern/": {
+"d": null,
+"h": "b1b435d61a58068d"
+},
+"https://coreskillai.com/ro/tests/personality-type/": {
+"d": null,
+"h": "760a389c541b2cba"
+},
+"https://coreskillai.com/ro/tests/reaction-time/": {
+"d": null,
+"h": "cdeb83317d29af4e"
+},
+"https://coreskillai.com/ro/tests/rotation/": {
+"d": null,
+"h": "775b4b6953fe2734"
+},
+"https://coreskillai.com/ro/tests/typing/": {
+"d": null,
+"h": "59b7ac0e5b7acea0"
+},
+"https://coreskillai.com/ro/tests/vision/": {
+"d": null,
+"h": "e723ad4a4e35ad1f"
+},
+"https://coreskillai.com/ru/": {
+"d": "2026-12-13",
+"h": "a6cd23cecb3ef697"
+},
+"https://coreskillai.com/ru/about/": {
+"d": "2026-12-13",
+"h": "6d29de0a8e6b1b1d"
+},
+"https://coreskillai.com/ru/contact/": {
+"d": null,
+"h": "6de7400479ffb4dc"
+},
+"https://coreskillai.com/ru/privacy/": {
+"d": "2026-12-14",
+"h": "5893dcc42ac175ac"
+},
+"https://coreskillai.com/ru/terms/": {
+"d": "2026-12-13",
+"h": "90177e7f187837cc"
+},
+"https://coreskillai.com/ru/tests/": {
+"d": null,
+"h": "6d215b77b260d5ac"
+},
+"https://coreskillai.com/ru/tests/anxiety/": {
+"d": null,
+"h": "d9bf4d52f0669a7b"
+},
+"https://coreskillai.com/ru/tests/astigmatism/": {
+"d": null,
+"h": "fcc1af3e78679c0c"
+},
+"https://coreskillai.com/ru/tests/attachment-style/": {
+"d": null,
+"h": "27f08b5f54a1be5c"
+},
+"https://coreskillai.com/ru/tests/big-five/": {
+"d": null,
+"h": "5338cbe175269e41"
+},
+"https://coreskillai.com/ru/tests/career/": {
+"d": null,
+"h": "6413e90acf5318bd"
+},
+"https://coreskillai.com/ru/tests/color-vision/": {
+"d": null,
+"h": "671ab0b9fdb280e4"
+},
+"https://coreskillai.com/ru/tests/cps/": {
+"d": null,
+"h": "44472d5a28f9df29"
+},
+"https://coreskillai.com/ru/tests/depression/": {
+"d": null,
+"h": "e5c70568cb327657"
+},
+"https://coreskillai.com/ru/tests/eq/": {
+"d": null,
+"h": "7a1812b3e2b741cc"
+},
+"https://coreskillai.com/ru/tests/focus/": {
+"d": null,
+"h": "e6d6334aec056a3f"
+},
+"https://coreskillai.com/ru/tests/hearing/": {
+"d": null,
+"h": "e3efd32825aa8205"
+},
+"https://coreskillai.com/ru/tests/iq/": {
+"d": null,
+"h": "1af1587b2f26a6f9"
+},
+"https://coreskillai.com/ru/tests/love-language/": {
+"d": null,
+"h": "8ea0a60770b1c03f"
+},
+"https://coreskillai.com/ru/tests/memory/": {
+"d": null,
+"h": "7b33074213cb1a31"
+},
+"https://coreskillai.com/ru/tests/pattern/": {
+"d": null,
+"h": "d6c1689c06b588ee"
+},
+"https://coreskillai.com/ru/tests/personality-type/": {
+"d": null,
+"h": "4b343a6bbc8ca736"
+},
+"https://coreskillai.com/ru/tests/reaction-time/": {
+"d": null,
+"h": "b859bd264a2ea544"
+},
+"https://coreskillai.com/ru/tests/rotation/": {
+"d": null,
+"h": "fec296d876638b63"
+},
+"https://coreskillai.com/ru/tests/typing/": {
+"d": null,
+"h": "66f5052ee133b2a8"
+},
+"https://coreskillai.com/ru/tests/vision/": {
+"d": null,
+"h": "9d5e63d41000ba3d"
+},
+"https://coreskillai.com/sk/": {
+"d": "2026-12-13",
+"h": "ee43a79b8d76c7bd"
+},
+"https://coreskillai.com/sk/about/": {
+"d": "2026-12-13",
+"h": "b75e3058b6e8a6d2"
+},
+"https://coreskillai.com/sk/contact/": {
+"d": null,
+"h": "aa919ea8afe24c20"
+},
+"https://coreskillai.com/sk/privacy/": {
+"d": "2026-12-14",
+"h": "abd591a36f26e62a"
+},
+"https://coreskillai.com/sk/terms/": {
+"d": "2026-12-13",
+"h": "c3b135bbb7557efa"
+},
+"https://coreskillai.com/sk/tests/": {
+"d": null,
+"h": "8208b5466892324e"
+},
+"https://coreskillai.com/sk/tests/anxiety/": {
+"d": null,
+"h": "7cee0c86309e610b"
+},
+"https://coreskillai.com/sk/tests/astigmatism/": {
+"d": null,
+"h": "840952c23cc8bb9d"
+},
+"https://coreskillai.com/sk/tests/attachment-style/": {
+"d": null,
+"h": "3133ca5229004384"
+},
+"https://coreskillai.com/sk/tests/big-five/": {
+"d": null,
+"h": "3c50624554af923d"
+},
+"https://coreskillai.com/sk/tests/career/": {
+"d": null,
+"h": "c37f38798b63365e"
+},
+"https://coreskillai.com/sk/tests/color-vision/": {
+"d": null,
+"h": "11a8e0352c8b4365"
+},
+"https://coreskillai.com/sk/tests/cps/": {
+"d": null,
+"h": "1cfc86c43473e6b7"
+},
+"https://coreskillai.com/sk/tests/depression/": {
+"d": null,
+"h": "d43acf4f0dc1fb8a"
+},
+"https://coreskillai.com/sk/tests/eq/": {
+"d": null,
+"h": "4dac3b6177d9c40f"
+},
+"https://coreskillai.com/sk/tests/focus/": {
+"d": null,
+"h": "997c0815cbc879bf"
+},
+"https://coreskillai.com/sk/tests/hearing/": {
+"d": null,
+"h": "96aae966d62b5828"
+},
+"https://coreskillai.com/sk/tests/iq/": {
+"d": null,
+"h": "b1f9a53990be593d"
+},
+"https://coreskillai.com/sk/tests/love-language/": {
+"d": null,
+"h": "c64797480ba8eed1"
+},
+"https://coreskillai.com/sk/tests/memory/": {
+"d": null,
+"h": "5ff9217b358628c4"
+},
+"https://coreskillai.com/sk/tests/pattern/": {
+"d": null,
+"h": "973e8dd76d4091ea"
+},
+"https://coreskillai.com/sk/tests/personality-type/": {
+"d": null,
+"h": "dedf0235c2683f4b"
+},
+"https://coreskillai.com/sk/tests/reaction-time/": {
+"d": null,
+"h": "15e2f2f491043c20"
+},
+"https://coreskillai.com/sk/tests/rotation/": {
+"d": null,
+"h": "5b45112df63dce64"
+},
+"https://coreskillai.com/sk/tests/typing/": {
+"d": null,
+"h": "e898fbaac0c33b4b"
+},
+"https://coreskillai.com/sk/tests/vision/": {
+"d": null,
+"h": "95eba5ce4be11953"
+},
+"https://coreskillai.com/sl/": {
+"d": "2026-12-13",
+"h": "8733c02cffaf77e7"
+},
+"https://coreskillai.com/sl/about/": {
+"d": "2026-12-13",
+"h": "905a5cd42504df39"
+},
+"https://coreskillai.com/sl/contact/": {
+"d": null,
+"h": "f7a6bb17f5197b6a"
+},
+"https://coreskillai.com/sl/privacy/": {
+"d": "2026-12-14",
+"h": "c93633c9ad39edfc"
+},
+"https://coreskillai.com/sl/terms/": {
+"d": "2026-12-13",
+"h": "f888871756e4374a"
+},
+"https://coreskillai.com/sl/tests/": {
+"d": null,
+"h": "21cd469bb8f0c579"
+},
+"https://coreskillai.com/sl/tests/anxiety/": {
+"d": null,
+"h": "9a97421ff5a0241c"
+},
+"https://coreskillai.com/sl/tests/astigmatism/": {
+"d": null,
+"h": "6935279da01fbe06"
+},
+"https://coreskillai.com/sl/tests/attachment-style/": {
+"d": null,
+"h": "4818b157d3a45652"
+},
+"https://coreskillai.com/sl/tests/big-five/": {
+"d": null,
+"h": "4abba0a6576fb919"
+},
+"https://coreskillai.com/sl/tests/career/": {
+"d": null,
+"h": "32e55253e6c48866"
+},
+"https://coreskillai.com/sl/tests/color-vision/": {
+"d": null,
+"h": "3aa03016f515c3e0"
+},
+"https://coreskillai.com/sl/tests/cps/": {
+"d": null,
+"h": "26683fd49e45ede2"
+},
+"https://coreskillai.com/sl/tests/depression/": {
+"d": null,
+"h": "3f08e25511a9cf72"
+},
+"https://coreskillai.com/sl/tests/eq/": {
+"d": null,
+"h": "0fce05fe90c1ff53"
+},
+"https://coreskillai.com/sl/tests/focus/": {
+"d": null,
+"h": "2e62138cf6be56f5"
+},
+"https://coreskillai.com/sl/tests/hearing/": {
+"d": null,
+"h": "d0649537982f9e2a"
+},
+"https://coreskillai.com/sl/tests/iq/": {
+"d": null,
+"h": "4ec78780c64f3090"
+},
+"https://coreskillai.com/sl/tests/love-language/": {
+"d": null,
+"h": "1d04769898ea9f9a"
+},
+"https://coreskillai.com/sl/tests/memory/": {
+"d": null,
+"h": "77da040929df4e3f"
+},
+"https://coreskillai.com/sl/tests/pattern/": {
+"d": null,
+"h": "916f957934e67633"
+},
+"https://coreskillai.com/sl/tests/personality-type/": {
+"d": null,
+"h": "cdf98a67e5d1cbf4"
+},
+"https://coreskillai.com/sl/tests/reaction-time/": {
+"d": null,
+"h": "7c620a568d07fce4"
+},
+"https://coreskillai.com/sl/tests/rotation/": {
+"d": null,
+"h": "12e2d9229c4dbfa8"
+},
+"https://coreskillai.com/sl/tests/typing/": {
+"d": null,
+"h": "7f6e37e71151431c"
+},
+"https://coreskillai.com/sl/tests/vision/": {
+"d": null,
+"h": "d16cebff18cb0d79"
+},
+"https://coreskillai.com/sq/": {
+"d": "2026-12-13",
+"h": "a1d2e5c6d1f29948"
+},
+"https://coreskillai.com/sq/about/": {
+"d": "2026-12-13",
+"h": "575b06143cfc0046"
+},
+"https://coreskillai.com/sq/contact/": {
+"d": null,
+"h": "6be07fda1bf27353"
+},
+"https://coreskillai.com/sq/privacy/": {
+"d": "2026-12-14",
+"h": "d8fb15ce6fa984da"
+},
+"https://coreskillai.com/sq/terms/": {
+"d": "2026-12-13",
+"h": "44494173af58b195"
+},
+"https://coreskillai.com/sq/tests/": {
+"d": null,
+"h": "8c8f7f4f3b3bbc87"
+},
+"https://coreskillai.com/sq/tests/anxiety/": {
+"d": null,
+"h": "7b6c1a41a3a8fc04"
+},
+"https://coreskillai.com/sq/tests/astigmatism/": {
+"d": null,
+"h": "efc52fd31c67afa8"
+},
+"https://coreskillai.com/sq/tests/attachment-style/": {
+"d": null,
+"h": "bb0ebed7dda4d664"
+},
+"https://coreskillai.com/sq/tests/big-five/": {
+"d": null,
+"h": "c10844da466c0978"
+},
+"https://coreskillai.com/sq/tests/career/": {
+"d": null,
+"h": "6b8f96c5606aa5d4"
+},
+"https://coreskillai.com/sq/tests/color-vision/": {
+"d": null,
+"h": "ed341d29f30681b2"
+},
+"https://coreskillai.com/sq/tests/cps/": {
+"d": null,
+"h": "40655b061ea01a7a"
+},
+"https://coreskillai.com/sq/tests/depression/": {
+"d": null,
+"h": "969c969925b5d8c0"
+},
+"https://coreskillai.com/sq/tests/eq/": {
+"d": null,
+"h": "b8a11ad89b1c1dfe"
+},
+"https://coreskillai.com/sq/tests/focus/": {
+"d": null,
+"h": "6721dc11a1fce039"
+},
+"https://coreskillai.com/sq/tests/hearing/": {
+"d": null,
+"h": "28b5b3e47e3346fb"
+},
+"https://coreskillai.com/sq/tests/iq/": {
+"d": null,
+"h": "aac20b841d19efeb"
+},
+"https://coreskillai.com/sq/tests/love-language/": {
+"d": null,
+"h": "8a43f28bf4dbef10"
+},
+"https://coreskillai.com/sq/tests/memory/": {
+"d": null,
+"h": "b79ef9382c88c4c8"
+},
+"https://coreskillai.com/sq/tests/pattern/": {
+"d": null,
+"h": "531755a089da41d0"
+},
+"https://coreskillai.com/sq/tests/personality-type/": {
+"d": null,
+"h": "83a299d7018f13aa"
+},
+"https://coreskillai.com/sq/tests/reaction-time/": {
+"d": null,
+"h": "e349c61ff6fe5328"
+},
+"https://coreskillai.com/sq/tests/rotation/": {
+"d": null,
+"h": "bfc65532520d4490"
+},
+"https://coreskillai.com/sq/tests/typing/": {
+"d": null,
+"h": "f43d38a94f02ae4d"
+},
+"https://coreskillai.com/sq/tests/vision/": {
+"d": null,
+"h": "665fa3a584e078c1"
+},
+"https://coreskillai.com/sr/": {
+"d": "2026-12-13",
+"h": "b08f3c71b261b742"
+},
+"https://coreskillai.com/sr/about/": {
+"d": "2026-12-13",
+"h": "19c969fc8c9a7f1a"
+},
+"https://coreskillai.com/sr/contact/": {
+"d": null,
+"h": "e126c285d5e62222"
+},
+"https://coreskillai.com/sr/privacy/": {
+"d": "2026-12-14",
+"h": "c14c9104c5be9015"
+},
+"https://coreskillai.com/sr/terms/": {
+"d": "2026-12-13",
+"h": "72862d188c85e019"
+},
+"https://coreskillai.com/sr/tests/": {
+"d": null,
+"h": "4017c96eac2c768c"
+},
+"https://coreskillai.com/sr/tests/anxiety/": {
+"d": null,
+"h": "3df187ec872908fe"
+},
+"https://coreskillai.com/sr/tests/astigmatism/": {
+"d": null,
+"h": "a2556d7bd213a669"
+},
+"https://coreskillai.com/sr/tests/attachment-style/": {
+"d": null,
+"h": "22864cb69eaa348f"
+},
+"https://coreskillai.com/sr/tests/big-five/": {
+"d": null,
+"h": "ff771566bca1a9b8"
+},
+"https://coreskillai.com/sr/tests/career/": {
+"d": null,
+"h": "fb294e1b51a90061"
+},
+"https://coreskillai.com/sr/tests/color-vision/": {
+"d": null,
+"h": "1d10547b774adb07"
+},
+"https://coreskillai.com/sr/tests/cps/": {
+"d": null,
+"h": "f33c5cad39c479d9"
+},
+"https://coreskillai.com/sr/tests/depression/": {
+"d": null,
+"h": "bd70738e4e516ed3"
+},
+"https://coreskillai.com/sr/tests/eq/": {
+"d": null,
+"h": "5c7a3001836bbd46"
+},
+"https://coreskillai.com/sr/tests/focus/": {
+"d": null,
+"h": "d48c5c2806b396f7"
+},
+"https://coreskillai.com/sr/tests/hearing/": {
+"d": null,
+"h": "a0700bcc65dcc0fb"
+},
+"https://coreskillai.com/sr/tests/iq/": {
+"d": null,
+"h": "4480eb8eaf514363"
+},
+"https://coreskillai.com/sr/tests/love-language/": {
+"d": null,
+"h": "e626500f1d1edbfc"
+},
+"https://coreskillai.com/sr/tests/memory/": {
+"d": null,
+"h": "4d4eeb28118bccbf"
+},
+"https://coreskillai.com/sr/tests/pattern/": {
+"d": null,
+"h": "da772cb98e12ef6a"
+},
+"https://coreskillai.com/sr/tests/personality-type/": {
+"d": null,
+"h": "a5fd5ec311236d5e"
+},
+"https://coreskillai.com/sr/tests/reaction-time/": {
+"d": null,
+"h": "0cc85103e3b508cb"
+},
+"https://coreskillai.com/sr/tests/rotation/": {
+"d": null,
+"h": "72334af4db1e6ff3"
+},
+"https://coreskillai.com/sr/tests/typing/": {
+"d": null,
+"h": "9f61f6afbe3724d2"
+},
+"https://coreskillai.com/sr/tests/vision/": {
+"d": null,
+"h": "e0d4ad029a5b76a5"
+},
+"https://coreskillai.com/sv/": {
+"d": "2026-12-13",
+"h": "36df9986e314180d"
+},
+"https://coreskillai.com/sv/about/": {
+"d": "2026-12-13",
+"h": "34352f86e799675c"
+},
+"https://coreskillai.com/sv/contact/": {
+"d": null,
+"h": "4cdbb45fdd2296ae"
+},
+"https://coreskillai.com/sv/privacy/": {
+"d": "2026-12-14",
+"h": "83dd39b1cd4b1cbb"
+},
+"https://coreskillai.com/sv/terms/": {
+"d": "2026-12-13",
+"h": "7d957dae320c9c2a"
+},
+"https://coreskillai.com/sv/tests/": {
+"d": null,
+"h": "2b3d22833b92edf1"
+},
+"https://coreskillai.com/sv/tests/anxiety/": {
+"d": null,
+"h": "8cfd67fb1b0d4a42"
+},
+"https://coreskillai.com/sv/tests/astigmatism/": {
+"d": null,
+"h": "07a60675d344b7d9"
+},
+"https://coreskillai.com/sv/tests/attachment-style/": {
+"d": null,
+"h": "ac270f1efc58f291"
+},
+"https://coreskillai.com/sv/tests/big-five/": {
+"d": null,
+"h": "96d06ecb3d6ae01b"
+},
+"https://coreskillai.com/sv/tests/career/": {
+"d": null,
+"h": "8ca4a1b8a4027e56"
+},
+"https://coreskillai.com/sv/tests/color-vision/": {
+"d": null,
+"h": "2330bd6bef5b9d21"
+},
+"https://coreskillai.com/sv/tests/cps/": {
+"d": null,
+"h": "a3197b3bbb7c84fb"
+},
+"https://coreskillai.com/sv/tests/depression/": {
+"d": null,
+"h": "38314b76db077e39"
+},
+"https://coreskillai.com/sv/tests/eq/": {
+"d": null,
+"h": "0cb361e3a25deb05"
+},
+"https://coreskillai.com/sv/tests/focus/": {
+"d": null,
+"h": "1147533e69c17c4d"
+},
+"https://coreskillai.com/sv/tests/hearing/": {
+"d": null,
+"h": "197de25531d93e8e"
+},
+"https://coreskillai.com/sv/tests/iq/": {
+"d": null,
+"h": "8797199e040c1ed5"
+},
+"https://coreskillai.com/sv/tests/love-language/": {
+"d": null,
+"h": "a313b04e86556dec"
+},
+"https://coreskillai.com/sv/tests/memory/": {
+"d": null,
+"h": "e48a9da811b1d235"
+},
+"https://coreskillai.com/sv/tests/pattern/": {
+"d": null,
+"h": "151db05b148ed188"
+},
+"https://coreskillai.com/sv/tests/personality-type/": {
+"d": null,
+"h": "b93d9ec4d1b82215"
+},
+"https://coreskillai.com/sv/tests/reaction-time/": {
+"d": null,
+"h": "e8cc433705576376"
+},
+"https://coreskillai.com/sv/tests/rotation/": {
+"d": null,
+"h": "e4818d1d7eefdd72"
+},
+"https://coreskillai.com/sv/tests/typing/": {
+"d": null,
+"h": "a658b0e1c9d537cc"
+},
+"https://coreskillai.com/sv/tests/vision/": {
+"d": null,
+"h": "5b6785f4db8d8a5a"
+},
+"https://coreskillai.com/sw/": {
+"d": "2026-12-13",
+"h": "48748561bb4c9367"
+},
+"https://coreskillai.com/sw/about/": {
+"d": "2026-12-13",
+"h": "0eadbfe18eb26e2f"
+},
+"https://coreskillai.com/sw/contact/": {
+"d": null,
+"h": "b3fc474c74e158d7"
+},
+"https://coreskillai.com/sw/privacy/": {
+"d": "2026-12-14",
+"h": "bea355b23243a1fa"
+},
+"https://coreskillai.com/sw/terms/": {
+"d": "2026-12-13",
+"h": "33156d78f1baa9dd"
+},
+"https://coreskillai.com/sw/tests/": {
+"d": null,
+"h": "066d07c388bf149d"
+},
+"https://coreskillai.com/sw/tests/anxiety/": {
+"d": null,
+"h": "623990b70665a6b6"
+},
+"https://coreskillai.com/sw/tests/astigmatism/": {
+"d": null,
+"h": "6407efbdd6a8ad76"
+},
+"https://coreskillai.com/sw/tests/attachment-style/": {
+"d": null,
+"h": "dc996709cf434ba9"
+},
+"https://coreskillai.com/sw/tests/big-five/": {
+"d": null,
+"h": "86d560cc5ded21d6"
+},
+"https://coreskillai.com/sw/tests/career/": {
+"d": null,
+"h": "b7a70a6b987372af"
+},
+"https://coreskillai.com/sw/tests/color-vision/": {
+"d": null,
+"h": "71a830ac9150ca53"
+},
+"https://coreskillai.com/sw/tests/cps/": {
+"d": null,
+"h": "937fc2a9301de9a7"
+},
+"https://coreskillai.com/sw/tests/depression/": {
+"d": null,
+"h": "a74bd384e2c8a42b"
+},
+"https://coreskillai.com/sw/tests/eq/": {
+"d": null,
+"h": "f38b283eddce32ee"
+},
+"https://coreskillai.com/sw/tests/focus/": {
+"d": null,
+"h": "ff05434a36f395dc"
+},
+"https://coreskillai.com/sw/tests/hearing/": {
+"d": null,
+"h": "4440800db4897495"
+},
+"https://coreskillai.com/sw/tests/iq/": {
+"d": null,
+"h": "bf5abaee58db5e30"
+},
+"https://coreskillai.com/sw/tests/love-language/": {
+"d": null,
+"h": "6e04d63002279019"
+},
+"https://coreskillai.com/sw/tests/memory/": {
+"d": null,
+"h": "9f52597ab117b9b3"
+},
+"https://coreskillai.com/sw/tests/pattern/": {
+"d": null,
+"h": "3bd003000efab9b9"
+},
+"https://coreskillai.com/sw/tests/personality-type/": {
+"d": null,
+"h": "d90254b51e91e754"
+},
+"https://coreskillai.com/sw/tests/reaction-time/": {
+"d": null,
+"h": "16783df9e124c727"
+},
+"https://coreskillai.com/sw/tests/rotation/": {
+"d": null,
+"h": "e6cf5cf9ef00874a"
+},
+"https://coreskillai.com/sw/tests/typing/": {
+"d": null,
+"h": "b1805b83cd397a16"
+},
+"https://coreskillai.com/sw/tests/vision/": {
+"d": null,
+"h": "a7fa8b78ca98e571"
+},
+"https://coreskillai.com/terms/": {
+"d": "2026-12-13",
+"h": "5bab6e806a6348ab"
+},
+"https://coreskillai.com/test-data-report/": {
+"d": "2026-12-13",
+"h": "30c384835b14ca46"
+},
+"https://coreskillai.com/tests/": {
+"d": null,
+"h": "dc01e8e4e1d02f66"
+},
+"https://coreskillai.com/tests/anxiety/": {
+"d": null,
+"h": "8f8f6885a12ec30b"
+},
+"https://coreskillai.com/tests/astigmatism/": {
+"d": null,
+"h": "6c997f2ccb53947c"
+},
+"https://coreskillai.com/tests/attachment-style/": {
+"d": null,
+"h": "3d98ce18faad45fe"
+},
+"https://coreskillai.com/tests/big-five/": {
+"d": null,
+"h": "ddaacbbfbfe69fa6"
+},
+"https://coreskillai.com/tests/career/": {
+"d": null,
+"h": "5bf6f0fe66a305aa"
+},
+"https://coreskillai.com/tests/color-vision/": {
+"d": null,
+"h": "02dc4e337c9c2bbd"
+},
+"https://coreskillai.com/tests/cps/": {
+"d": null,
+"h": "5ee39eac83c71966"
+},
+"https://coreskillai.com/tests/depression/": {
+"d": null,
+"h": "c31f4345095d55cc"
+},
+"https://coreskillai.com/tests/eq/": {
+"d": null,
+"h": "8031c033b35f02aa"
+},
+"https://coreskillai.com/tests/focus/": {
+"d": null,
+"h": "d30afee834be8a32"
+},
+"https://coreskillai.com/tests/hearing/": {
+"d": null,
+"h": "39aa5d9014d5295e"
+},
+"https://coreskillai.com/tests/iq/": {
+"d": null,
+"h": "143945a53a441efe"
+},
+"https://coreskillai.com/tests/love-language/": {
+"d": null,
+"h": "7a9cf50c6d5b0d2a"
+},
+"https://coreskillai.com/tests/memory/": {
+"d": null,
+"h": "93916ed022e637dd"
+},
+"https://coreskillai.com/tests/pattern/": {
+"d": null,
+"h": "876bc916f4c316bc"
+},
+"https://coreskillai.com/tests/personality-type/": {
+"d": null,
+"h": "46f44b066ae79332"
+},
+"https://coreskillai.com/tests/reaction-time/": {
+"d": null,
+"h": "46bbc2c6191973f4"
+},
+"https://coreskillai.com/tests/rotation/": {
+"d": null,
+"h": "529b5fc8a989b9e2"
+},
+"https://coreskillai.com/tests/typing/": {
+"d": null,
+"h": "e2bb7ec9128ae550"
+},
+"https://coreskillai.com/tests/vision/": {
+"d": null,
+"h": "7bc405bb7abfafbd"
+},
+"https://coreskillai.com/th/": {
+"d": "2026-12-13",
+"h": "af13810c9f0a71aa"
+},
+"https://coreskillai.com/th/about/": {
+"d": "2026-12-13",
+"h": "8d0edd9790a1b749"
+},
+"https://coreskillai.com/th/contact/": {
+"d": null,
+"h": "a1e6767407cefeba"
+},
+"https://coreskillai.com/th/privacy/": {
+"d": "2026-12-14",
+"h": "d32e14555a1fffca"
+},
+"https://coreskillai.com/th/terms/": {
+"d": "2026-12-13",
+"h": "fdf76e0498edf41a"
+},
+"https://coreskillai.com/th/tests/": {
+"d": null,
+"h": "7a09929192da7629"
+},
+"https://coreskillai.com/th/tests/anxiety/": {
+"d": null,
+"h": "14a902bfbff73840"
+},
+"https://coreskillai.com/th/tests/astigmatism/": {
+"d": null,
+"h": "9e888b6ab7da4ece"
+},
+"https://coreskillai.com/th/tests/attachment-style/": {
+"d": null,
+"h": "98cebeec722f2dea"
+},
+"https://coreskillai.com/th/tests/big-five/": {
+"d": null,
+"h": "693f9633b9c96705"
+},
+"https://coreskillai.com/th/tests/career/": {
+"d": null,
+"h": "d32832a5877353b9"
+},
+"https://coreskillai.com/th/tests/color-vision/": {
+"d": null,
+"h": "232a2d38258ec4aa"
+},
+"https://coreskillai.com/th/tests/cps/": {
+"d": null,
+"h": "02d21fa37402289b"
+},
+"https://coreskillai.com/th/tests/depression/": {
+"d": null,
+"h": "64606d8b438f6cde"
+},
+"https://coreskillai.com/th/tests/eq/": {
+"d": null,
+"h": "20af62eee90d3aad"
+},
+"https://coreskillai.com/th/tests/focus/": {
+"d": null,
+"h": "c91823e79225fc96"
+},
+"https://coreskillai.com/th/tests/hearing/": {
+"d": null,
+"h": "f4b975be16a30fae"
+},
+"https://coreskillai.com/th/tests/iq/": {
+"d": null,
+"h": "69d956aa7e6e616a"
+},
+"https://coreskillai.com/th/tests/love-language/": {
+"d": null,
+"h": "59e84ef00f52ea05"
+},
+"https://coreskillai.com/th/tests/memory/": {
+"d": null,
+"h": "c90f70c65725af34"
+},
+"https://coreskillai.com/th/tests/pattern/": {
+"d": null,
+"h": "7541cf15d8a14334"
+},
+"https://coreskillai.com/th/tests/personality-type/": {
+"d": null,
+"h": "75c6b60a70778d14"
+},
+"https://coreskillai.com/th/tests/reaction-time/": {
+"d": null,
+"h": "5fb4f2be29b70a6b"
+},
+"https://coreskillai.com/th/tests/rotation/": {
+"d": null,
+"h": "606e795cf36ac1ee"
+},
+"https://coreskillai.com/th/tests/typing/": {
+"d": null,
+"h": "7aaf73ed33911ede"
+},
+"https://coreskillai.com/th/tests/vision/": {
+"d": null,
+"h": "d375ed505a8010a4"
+},
+"https://coreskillai.com/tl/": {
+"d": "2026-12-13",
+"h": "2e2e17f38d4266fe"
+},
+"https://coreskillai.com/tl/about/": {
+"d": "2026-12-13",
+"h": "8f8bda79cc8b6a2e"
+},
+"https://coreskillai.com/tl/contact/": {
+"d": null,
+"h": "bf6ecda40c9657d4"
+},
+"https://coreskillai.com/tl/privacy/": {
+"d": "2026-12-14",
+"h": "86f87c6955e4cf90"
+},
+"https://coreskillai.com/tl/terms/": {
+"d": "2026-12-13",
+"h": "e17899f3818e0ee9"
+},
+"https://coreskillai.com/tl/tests/": {
+"d": null,
+"h": "7f21eadaed39b4c6"
+},
+"https://coreskillai.com/tl/tests/anxiety/": {
+"d": null,
+"h": "501c1d70107e795b"
+},
+"https://coreskillai.com/tl/tests/astigmatism/": {
+"d": null,
+"h": "bc08b64935fa434f"
+},
+"https://coreskillai.com/tl/tests/attachment-style/": {
+"d": null,
+"h": "c4a016cdd514bd14"
+},
+"https://coreskillai.com/tl/tests/big-five/": {
+"d": null,
+"h": "c170976f3ab20038"
+},
+"https://coreskillai.com/tl/tests/career/": {
+"d": null,
+"h": "e01fbc77ed039553"
+},
+"https://coreskillai.com/tl/tests/color-vision/": {
+"d": null,
+"h": "ca0132525c0963ec"
+},
+"https://coreskillai.com/tl/tests/cps/": {
+"d": null,
+"h": "e820ab15a065bc2c"
+},
+"https://coreskillai.com/tl/tests/depression/": {
+"d": null,
+"h": "7b144e3b800b3fa5"
+},
+"https://coreskillai.com/tl/tests/eq/": {
+"d": null,
+"h": "adbba00546eee99e"
+},
+"https://coreskillai.com/tl/tests/focus/": {
+"d": null,
+"h": "7f7097de3a417f35"
+},
+"https://coreskillai.com/tl/tests/hearing/": {
+"d": null,
+"h": "d9ff472b14611882"
+},
+"https://coreskillai.com/tl/tests/iq/": {
+"d": null,
+"h": "924461b5a41c9d16"
+},
+"https://coreskillai.com/tl/tests/love-language/": {
+"d": null,
+"h": "00d9546830964a3d"
+},
+"https://coreskillai.com/tl/tests/memory/": {
+"d": null,
+"h": "5503f017a772d475"
+},
+"https://coreskillai.com/tl/tests/pattern/": {
+"d": null,
+"h": "b5fdd572d076d5e7"
+},
+"https://coreskillai.com/tl/tests/personality-type/": {
+"d": null,
+"h": "3a4c5005e7688301"
+},
+"https://coreskillai.com/tl/tests/reaction-time/": {
+"d": null,
+"h": "384ee1f1063a7a76"
+},
+"https://coreskillai.com/tl/tests/rotation/": {
+"d": null,
+"h": "733fd738338c4a24"
+},
+"https://coreskillai.com/tl/tests/typing/": {
+"d": null,
+"h": "bc2179aa4e0d8aa1"
+},
+"https://coreskillai.com/tl/tests/vision/": {
+"d": null,
+"h": "57a4bb0c071e0254"
+},
+"https://coreskillai.com/tr/": {
+"d": "2026-12-13",
+"h": "68f70f453d3fc3cb"
+},
+"https://coreskillai.com/tr/about/": {
+"d": "2026-12-13",
+"h": "827528958be1fe5e"
+},
+"https://coreskillai.com/tr/contact/": {
+"d": null,
+"h": "6b1a1759fc43d9fd"
+},
+"https://coreskillai.com/tr/privacy/": {
+"d": "2026-12-14",
+"h": "794e14a6fdf12165"
+},
+"https://coreskillai.com/tr/terms/": {
+"d": "2026-12-13",
+"h": "975027306146428a"
+},
+"https://coreskillai.com/tr/tests/": {
+"d": null,
+"h": "535e32c25790fae5"
+},
+"https://coreskillai.com/tr/tests/anxiety/": {
+"d": null,
+"h": "886142a22c762812"
+},
+"https://coreskillai.com/tr/tests/astigmatism/": {
+"d": null,
+"h": "49b694489c69733c"
+},
+"https://coreskillai.com/tr/tests/attachment-style/": {
+"d": null,
+"h": "956865d9268eec28"
+},
+"https://coreskillai.com/tr/tests/big-five/": {
+"d": null,
+"h": "6d3e4ce5d3077bf9"
+},
+"https://coreskillai.com/tr/tests/career/": {
+"d": null,
+"h": "ce9a863fb503db4a"
+},
+"https://coreskillai.com/tr/tests/color-vision/": {
+"d": null,
+"h": "37efe84fdaad44ba"
+},
+"https://coreskillai.com/tr/tests/cps/": {
+"d": null,
+"h": "c05627f34332f4ee"
+},
+"https://coreskillai.com/tr/tests/depression/": {
+"d": null,
+"h": "4fb87a9899f8b552"
+},
+"https://coreskillai.com/tr/tests/eq/": {
+"d": null,
+"h": "984b98d31d665a14"
+},
+"https://coreskillai.com/tr/tests/focus/": {
+"d": null,
+"h": "4890829eefe1ed3d"
+},
+"https://coreskillai.com/tr/tests/hearing/": {
+"d": null,
+"h": "8e37f51112ed6fd0"
+},
+"https://coreskillai.com/tr/tests/iq/": {
+"d": null,
+"h": "47522643e02c503c"
+},
+"https://coreskillai.com/tr/tests/love-language/": {
+"d": null,
+"h": "9e17498108ae455c"
+},
+"https://coreskillai.com/tr/tests/memory/": {
+"d": null,
+"h": "b54f44817e2c074e"
+},
+"https://coreskillai.com/tr/tests/pattern/": {
+"d": null,
+"h": "d047c386d445eb06"
+},
+"https://coreskillai.com/tr/tests/personality-type/": {
+"d": null,
+"h": "ab17f6857d42b6bd"
+},
+"https://coreskillai.com/tr/tests/reaction-time/": {
+"d": null,
+"h": "75f5d15868f81daf"
+},
+"https://coreskillai.com/tr/tests/rotation/": {
+"d": null,
+"h": "6c8ed5531816f972"
+},
+"https://coreskillai.com/tr/tests/typing/": {
+"d": null,
+"h": "5728f1d3e785368c"
+},
+"https://coreskillai.com/tr/tests/vision/": {
+"d": null,
+"h": "1918deada9c38557"
+},
+"https://coreskillai.com/uk/": {
+"d": "2026-12-13",
+"h": "3bbd71276f504857"
+},
+"https://coreskillai.com/uk/about/": {
+"d": "2026-12-13",
+"h": "b443c2359b717aab"
+},
+"https://coreskillai.com/uk/contact/": {
+"d": null,
+"h": "c6b4384012a4b896"
+},
+"https://coreskillai.com/uk/privacy/": {
+"d": "2026-12-14",
+"h": "b909f21852819d05"
+},
+"https://coreskillai.com/uk/terms/": {
+"d": "2026-12-13",
+"h": "f24df3c83f86a58e"
+},
+"https://coreskillai.com/uk/tests/": {
+"d": null,
+"h": "964477625ca33212"
+},
+"https://coreskillai.com/uk/tests/anxiety/": {
+"d": null,
+"h": "795eaf59f0dc262b"
+},
+"https://coreskillai.com/uk/tests/astigmatism/": {
+"d": null,
+"h": "b732464ff6214a84"
+},
+"https://coreskillai.com/uk/tests/attachment-style/": {
+"d": null,
+"h": "5073fd9487b2bf25"
+},
+"https://coreskillai.com/uk/tests/big-five/": {
+"d": null,
+"h": "0f08b9c0df40f0ee"
+},
+"https://coreskillai.com/uk/tests/career/": {
+"d": null,
+"h": "fefcd9f9764942c8"
+},
+"https://coreskillai.com/uk/tests/color-vision/": {
+"d": null,
+"h": "06e7df4a8eae1219"
+},
+"https://coreskillai.com/uk/tests/cps/": {
+"d": null,
+"h": "a717121f34eeaf9c"
+},
+"https://coreskillai.com/uk/tests/depression/": {
+"d": null,
+"h": "2e1d1e39fddc118f"
+},
+"https://coreskillai.com/uk/tests/eq/": {
+"d": null,
+"h": "e6e90b87e44a1b9f"
+},
+"https://coreskillai.com/uk/tests/focus/": {
+"d": null,
+"h": "3e66cc53c3b7d904"
+},
+"https://coreskillai.com/uk/tests/hearing/": {
+"d": null,
+"h": "dae15659cb725601"
+},
+"https://coreskillai.com/uk/tests/iq/": {
+"d": null,
+"h": "f8ee25e4081259d3"
+},
+"https://coreskillai.com/uk/tests/love-language/": {
+"d": null,
+"h": "04fb9116b7861e2a"
+},
+"https://coreskillai.com/uk/tests/memory/": {
+"d": null,
+"h": "c38b519b9696c840"
+},
+"https://coreskillai.com/uk/tests/pattern/": {
+"d": null,
+"h": "7b8671f0f7a4483f"
+},
+"https://coreskillai.com/uk/tests/personality-type/": {
+"d": null,
+"h": "a61996588d2d2865"
+},
+"https://coreskillai.com/uk/tests/reaction-time/": {
+"d": null,
+"h": "98525e64eb9e5632"
+},
+"https://coreskillai.com/uk/tests/rotation/": {
+"d": null,
+"h": "1b95c091f5304157"
+},
+"https://coreskillai.com/uk/tests/typing/": {
+"d": null,
+"h": "a7268eac571bf0e0"
+},
+"https://coreskillai.com/uk/tests/vision/": {
+"d": null,
+"h": "dd406b9eea18dcfd"
+},
+"https://coreskillai.com/vi/": {
+"d": "2026-12-13",
+"h": "c19e4511e4710ce5"
+},
+"https://coreskillai.com/vi/about/": {
+"d": "2026-12-13",
+"h": "54d8ed902a6b3e88"
+},
+"https://coreskillai.com/vi/contact/": {
+"d": null,
+"h": "35df2e6a34e6a55f"
+},
+"https://coreskillai.com/vi/privacy/": {
+"d": "2026-12-14",
+"h": "de24cfb6b171a1b1"
+},
+"https://coreskillai.com/vi/terms/": {
+"d": "2026-12-13",
+"h": "8565f2f7646347a0"
+},
+"https://coreskillai.com/vi/tests/": {
+"d": null,
+"h": "5ab1a0ce90a3ff12"
+},
+"https://coreskillai.com/vi/tests/anxiety/": {
+"d": null,
+"h": "e666459346091603"
+},
+"https://coreskillai.com/vi/tests/astigmatism/": {
+"d": null,
+"h": "961ab78c2da14670"
+},
+"https://coreskillai.com/vi/tests/attachment-style/": {
+"d": null,
+"h": "8f1ed8c61efae242"
+},
+"https://coreskillai.com/vi/tests/big-five/": {
+"d": null,
+"h": "8dd141eb35a7ba89"
+},
+"https://coreskillai.com/vi/tests/career/": {
+"d": null,
+"h": "40ec50223902de0d"
+},
+"https://coreskillai.com/vi/tests/color-vision/": {
+"d": null,
+"h": "5bf5719f019676a0"
+},
+"https://coreskillai.com/vi/tests/cps/": {
+"d": null,
+"h": "13f55fbfc228e2aa"
+},
+"https://coreskillai.com/vi/tests/depression/": {
+"d": null,
+"h": "d640c8ee186e16c4"
+},
+"https://coreskillai.com/vi/tests/eq/": {
+"d": null,
+"h": "1af03d9587f6e4c1"
+},
+"https://coreskillai.com/vi/tests/focus/": {
+"d": null,
+"h": "ec0ac62f00fcada3"
+},
+"https://coreskillai.com/vi/tests/hearing/": {
+"d": null,
+"h": "49f37bbdbde001ed"
+},
+"https://coreskillai.com/vi/tests/iq/": {
+"d": null,
+"h": "82e41f41da52e64f"
+},
+"https://coreskillai.com/vi/tests/love-language/": {
+"d": null,
+"h": "a6cebd3098d9d137"
+},
+"https://coreskillai.com/vi/tests/memory/": {
+"d": null,
+"h": "0f40c263e662e77c"
+},
+"https://coreskillai.com/vi/tests/pattern/": {
+"d": null,
+"h": "6eec049991b46d05"
+},
+"https://coreskillai.com/vi/tests/personality-type/": {
+"d": null,
+"h": "d9c28acbf7d0cacf"
+},
+"https://coreskillai.com/vi/tests/reaction-time/": {
+"d": null,
+"h": "6c70979499deddcc"
+},
+"https://coreskillai.com/vi/tests/rotation/": {
+"d": null,
+"h": "fdef01f37c29105b"
+},
+"https://coreskillai.com/vi/tests/typing/": {
+"d": null,
+"h": "e0b003159057528d"
+},
+"https://coreskillai.com/vi/tests/vision/": {
+"d": null,
+"h": "0e4e7126ddb87973"
+},
+"https://coreskillai.com/zh/": {
+"d": "2026-12-13",
+"h": "6518e5eb3477eb77"
+},
+"https://coreskillai.com/zh/about/": {
+"d": "2026-12-13",
+"h": "fce7a7db5def039b"
+},
+"https://coreskillai.com/zh/contact/": {
+"d": null,
+"h": "027f8f7fb72a14ed"
+},
+"https://coreskillai.com/zh/privacy/": {
+"d": "2026-12-14",
+"h": "f74a65972df98365"
+},
+"https://coreskillai.com/zh/terms/": {
+"d": "2026-12-13",
+"h": "46b0e4c4ead34d0a"
+},
+"https://coreskillai.com/zh/tests/": {
+"d": null,
+"h": "4f9734fe4b526463"
+},
+"https://coreskillai.com/zh/tests/anxiety/": {
+"d": null,
+"h": "6d8123190c540fd8"
+},
+"https://coreskillai.com/zh/tests/astigmatism/": {
+"d": null,
+"h": "9b8a64b0e2cf5ce7"
+},
+"https://coreskillai.com/zh/tests/attachment-style/": {
+"d": null,
+"h": "af98c9e72f4d80fe"
+},
+"https://coreskillai.com/zh/tests/big-five/": {
+"d": null,
+"h": "ea10d25066e0b705"
+},
+"https://coreskillai.com/zh/tests/career/": {
+"d": null,
+"h": "92722f59f823c9f6"
+},
+"https://coreskillai.com/zh/tests/color-vision/": {
+"d": null,
+"h": "f40cd29abc37cadd"
+},
+"https://coreskillai.com/zh/tests/cps/": {
+"d": null,
+"h": "a817575bcf4c87c0"
+},
+"https://coreskillai.com/zh/tests/depression/": {
+"d": null,
+"h": "83d98d8f44ee169f"
+},
+"https://coreskillai.com/zh/tests/eq/": {
+"d": null,
+"h": "a42a67364007a0a5"
+},
+"https://coreskillai.com/zh/tests/focus/": {
+"d": null,
+"h": "bf98d3f47be45e26"
+},
+"https://coreskillai.com/zh/tests/hearing/": {
+"d": null,
+"h": "08625ed1236f3ca9"
+},
+"https://coreskillai.com/zh/tests/iq/": {
+"d": null,
+"h": "c6af394db05bfd4c"
+},
+"https://coreskillai.com/zh/tests/love-language/": {
+"d": null,
+"h": "7f8c13bf93f7e978"
+},
+"https://coreskillai.com/zh/tests/memory/": {
+"d": null,
+"h": "3e04eede14c8dbfb"
+},
+"https://coreskillai.com/zh/tests/pattern/": {
+"d": null,
+"h": "542134415c3fa862"
+},
+"https://coreskillai.com/zh/tests/personality-type/": {
+"d": null,
+"h": "9fee73cb8c6c9316"
+},
+"https://coreskillai.com/zh/tests/reaction-time/": {
+"d": null,
+"h": "02f477201f95ea53"
+},
+"https://coreskillai.com/zh/tests/rotation/": {
+"d": null,
+"h": "7006b580c89f979b"
+},
+"https://coreskillai.com/zh/tests/typing/": {
+"d": null,
+"h": "831f174d3b7f66b1"
+},
+"https://coreskillai.com/zh/tests/vision/": {
+"d": null,
+"h": "287f2c173670fadb"
+}
+}

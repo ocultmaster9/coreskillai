@@ -298,6 +298,28 @@ def clean_translated_about():
         if h != o: wr(p, h); n += 1
     return n
 
+
+def add_privacy_consent_i18n():
+    """2026-12-13: the translated privacy pages lacked the hosting (Cloudflare / IP)
+    and EU-consent paragraphs that the English page has. Insert both, from
+    _build/data/privacy_consent_i18n.json, just before the 'your data' block (the
+    6th <strong> label). Idempotent: a page that already carries the first label is
+    left alone."""
+    import json
+    data = json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'privacy_consent_i18n.json'), encoding='utf-8'))
+    n = 0
+    for lg, items in data.items():
+        if lg.startswith('_'): continue
+        p = os.path.join(lg, 'privacy', 'index.html')
+        h = rd(p)
+        if '<strong>%s</strong>' % items[0][0] in h: continue
+        starts = [m.start() for m in re.finditer(r'<strong>', h)]
+        if len(starts) != 7: raise SystemExit('unexpected privacy layout in ' + p)
+        i = starts[5]
+        block = ''.join('<strong>%s</strong> %s<br><br>\n      ' % (lab, txt) for lab, txt in items)
+        wr(p, h[:i] + block + h[i:]); n += 1
+    return n
+
 if __name__ == '__main__':
     swap_main('about/index.html', about_main())
     swap_main('contact/index.html', contact_main())
@@ -305,3 +327,4 @@ if __name__ == '__main__':
     print('translated privacy pages corrected: %d' % fix_translated_privacy())
     build_404()
     print('translated About pages cleaned: %d' % clean_translated_about())
+    print('translated privacy pages given hosting/consent: %d' % add_privacy_consent_i18n())
